@@ -1,0 +1,99 @@
+{
+  "degrademaster": [
+    {
+      "seed": 2025,
+      "selected_epoch": 92,
+      "validation_auroc": 0.7079218784287908,
+      "final_training_loss": 0.5891866218298674,
+      "epochs": 100,
+      "predictions": {
+        "validation": {
+          "records": 142,
+          "positives": 49,
+          "min_probability": 0.06223256140947342,
+          "max_probability": 0.7424027919769287,
+          "positive_predictions_at_05": 21,
+          "selected_checkpoint_logloss": 0.578034232533901
+        },
+        "test": {
+          "records": 375,
+          "positives": 134,
+          "min_probability": 0.08411447703838348,
+          "max_probability": 0.7458739876747131,
+          "positive_predictions_at_05": 77,
+          "selected_checkpoint_logloss": 0.6192573058776881
+        }
+      },
+      "label_direction": "Cross entropy class 1=source positive; softmax column 1 used for probability",
+      "auxiliary_inputs": "227 zero features; author feature=False configuration; no pseudo labels"
+    },
+    {
+      "seed": 2026,
+      "selected_epoch": 2,
+      "validation_auroc": 0.6032223415682062,
+      "final_training_loss": 0.6233085947044206,
+      "epochs": 17,
+      "predictions": {
+        "validation": {
+          "records": 144,
+          "positives": 49,
+          "min_probability": 0.364310085773468,
+          "max_probability": 0.3766689896583557,
+          "positive_predictions_at_05": 0,
+          "selected_checkpoint_logloss": 0.64246427110297
+        },
+        "test": {
+          "records": 375,
+          "positives": 134,
+          "min_probability": 0.364169716835022,
+          "max_probability": 0.3780989944934845,
+          "positive_predictions_at_05": 0,
+          "selected_checkpoint_logloss": 0.6515818447402041
+        }
+      },
+      "label_direction": "Cross entropy class 1=source positive; softmax column 1 used for probability",
+      "auxiliary_inputs": "227 zero features; author feature=False configuration; no pseudo labels"
+    },
+    {
+      "seed": 2027,
+      "selected_epoch": 4,
+      "validation_auroc": 0.6521739130434783,
+      "final_training_loss": 0.6209550406783819,
+      "epochs": 19,
+      "predictions": {
+        "validation": {
+          "records": 142,
+          "positives": 50,
+          "min_probability": 0.34841394424438477,
+          "max_probability": 0.3743746280670166,
+          "positive_predictions_at_05": 0,
+          "selected_checkpoint_logloss": 0.647020767506558
+        },
+        "test": {
+          "records": 375,
+          "positives": 134,
+          "min_probability": 0.3482058346271515,
+          "max_probability": 0.3746258616447449,
+          "positive_predictions_at_05": 0,
+          "selected_checkpoint_logloss": 0.6496259650779447
+        }
+      },
+      "label_direction": "Cross entropy class 1=source positive; softmax column 1 used for probability",
+      "auxiliary_inputs": "227 zero features; author feature=False configuration; no pseudo labels"
+    }
+  ],
+  "se3": [
+    {
+      "seed": 2025,
+      "best_epoch": 62
+    },
+    {
+      "seed": 2026,
+      "best_epoch": 7
+    },
+    {
+      "seed": 2027,
+      "best_epoch": 63
+    }
+  ]
+}

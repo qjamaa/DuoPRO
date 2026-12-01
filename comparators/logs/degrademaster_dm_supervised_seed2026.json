@@ -1,0 +1,94 @@
+{
+  "seed": 2026,
+  "best_epoch": 2,
+  "best_validation_auc": 0.6032223415682062,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.6561698887456378,
+      "validation_auc": 0.5924812030075188
+    },
+    {
+      "epoch": 2,
+      "loss": 0.6497069351923112,
+      "validation_auc": 0.6032223415682062
+    },
+    {
+      "epoch": 3,
+      "loss": 0.649203938590902,
+      "validation_auc": 0.6023630504833513
+    },
+    {
+      "epoch": 4,
+      "loss": 0.648141538313297,
+      "validation_auc": 0.5965628356605801
+    },
+    {
+      "epoch": 5,
+      "loss": 0.6482614064253925,
+      "validation_auc": 0.5871106337271751
+    },
+    {
+      "epoch": 6,
+      "loss": 0.6469062928675859,
+      "validation_auc": 0.5871106337271751
+    },
+    {
+      "epoch": 7,
+      "loss": 0.6464462845538144,
+      "validation_auc": 0.5849624060150375
+    },
+    {
+      "epoch": 8,
+      "loss": 0.6452113545743139,
+      "validation_auc": 0.5834586466165413
+    },
+    {
+      "epoch": 9,
+      "loss": 0.6439858087351624,
+      "validation_auc": 0.58453276047261
+    },
+    {
+      "epoch": 10,
+      "loss": 0.6427638357234113,
+      "validation_auc": 0.5849624060150376
+    },
+    {
+      "epoch": 11,
+      "loss": 0.642095599282702,
+      "validation_auc": 0.5903329752953813
+    },
+    {
+      "epoch": 12,
+      "loss": 0.6389475125288926,
+      "validation_auc": 0.5888292158968851
+    },
+    {
+      "epoch": 13,
+      "loss": 0.6367924302956308,
+      "validation_auc": 0.5903329752953813
+    },
+    {
+      "epoch": 14,
+      "loss": 0.6317709632136266,
+      "validation_auc": 0.5995703544575725
+    },
+    {
+      "epoch": 15,
+      "loss": 0.6310556975888534,
+      "validation_auc": 0.5939849624060151
+    },
+    {
+      "epoch": 16,
+      "loss": 0.6255872783153457,
+      "validation_auc": 0.5954887218045112
+    },
+    {
+      "epoch": 17,
+      "loss": 0.6233085947044206,
+      "validation_auc": 0.5997851772287862
+    }
+  ],
+  "seconds": 68.85735940933228,
+  "method": "DegradeMaster network, supervised training on original matched data and real labels only"
+}

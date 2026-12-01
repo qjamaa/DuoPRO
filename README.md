@@ -63,3 +63,23 @@ The supplied training and replay commands cover DuoPRO. Dedicated third-party me
 ## Reproduction checks
 
 Full internal-test replay covers all 567 records for each of three CatBoost, LightGBM and DL models. Saved-result checks also cover class balancing, ablations, the common-data and grouped fusion comparisons, external classification and source-pair effects, target-input controls, protein coverage and publication-level bootstrap intervals.
+
+## Protein sequence encoding
+
+The experimental residue encoder is provided as `src/encode_sequences.py`. It accepts the packaged modeling JSON/CSV or a sequence catalog and uses local ESM-2 weights:
+
+```sh
+python src/encode_sequences.py --input data/dl_corrected_3761.json --checkpoint /path/to/esm2_t30_150M_UR50D.pt --output rerun/protein_vectors.pt --device cpu
+```
+
+Install `requirements-encoder.txt` in the DL environment. Model checkpoint SHA-256: `881c7176cf198ef8dec26a3c375d40eb58d0c33df95c22562ca6cc6d3f812c62`. The original encoder functions are unchanged: layer 30, 640 dimensions, no BOS/EOS residues, nonoverlapping chunks of at most 1,022 residues, float32 residue pooling and chunk-length weighting. CUDA inference uses float16 autocast; hardware/backend differences can produce small floating-point differences from the supplied caches.
+
+`settings/database_export.json` identifies the actual PROTAC-DB download by filename, date and SHA-256. `results/S1/bmx_label_provenance.csv` lists all 17 Table 1 compounds, including the five excluded because DC50 <100 nM and Dmax is unreported.
+
+## Review access
+
+This repository is private during manuscript preparation. Review materials are supplied as the accompanying reproducibility ZIP, with a SHA-256 file and a complete internal file manifest. The manuscript version identifies the repository tag; reviewer access can use the supplied archive independently of GitHub permissions.
+
+## Comparator implementation adapters
+
+`comparators/` now includes the actual training operations used for DeepPROTACs, PROTAC-STAN, supervised DegradeMaster, SE3-PROTACs and four-head RP-PROTAC, together with existing training histories, fixed input maps and saved-run diagnostics. Configure paths as documented in `comparators/README.md`. These adapters require the identified upstream code and model-specific assets; the core DuoPRO installation is separate.

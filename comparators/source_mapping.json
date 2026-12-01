@@ -1,0 +1,42 @@
+[
+  {
+    "file": "deep.py",
+    "experimental_source_sha256": "9db531ae538a7fe41572d4b057008aad50693e3abd966821be5bb3aceeb1c712",
+    "changes": "Path configuration and local helper module names only; training operations retained."
+  },
+  {
+    "file": "stan.py",
+    "experimental_source_sha256": "aa77fffea724978c00aae3e33d7aa8c9f244f006bf417a9a24d5dfa67ca3b604",
+    "changes": "Path configuration and local helper module names only; training operations retained."
+  },
+  {
+    "file": "degrademaster.py",
+    "experimental_source_sha256": "8d9d7b82ee2dea91b5aaa57b7688a95806cb471dd6eccc0d831ec9515462414b",
+    "changes": "Path configuration and local helper module names only; training operations retained."
+  },
+  {
+    "file": "se3.py",
+    "experimental_source_sha256": "d033936fb800f6cfe339a1c6b5b6d75de813a95d4e3c560459febb2a64c2f54a",
+    "changes": "Path configuration and local helper module names only; training operations retained."
+  },
+  {
+    "file": "graph_cache.py",
+    "experimental_source_sha256": "930039cdff54246cf62d37ce60ff88fa5727afa837ed59761a6923172e67dd42",
+    "changes": "Path configuration and local helper module names only; training operations retained."
+  },
+  {
+    "file": "training_resume.py",
+    "experimental_source_sha256": "76adf9d0c4f8e2728311b22440ed3506d8f443931032b9551449b6f9750985db",
+    "changes": "Path configuration and local helper module names only; training operations retained."
+  },
+  {
+    "file": "se3_memory_equivalent.py",
+    "experimental_source_sha256": "0285ac29fdd9f7d68cbb4b21d2fb3ff7c82f887ed3d43a83732d146177b10c0d",
+    "changes": "Path configuration and local helper module names only; training operations retained."
+  },
+  {
+    "file": "se3_sorted_pair_means.py",
+    "experimental_source_sha256": "8ec84e121c79d05bb22ca1a09ce64343fd2a38969c779b7df8359fe5bc372393",
+    "changes": "Path configuration and local helper module names only; training operations retained."
+  }
+]

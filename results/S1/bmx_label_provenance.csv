@@ -1,0 +1,18 @@
+﻿compound,doi,source_location,cell,dc50_raw,dc50_unit,dmax,decision
+10a,10.1021/acsmedchemlett.6c00133,Table 1,H446DDPR,=0.63,µM,not reported,negative
+10b,10.1021/acsmedchemlett.6c00133,Table 1,H446DDPR,=0.62,µM,not reported,negative
+10c,10.1021/acsmedchemlett.6c00133,Table 1,H446DDPR,=0.007,µM,not reported,excluded: DC50 below 100 nM; Dmax not reported
+10d,10.1021/acsmedchemlett.6c00133,Table 1,H446DDPR,=0.07,µM,not reported,excluded: DC50 below 100 nM; Dmax not reported
+10e,10.1021/acsmedchemlett.6c00133,Table 1,H446DDPR,=0.12,µM,not reported,negative
+10f,10.1021/acsmedchemlett.6c00133,Table 1,H446DDPR,>1.0,µM,not reported,negative
+10g,10.1021/acsmedchemlett.6c00133,Table 1,H446DDPR,>1.0,µM,not reported,negative
+10h,10.1021/acsmedchemlett.6c00133,Table 1,H446DDPR,>1.0,µM,not reported,negative
+10i,10.1021/acsmedchemlett.6c00133,Table 1,H446DDPR,>1.0,µM,not reported,negative
+11a,10.1021/acsmedchemlett.6c00133,Table 1,H446DDPR,=0.02,µM,not reported,excluded: DC50 below 100 nM; Dmax not reported
+11b,10.1021/acsmedchemlett.6c00133,Table 1,H446DDPR,=0.11,µM,not reported,negative
+11c,10.1021/acsmedchemlett.6c00133,Table 1,H446DDPR,=0.08,µM,not reported,excluded: DC50 below 100 nM; Dmax not reported
+15a,10.1021/acsmedchemlett.6c00133,Table 1,H446DDPR,>1.0,µM,not reported,negative
+15b,10.1021/acsmedchemlett.6c00133,Table 1,H446DDPR,=0.43,µM,not reported,negative
+22,10.1021/acsmedchemlett.6c00133,Table 1,H446DDPR,=0.18,µM,not reported,negative
+23a,10.1021/acsmedchemlett.6c00133,Table 1,H446DDPR,=0.22,µM,not reported,negative
+23b,10.1021/acsmedchemlett.6c00133,Table 1,H446DDPR,=0.02,µM,not reported,excluded: DC50 below 100 nM; Dmax not reported
