@@ -1,0 +1,180 @@
+{
+  "epoch": 18,
+  "best_auc": 0.6479521596971263,
+  "best_epoch": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.6515108884927758,
+      "validation_auc": 0.6372827396317329,
+      "lr_used": 0.0003,
+      "lr_next": 0.0003,
+      "improved": true,
+      "stale": 0
+    },
+    {
+      "epoch": 2,
+      "loss": 0.6479182710621869,
+      "validation_auc": 0.6368525210807091,
+      "lr_used": 0.0003,
+      "lr_next": 0.0003,
+      "improved": false,
+      "stale": 1
+    },
+    {
+      "epoch": 3,
+      "loss": 0.635676567265993,
+      "validation_auc": 0.6479521596971263,
+      "lr_used": 0.0003,
+      "lr_next": 0.0003,
+      "improved": true,
+      "stale": 0
+    },
+    {
+      "epoch": 4,
+      "loss": 0.6200585032216539,
+      "validation_auc": 0.6467475477542591,
+      "lr_used": 0.0003,
+      "lr_next": 0.0003,
+      "improved": false,
+      "stale": 1
+    },
+    {
+      "epoch": 5,
+      "loss": 0.6194825517154922,
+      "validation_auc": 0.6476940285665118,
+      "lr_used": 0.0003,
+      "lr_next": 0.0003,
+      "improved": false,
+      "stale": 2
+    },
+    {
+      "epoch": 6,
+      "loss": 0.6127267961836359,
+      "validation_auc": 0.64046635690931,
+      "lr_used": 0.0003,
+      "lr_next": 0.0003,
+      "improved": false,
+      "stale": 3
+    },
+    {
+      "epoch": 7,
+      "loss": 0.6114468864210133,
+      "validation_auc": 0.6370246085011185,
+      "lr_used": 0.0003,
+      "lr_next": 0.0003,
+      "improved": false,
+      "stale": 4
+    },
+    {
+      "epoch": 8,
+      "loss": 0.6053737337877745,
+      "validation_auc": 0.6319480295990363,
+      "lr_used": 0.0003,
+      "lr_next": 0.0003,
+      "improved": false,
+      "stale": 5
+    },
+    {
+      "epoch": 9,
+      "loss": 0.5954913360967273,
+      "validation_auc": 0.6364223025296851,
+      "lr_used": 0.0003,
+      "lr_next": 0.00015,
+      "improved": false,
+      "stale": 6
+    },
+    {
+      "epoch": 10,
+      "loss": 0.5942607396654219,
+      "validation_auc": 0.6321201170194459,
+      "lr_used": 0.00015,
+      "lr_next": 0.00015,
+      "improved": false,
+      "stale": 7
+    },
+    {
+      "epoch": 11,
+      "loss": 0.5896091332610786,
+      "validation_auc": 0.632894510411289,
+      "lr_used": 0.00015,
+      "lr_next": 0.00015,
+      "improved": false,
+      "stale": 8
+    },
+    {
+      "epoch": 12,
+      "loss": 0.5880487211673879,
+      "validation_auc": 0.6375408707623473,
+      "lr_used": 0.00015,
+      "lr_next": 0.00015,
+      "improved": false,
+      "stale": 9
+    },
+    {
+      "epoch": 13,
+      "loss": 0.5802833928096001,
+      "validation_auc": 0.6347874720357942,
+      "lr_used": 0.00015,
+      "lr_next": 0.00015,
+      "improved": false,
+      "stale": 10
+    },
+    {
+      "epoch": 14,
+      "loss": 0.5873445418293243,
+      "validation_auc": 0.6421872311134056,
+      "lr_used": 0.00015,
+      "lr_next": 0.00015,
+      "improved": false,
+      "stale": 11
+    },
+    {
+      "epoch": 15,
+      "loss": 0.5798227700031603,
+      "validation_auc": 0.6371106522113233,
+      "lr_used": 0.00015,
+      "lr_next": 7.5e-05,
+      "improved": false,
+      "stale": 12
+    },
+    {
+      "epoch": 16,
+      "loss": 0.5764760983625083,
+      "validation_auc": 0.6435639304766821,
+      "lr_used": 7.5e-05,
+      "lr_next": 7.5e-05,
+      "improved": false,
+      "stale": 13
+    },
+    {
+      "epoch": 17,
+      "loss": 0.572437405104102,
+      "validation_auc": 0.645198760970573,
+      "lr_used": 7.5e-05,
+      "lr_next": 7.5e-05,
+      "improved": false,
+      "stale": 14
+    },
+    {
+      "epoch": 18,
+      "loss": 0.5692544191382652,
+      "validation_auc": 0.6474358974358975,
+      "lr_used": 7.5e-05,
+      "lr_next": 7.5e-05,
+      "improved": false,
+      "stale": 15
+    }
+  ],
+  "task": {
+    "cohort": "main",
+    "mode": "full_graph_only",
+    "balance": "normal",
+    "seed": 2025
+  },
+  "train_before": 2967,
+  "train_after": 2967,
+  "positive_weight": null,
+  "selected_state_sha256": "afd85fe88212c10dd6a577e42fe23e0c0538921caaf3c78a462a2c61433917b3",
+  "checkpoint_sha256": "696af41867e64a7a97bbb315425374b1af9636f49912e71c3637c89996c775ef"
+}

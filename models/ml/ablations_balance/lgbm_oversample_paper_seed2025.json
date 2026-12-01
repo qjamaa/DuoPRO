@@ -1,0 +1,58 @@
+{
+  "run_name": "lgbm_oversample_paper_seed2025",
+  "module": "traditional_ml_class_balance",
+  "algorithm": "lgbm",
+  "strategy": "oversample",
+  "seed": 2025,
+  "split": "paper",
+  "preprocessing_scope": "fit on the original seed-specific training subset before resampling",
+  "resampling_scope": "training rows only; validation and test rows unchanged",
+  "training_counts": {
+    "original": 2038,
+    "selected": 2658,
+    "positive": 1329,
+    "negative": 1329,
+    "positive_weight": 1.0
+  },
+  "validation_metrics": {
+    "accuracy": 0.8414096916299559,
+    "log_loss": 0.3833753701132873,
+    "precision": 0.7763157894736842,
+    "recall": 0.7564102564102564,
+    "f1": 0.7662337662337663,
+    "auc": 0.8979521596971262
+  },
+  "test_metrics": {
+    "accuracy": 0.8306878306878307,
+    "log_loss": 0.3969436461926136,
+    "precision": 0.7712765957446809,
+    "recall": 0.7323232323232324,
+    "f1": 0.7512953367875648,
+    "auc": 0.8884235306999535
+  },
+  "data_sha256": "c19f173d816537c17047cf2ac56d5c6f8fe16db83620177dd51d47b70c493688",
+  "split_sha256": "c35123065dd6488ceb96de58b893c3b77f49c2ba3f0b443b648acba9655c69a7",
+  "artifacts": {
+    "model": "lgbm_oversample_paper_seed2025.joblib",
+    "model_sha256": "ede552568f271b66c7ab3a62923848cfe15502640ed021605406d863dcc283d7",
+    "predictions": "lgbm_oversample_paper_seed2025_predictions.csv",
+    "predictions_sha256": "7c6aa31cf0a1000dd4000079a12d1efc6191b83b1d799dd91d86cbfcce418abd"
+  },
+  "verification": {
+    "model_reloaded": true,
+    "maximum_reloaded_probability_delta": 0.0
+  },
+  "runtime": {
+    "started_at": "2026-09-24T07:04:42.810314+00:00",
+    "finished_at": "2026-09-24T07:04:43.328309+00:00",
+    "elapsed_seconds": 0.517995,
+    "python": "3.12.13",
+    "python_executable": "D:\\conda_envs\\protac_ml_rdkit_2024_03_6\\Scripts\\python.exe",
+    "numpy": "1.26.4",
+    "pandas": "2.1.4",
+    "scikit_learn": "1.4.2",
+    "lightgbm": "4.5.0",
+    "catboost": "1.2.7",
+    "rdkit": "2024.03.6"
+  }
+}

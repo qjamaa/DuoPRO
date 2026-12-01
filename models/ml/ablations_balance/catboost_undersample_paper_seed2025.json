@@ -1,0 +1,58 @@
+{
+  "run_name": "catboost_undersample_paper_seed2025",
+  "module": "traditional_ml_class_balance",
+  "algorithm": "catboost",
+  "strategy": "undersample",
+  "seed": 2025,
+  "split": "paper",
+  "preprocessing_scope": "fit on the original seed-specific training subset before resampling",
+  "resampling_scope": "training rows only; validation and test rows unchanged",
+  "training_counts": {
+    "original": 2038,
+    "selected": 1418,
+    "positive": 709,
+    "negative": 709,
+    "positive_weight": 1.0
+  },
+  "validation_metrics": {
+    "accuracy": 0.8281938325991189,
+    "log_loss": 0.43002683861942015,
+    "precision": 0.7191011235955056,
+    "recall": 0.8205128205128205,
+    "f1": 0.7664670658682635,
+    "auc": 0.8881431767337807
+  },
+  "test_metrics": {
+    "accuracy": 0.8130511463844797,
+    "log_loss": 0.4356881270259934,
+    "precision": 0.6949152542372882,
+    "recall": 0.8282828282828283,
+    "f1": 0.7557603686635944,
+    "auc": 0.8824765267854698
+  },
+  "data_sha256": "c19f173d816537c17047cf2ac56d5c6f8fe16db83620177dd51d47b70c493688",
+  "split_sha256": "c35123065dd6488ceb96de58b893c3b77f49c2ba3f0b443b648acba9655c69a7",
+  "artifacts": {
+    "model": "catboost_undersample_paper_seed2025.joblib",
+    "model_sha256": "5c73a332b7aeed98c75499169240d567472e1a334839ee0ea0706e71355e4d18",
+    "predictions": "catboost_undersample_paper_seed2025_predictions.csv",
+    "predictions_sha256": "f95699292fcf0f92a00eaab36cc210f8600a80af7dfca8674af4b9bb1c84b917"
+  },
+  "verification": {
+    "model_reloaded": true,
+    "maximum_reloaded_probability_delta": 0.0
+  },
+  "runtime": {
+    "started_at": "2026-09-24T07:01:55.630295+00:00",
+    "finished_at": "2026-09-24T07:02:21.825601+00:00",
+    "elapsed_seconds": 26.195306,
+    "python": "3.12.13",
+    "python_executable": "D:\\conda_envs\\protac_ml_rdkit_2024_03_6\\Scripts\\python.exe",
+    "numpy": "1.26.4",
+    "pandas": "2.1.4",
+    "scikit_learn": "1.4.2",
+    "lightgbm": "4.5.0",
+    "catboost": "1.2.7",
+    "rdkit": "2024.03.6"
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "name": "PHOTAC-I-3",
+    "target": "BRD3",
+    "seed": 2025,
+    "normal": 0.9986314177513123,
+    "no_linker": 0.9667506814002991,
+    "train_matches": 1
+  },
+  {
+    "name": "PHOTAC-I-10",
+    "target": "BRD4",
+    "seed": 2025,
+    "normal": 0.999021053314209,
+    "no_linker": 0.9956033229827881,
+    "train_matches": 0
+  },
+  {
+    "name": "PHOTAC-I-12",
+    "target": "BRD4",
+    "seed": 2025,
+    "normal": 0.9992755055427551,
+    "no_linker": 0.9930451512336731,
+    "train_matches": 0
+  },
+  {
+    "name": "PHOTAC-I-3",
+    "target": "BRD3",
+    "seed": 2026,
+    "normal": 0.7939372062683105,
+    "no_linker": 0.3915996551513672,
+    "train_matches": 2
+  },
+  {
+    "name": "PHOTAC-I-10",
+    "target": "BRD4",
+    "seed": 2026,
+    "normal": 0.9448295831680298,
+    "no_linker": 0.38737374544143677,
+    "train_matches": 0
+  },
+  {
+    "name": "PHOTAC-I-12",
+    "target": "BRD4",
+    "seed": 2026,
+    "normal": 0.9457980394363403,
+    "no_linker": 0.38356518745422363,
+    "train_matches": 0
+  },
+  {
+    "name": "PHOTAC-I-3",
+    "target": "BRD3",
+    "seed": 2027,
+    "normal": 0.987575113773346,
+    "no_linker": 0.9740527868270874,
+    "train_matches": 2
+  },
+  {
+    "name": "PHOTAC-I-10",
+    "target": "BRD4",
+    "seed": 2027,
+    "normal": 0.8616797924041748,
+    "no_linker": 0.9846396446228027,
+    "train_matches": 0
+  },
+  {
+    "name": "PHOTAC-I-12",
+    "target": "BRD4",
+    "seed": 2027,
+    "normal": 0.8753612637519836,
+    "no_linker": 0.9815717935562134,
+    "train_matches": 0
+  }
+]

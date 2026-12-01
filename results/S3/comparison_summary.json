@@ -1,0 +1,342 @@
+{
+  "provenance": {
+    "protocol": "Original common1797/test375 membership and current journal comparator settings",
+    "aggregation": "Compute each metric separately per seed, then mean and sample SD (ddof=1).",
+    "fusion": "Pair ML and repaired full-E3 DL from the same seed; ML 0.60 and DL 0.40; no tuning.",
+    "dl": "Current repaired full-E3 model, original common1797 records, no supplementary929.",
+    "train_validation": {
+      "2025": {
+        "train": 1280,
+        "validation": 142,
+        "test": 375
+      },
+      "2026": {
+        "train": 1278,
+        "validation": 144,
+        "test": 375
+      },
+      "2027": {
+        "train": 1280,
+        "validation": 142,
+        "test": 375
+      }
+    },
+    "positive": 134,
+    "negative": 241,
+    "se3": "Re-trained using repaired component SMILES; fixed common1797/test375 partitions and original hyperparameters; seeds 2025, 2026, 2027.",
+    "source_versions": "settings/comparator_versions.json",
+    "prediction_sha256": "3915af7278613ff5f28d8a3ffb81453bd86b3821f63f4be3a5c2fa63cc5daca5"
+  },
+  "summaries": [
+    {
+      "model": "CatBoost + DL",
+      "mean": {
+        "auroc": 0.8926116306434632,
+        "accuracy": 0.8444444444444444,
+        "precision": 0.7817170663885992,
+        "recall": 0.7835820895522388,
+        "f1": 0.7826102980130925
+      },
+      "sd": {
+        "auroc": 0.005948359757273234,
+        "accuracy": 0.003079201435677985,
+        "precision": 0.007878220869362585,
+        "recall": 0.007462686567164145,
+        "f1": 0.003755715939435648
+      }
+    },
+    {
+      "model": "LightGBM + DL",
+      "mean": {
+        "auroc": 0.8955843190685576,
+        "accuracy": 0.8497777777777779,
+        "precision": 0.7971695272508281,
+        "recall": 0.7786069651741294,
+        "f1": 0.7874001321124982
+      },
+      "sd": {
+        "auroc": 0.0027874114424891005,
+        "accuracy": 0.01110221866381937,
+        "precision": 0.025502001926050226,
+        "recall": 0.02620809391256902,
+        "f1": 0.014919793903020036
+      }
+    },
+    {
+      "model": "DeepPROTACs",
+      "mean": {
+        "auroc": 0.8193627299188703,
+        "accuracy": 0.7679999999999999,
+        "precision": 0.7018010390231426,
+        "recall": 0.63681592039801,
+        "f1": 0.6598887691461647
+      },
+      "sd": {
+        "auroc": 0.007595438059951951,
+        "accuracy": 0.00961480340123734,
+        "precision": 0.06754164502499573,
+        "recall": 0.10823039760103034,
+        "f1": 0.029704059645491297
+      }
+    },
+    {
+      "model": "PROTAC-STAN",
+      "mean": {
+        "auroc": 0.8236204867777297,
+        "accuracy": 0.7599999999999999,
+        "precision": 0.6633855433555359,
+        "recall": 0.6840796019900498,
+        "f1": 0.6708879406269327
+      },
+      "sd": {
+        "auroc": 0.0024619036613985736,
+        "accuracy": 0.02278400998751342,
+        "precision": 0.0526821348321968,
+        "recall": 0.053986404015449546,
+        "f1": 0.010430388570657968
+      }
+    },
+    {
+      "model": "RP-PROTAC",
+      "mean": {
+        "auroc": 0.8829813587663343,
+        "accuracy": 0.824,
+        "precision": 0.7241929378015189,
+        "recall": 0.8208955223880597,
+        "f1": 0.7692530260430651
+      },
+      "sd": {
+        "auroc": 0.011596943149216202,
+        "accuracy": 0.007055336829505553,
+        "precision": 0.017631993227932182,
+        "recall": 0.01974441276913873,
+        "f1": 0.006292675172592473
+      }
+    },
+    {
+      "model": "SE3-PROTACs",
+      "mean": {
+        "auroc": 0.8133502611424207,
+        "accuracy": 0.7386666666666667,
+        "precision": 0.6309728442698241,
+        "recall": 0.7761194029850746,
+        "f1": 0.689661102214376
+      },
+      "sd": {
+        "auroc": 0.08282288039543585,
+        "accuracy": 0.12752690347966233,
+        "precision": 0.15318942998138535,
+        "recall": 0.0269070990706268,
+        "f1": 0.10429537892531729
+      }
+    },
+    {
+      "model": "DegradeMaster (sup.)",
+      "mean": {
+        "auroc": 0.6359798517784522,
+        "accuracy": 0.6542222222222223,
+        "precision": 0.1948051948051948,
+        "recall": 0.11194029850746269,
+        "f1": 0.14218009478672985
+      },
+      "sd": {
+        "auroc": 0.037472486953578014,
+        "accuracy": 0.020014809331907003,
+        "precision": 0.3374124949809501,
+        "recall": 0.19388628442935196,
+        "f1": 0.246263147995575
+      }
+    }
+  ],
+  "per_seed": [
+    {
+      "model": "CatBoost + DL",
+      "seed": 2025,
+      "auroc": 0.8993930761132098,
+      "accuracy": 0.848,
+      "precision": 0.7894736842105263,
+      "recall": 0.7835820895522388,
+      "f1": 0.7865168539325843
+    },
+    {
+      "model": "LightGBM + DL",
+      "seed": 2025,
+      "auroc": 0.8984021799715117,
+      "accuracy": 0.8586666666666667,
+      "precision": 0.8,
+      "recall": 0.8059701492537313,
+      "f1": 0.8029739776951673
+    },
+    {
+      "model": "DeepPROTACs",
+      "seed": 2025,
+      "auroc": 0.8131541462810429,
+      "accuracy": 0.776,
+      "precision": 0.7717391304347826,
+      "recall": 0.5298507462686567,
+      "f1": 0.6283185840707964
+    },
+    {
+      "model": "PROTAC-STAN",
+      "seed": 2025,
+      "auroc": 0.8208645568836316,
+      "accuracy": 0.736,
+      "precision": 0.6060606060606061,
+      "recall": 0.746268656716418,
+      "f1": 0.6688963210702341
+    },
+    {
+      "model": "RP-PROTAC",
+      "seed": 2025,
+      "auroc": 0.8959249396172664,
+      "accuracy": 0.8186666666666667,
+      "precision": 0.70625,
+      "recall": 0.8432835820895522,
+      "f1": 0.7687074829931972
+    },
+    {
+      "model": "SE3-PROTACs",
+      "seed": 2025,
+      "auroc": 0.8658574348176131,
+      "accuracy": 0.8373333333333334,
+      "precision": 0.7552447552447552,
+      "recall": 0.8059701492537313,
+      "f1": 0.779783393501805
+    },
+    {
+      "model": "DegradeMaster (sup.)",
+      "seed": 2025,
+      "auroc": 0.6577692450610021,
+      "accuracy": 0.6773333333333333,
+      "precision": 0.5844155844155844,
+      "recall": 0.3358208955223881,
+      "f1": 0.4265402843601896
+    },
+    {
+      "model": "CatBoost + DL",
+      "seed": 2026,
+      "auroc": 0.8901653557936459,
+      "accuracy": 0.8426666666666667,
+      "precision": 0.7737226277372263,
+      "recall": 0.7910447761194029,
+      "f1": 0.7822878228782287
+    },
+    {
+      "model": "LightGBM + DL",
+      "seed": 2026,
+      "auroc": 0.8955223880597014,
+      "accuracy": 0.8373333333333334,
+      "precision": 0.7703703703703704,
+      "recall": 0.7761194029850746,
+      "f1": 0.7732342007434945
+    },
+    {
+      "model": "DeepPROTACs",
+      "seed": 2026,
+      "auroc": 0.8278317953799467,
+      "accuracy": 0.7573333333333333,
+      "precision": 0.6369426751592356,
+      "recall": 0.746268656716418,
+      "f1": 0.6872852233676976
+    },
+    {
+      "model": "PROTAC-STAN",
+      "seed": 2026,
+      "auroc": 0.8256022790611259,
+      "accuracy": 0.7813333333333333,
+      "precision": 0.7096774193548387,
+      "recall": 0.6567164179104478,
+      "f1": 0.6821705426356589
+    },
+    {
+      "model": "RP-PROTAC",
+      "seed": 2026,
+      "auroc": 0.8794822567659627,
+      "accuracy": 0.8213333333333334,
+      "precision": 0.7248322147651006,
+      "recall": 0.8059701492537313,
+      "f1": 0.7632508833922261
+    },
+    {
+      "model": "SE3-PROTACs",
+      "seed": 2026,
+      "auroc": 0.7178732891558803,
+      "accuracy": 0.5946666666666667,
+      "precision": 0.45982142857142855,
+      "recall": 0.7686567164179104,
+      "f1": 0.5754189944134078
+    },
+    {
+      "model": "DegradeMaster (sup.)",
+      "seed": 2026,
+      "auroc": 0.5927107202576329,
+      "accuracy": 0.6426666666666667,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "model": "CatBoost + DL",
+      "seed": 2027,
+      "auroc": 0.8882764600235338,
+      "accuracy": 0.8426666666666667,
+      "precision": 0.7819548872180451,
+      "recall": 0.7761194029850746,
+      "f1": 0.7790262172284644
+    },
+    {
+      "model": "LightGBM + DL",
+      "seed": 2027,
+      "auroc": 0.8928283891744596,
+      "accuracy": 0.8533333333333334,
+      "precision": 0.8211382113821138,
+      "recall": 0.753731343283582,
+      "f1": 0.7859922178988327
+    },
+    {
+      "model": "DeepPROTACs",
+      "seed": 2027,
+      "auroc": 0.8171022480956215,
+      "accuracy": 0.7706666666666667,
+      "precision": 0.6967213114754098,
+      "recall": 0.6343283582089553,
+      "f1": 0.6640625
+    },
+    {
+      "model": "PROTAC-STAN",
+      "seed": 2027,
+      "auroc": 0.8243946243884314,
+      "accuracy": 0.7626666666666667,
+      "precision": 0.6744186046511628,
+      "recall": 0.6492537313432836,
+      "f1": 0.6615969581749049
+    },
+    {
+      "model": "RP-PROTAC",
+      "seed": 2027,
+      "auroc": 0.8735368799157738,
+      "accuracy": 0.832,
+      "precision": 0.7414965986394558,
+      "recall": 0.8134328358208955,
+      "f1": 0.7758007117437722
+    },
+    {
+      "model": "SE3-PROTACs",
+      "seed": 2027,
+      "auroc": 0.8563200594537685,
+      "accuracy": 0.784,
+      "precision": 0.6778523489932886,
+      "recall": 0.753731343283582,
+      "f1": 0.7137809187279152
+    },
+    {
+      "model": "DegradeMaster (sup.)",
+      "seed": 2027,
+      "auroc": 0.6574595900167214,
+      "accuracy": 0.6426666666666667,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  ]
+}

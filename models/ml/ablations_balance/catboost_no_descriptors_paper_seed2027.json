@@ -1,0 +1,29 @@
+{
+  "run_name": "catboost_no_descriptors_paper_seed2027",
+  "algorithm": "catboost",
+  "feature_set": "no_descriptors",
+  "seed": 2027,
+  "split": "paper",
+  "features": {
+    "tfidf": true,
+    "descriptors": false,
+    "categories": true,
+    "tfidf_vocabulary_size": 1449
+  },
+  "test_metrics": {
+    "accuracy": 0.8536155202821869,
+    "log_loss": 0.36902376711688584,
+    "precision": 0.8362573099415205,
+    "recall": 0.7222222222222222,
+    "f1": 0.7750677506775068,
+    "auc": 0.9031575921819824
+  },
+  "data_sha256": "c19f173d816537c17047cf2ac56d5c6f8fe16db83620177dd51d47b70c493688",
+  "split_sha256": "c35123065dd6488ceb96de58b893c3b77f49c2ba3f0b443b648acba9655c69a7",
+  "artifacts": {
+    "model": "catboost_no_descriptors_paper_seed2027.joblib",
+    "model_sha256": "1fe0b327adbcb19fdb83564a8926d81e8e8f67bf8d98ee9a9ab3f27da5c1ca8b",
+    "predictions": "catboost_no_descriptors_paper_seed2027_predictions.csv",
+    "predictions_sha256": "3f08b4e2661dfa9170d3835067795f395207d4fe1bb7ee282e182d02bb92a815"
+  }
+}
