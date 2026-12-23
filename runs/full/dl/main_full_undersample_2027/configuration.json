@@ -1,0 +1,7 @@
+{
+  "cohort": "main",
+  "mode": "full",
+  "balance": "undersample",
+  "seed": 2027,
+  "training_seed": 2027
+}

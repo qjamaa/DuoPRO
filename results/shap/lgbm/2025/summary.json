@@ -1,0 +1,10 @@
+{
+  "seed": 2025,
+  "algorithm": "lgbm",
+  "mean_absolute": {
+    "TF-IDF": 2.131460428237915,
+    "descriptors": 0.48251789808273315,
+    "protein_categories": 0.15475986897945404
+  },
+  "max_additivity_error": 5.01181647294402e-07
+}

@@ -1,21 +1,26 @@
 from __future__ import annotations
 
-
 import json
-
 from pathlib import Path
 
 import joblib
-
 import numpy as np
-
 import pandas as pd
-
 from scipy import sparse
-
 from sklearn.preprocessing import OneHotEncoder
 
-from feature_model import CATEGORICAL_COLUMNS, DATA_PATH, DESCRIPTOR_NAMES, SPLIT_PATHS, build_model, file_sha256, make_vectorizer, metric_values, normalized_categories, split_positions, write_predictions
+from feature_model import (
+    CATEGORICAL_COLUMNS,
+    DATA_PATH,
+    DESCRIPTOR_NAMES,
+    SPLIT_PATHS,
+    build_model,
+    make_vectorizer,
+    metric_values,
+    normalized_categories,
+    split_positions,
+    write_predictions,
+)
 
 FEATURE_SETS = {
     "no_tfidf": (False, True, True),
@@ -26,8 +31,10 @@ FEATURE_SETS = {
     "categories_only": (False, False, True),
 }
 
+
 def one_hot() -> OneHotEncoder:
     return OneHotEncoder(handle_unknown="ignore", sparse_output=True, dtype=np.float32)
+
 
 def prepare_features(rows, descriptors, positions, algorithm, feature_set):
     use_text, use_descriptors, use_categories = FEATURE_SETS[feature_set]
@@ -43,7 +50,7 @@ def prepare_features(rows, descriptors, positions, algorithm, feature_set):
             vectorizer.transform(smiles.iloc[test_pos]),
         )
 
-    split_positions_list = (train_pos, validation_pos, test_pos)
+    split_positions = (train_pos, validation_pos, test_pos)
     if algorithm == "lgbm":
         encoder = one_hot() if use_categories else None
         encoded_categories = None
@@ -54,7 +61,7 @@ def prepare_features(rows, descriptors, positions, algorithm, feature_set):
                 encoder.transform(categories.iloc[test_pos]),
             )
         matrices = []
-        for index, selected in enumerate(split_positions_list):
+        for index, selected in enumerate(split_positions):
             blocks = []
             if text is not None:
                 blocks.append(text[index])
@@ -71,7 +78,7 @@ def prepare_features(rows, descriptors, positions, algorithm, feature_set):
         numeric_names.extend(f"smiles_tfidf_{i}" for i in range(text[0].shape[1]))
     if use_descriptors:
         numeric_names.extend(DESCRIPTOR_NAMES)
-    for index, selected in enumerate(split_positions_list):
+    for index, selected in enumerate(split_positions):
         numeric_blocks = []
         if text is not None:
             numeric_blocks.append(text[index].toarray().astype(np.float32))
@@ -89,15 +96,14 @@ def prepare_features(rows, descriptors, positions, algorithm, feature_set):
     cat_indices = list(range(len(numeric_names), len(numeric_names) + (2 if use_categories else 0)))
     return {"vectorizer": vectorizer, "numeric_columns": numeric_names}, (*frames, cat_indices)
 
+
 def train_run(output_dir, rows, descriptors, algorithm, feature_set, seed):
     split_name = "paper"
     positions = split_positions(rows, seed, SPLIT_PATHS[split_name], split_name)
     train_pos, validation_pos, test_pos = positions
     labels = rows["label"].astype(int).to_numpy()
     indexes = rows["recovered_index"].astype(int).to_numpy()
-    preprocessing, prepared = prepare_features(
-        rows, descriptors, positions, algorithm, feature_set
-    )
+    preprocessing, prepared = prepare_features(rows, descriptors, positions, algorithm, feature_set)
     train_x, validation_x, test_x, cat_indices = prepared
     model = build_model(algorithm, seed)
     if algorithm == "catboost":
@@ -120,10 +126,10 @@ def train_run(output_dir, rows, descriptors, algorithm, feature_set, seed):
         )
     probabilities = model.predict_proba(test_x)[:, 1]
     metrics = metric_values(labels[test_pos], probabilities)
-    run_name = f"{algorithm}_{feature_set}_paper_seed{seed}"
-    model_path = output_dir / f"{run_name}.joblib"
-    predictions_path = output_dir / f"{run_name}_predictions.csv"
-    report_path = output_dir / f"{run_name}.json"
+    run_name = f"{algorithm}_{feature_set}_{seed}"
+    model_path = output_dir / "model.joblib"
+    predictions_path = output_dir / "test_predictions.csv"
+    report_path = output_dir / "metrics.json"
     joblib.dump(
         {
             "model": model,
@@ -154,18 +160,17 @@ def train_run(output_dir, rows, descriptors, algorithm, feature_set, seed):
             ),
         },
         "test_metrics": metrics,
-        "data_sha256": file_sha256(DATA_PATH),
-        "split_sha256": file_sha256(SPLIT_PATHS[split_name]),
         "artifacts": {
             "model": model_path.name,
-            "model_sha256": file_sha256(model_path),
             "predictions": predictions_path.name,
-            "predictions_sha256": file_sha256(predictions_path),
         },
     }
+    history = model.get_evals_result() if algorithm == "catboost" else model.evals_result_
+    (output_dir / "history.json").write_text(json.dumps(history, indent=2), encoding="utf-8")
     report_path.write_text(json.dumps(report, indent=2), encoding="utf-8")
     print(f"{run_name}: AUC={metrics['auc']:.4f}, F1={metrics['f1']:.4f}", flush=True)
     return report
+
 
 def summarize(output_dir: Path, reports: list[dict]) -> None:
     rows = []

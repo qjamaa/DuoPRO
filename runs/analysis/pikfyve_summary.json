@@ -1,0 +1,9 @@
+{
+  "n": 19,
+  "increased": 4,
+  "decreased": 10,
+  "unchanged": 5,
+  "mean_absolute_change": 16.105263157894736,
+  "non_tied": 138,
+  "reversals": 21
+}

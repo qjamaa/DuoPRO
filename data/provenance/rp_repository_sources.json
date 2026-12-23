@@ -1,0 +1,28 @@
+{
+  "unseen_both.csv": {
+    "origin": "https://github.com/GIST-CSBL/RP-PROTAC/tree/main/data",
+    "package_file": "data/raw/rp/author_repository/unseen_both.csv"
+  },
+  "unseen_pair.csv": {
+    "origin": "https://github.com/GIST-CSBL/RP-PROTAC/tree/main/data",
+    "package_file": "data/raw/rp/author_repository/unseen_pair.csv"
+  },
+  "unseen_poi.csv": {
+    "origin": "https://github.com/GIST-CSBL/RP-PROTAC/tree/main/data",
+    "package_file": "data/raw/rp/author_repository/unseen_poi.csv"
+  },
+  "unseen_protac.csv": {
+    "origin": "https://github.com/GIST-CSBL/RP-PROTAC/tree/main/data",
+    "package_file": "data/raw/rp/author_repository/unseen_protac.csv"
+  },
+  "historical_exclusion_pool": {
+    "rows": 3363,
+    "packaged_columns": [
+      "source_data_row",
+      "canonical_smiles"
+    ],
+    "purpose": "Reconstruct the original RP union molecular-parent exclusion; contains no labels or training recipe and is not the current modeling cohort.",
+    "source_artifact": "all_rows.csv",
+    "packaged_file": "data/provenance/rp_historical_exclusion_structures.csv"
+  }
+}

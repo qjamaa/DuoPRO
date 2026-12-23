@@ -1,0 +1,21 @@
+{
+  "method": "RP-PROTAC",
+  "heads": 4,
+  "seeds": [
+    2025,
+    2026,
+    2027
+  ],
+  "optimizer": "Adam",
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "max_epochs": 100,
+  "patience": 20,
+  "selection": "validation AUROC",
+  "batch": 8,
+  "accumulated_batch": 64,
+  "training_MC_samples": 30,
+  "label_smoothing": 0.05,
+  "test_MC_samples": 30,
+  "test_noise_seed": 42
+}

@@ -1,39 +1,41 @@
 from __future__ import annotations
 
-
 import importlib.metadata
-
 import json
-
 import platform
-
 import sys
-
 from datetime import datetime, timezone
-
 from pathlib import Path
-
 from typing import Any
 
 import joblib
-
 import numpy as np
-
 import pandas as pd
-
 from lightgbm import early_stopping
-
 from rdkit import rdBase
 
-from feature_model import CATEGORICAL_COLUMNS, DATA_PATH, DESCRIPTOR_NAMES, SPLIT_PATHS, build_model, file_sha256, metric_values, prepare_catboost_features, prepare_lgbm_features, split_positions, write_predictions
+from feature_model import (
+    CATEGORICAL_COLUMNS,
+    DATA_PATH,
+    DESCRIPTOR_NAMES,
+    SPLIT_PATHS,
+    build_model,
+    metric_values,
+    catboost_features,
+    lgbm_features,
+    split_positions,
+    write_predictions,
+)
 
 STRATEGIES = ("normal", "undersample", "oversample", "weighted")
+
 
 def package_version(name: str) -> str:
     try:
         return importlib.metadata.version(name)
     except importlib.metadata.PackageNotFoundError:
         return "unknown"
+
 
 def training_selection(labels: np.ndarray, strategy: str, seed: int):
     rng = np.random.default_rng(seed)
@@ -57,10 +59,12 @@ def training_selection(labels: np.ndarray, strategy: str, seed: int):
         weights = np.where(labels[selected] == 1, positive_weight, 1.0)
     return selected, weights
 
+
 def select_rows(values, selected: np.ndarray):
     if isinstance(values, pd.DataFrame):
         return values.iloc[selected].reset_index(drop=True)
     return values[selected]
+
 
 def train_run(
     output_dir: Path,
@@ -80,13 +84,11 @@ def train_run(
     selected, sample_weight = training_selection(train_labels, strategy, seed)
 
     if algorithm == "catboost":
-        preprocessing, train_x, validation_x, test_x, cat_indices = (
-            prepare_catboost_features(
-                rows, descriptors, train_pos, validation_pos, test_pos
-            )
+        preprocessing, train_x, validation_x, test_x, cat_indices = catboost_features(
+            rows, descriptors, train_pos, validation_pos, test_pos
         )
     else:
-        preprocessing, train_x, validation_x, test_x = prepare_lgbm_features(
+        preprocessing, train_x, validation_x, test_x = lgbm_features(
             rows, descriptors, train_pos, validation_pos, test_pos
         )
         cat_indices = []
@@ -115,14 +117,14 @@ def train_run(
         )
     finished = datetime.now(timezone.utc)
 
-    validation_probabilities = model.predict_proba(validation_x)[:, 1]
+    val_probs = model.predict_proba(validation_x)[:, 1]
     test_probabilities = model.predict_proba(test_x)[:, 1]
-    validation_metrics = metric_values(labels[validation_pos], validation_probabilities)
+    validation_metrics = metric_values(labels[validation_pos], val_probs)
     test_metrics = metric_values(labels[test_pos], test_probabilities)
-    run_name = f"{algorithm}_{strategy}_paper_seed{seed}"
-    model_path = output_dir / f"{run_name}.joblib"
-    predictions_path = output_dir / f"{run_name}_predictions.csv"
-    report_path = output_dir / f"{run_name}.json"
+    run_name = f"{algorithm}_{strategy}_{seed}"
+    model_path = output_dir / "model.joblib"
+    predictions_path = output_dir / "test_predictions.csv"
+    report_path = output_dir / "metrics.json"
 
     joblib.dump(
         {
@@ -145,8 +147,8 @@ def train_run(
         test_probabilities,
     )
     reloaded = joblib.load(model_path)["model"].predict_proba(test_x)[:, 1]
-    maximum_probability_delta = float(np.max(np.abs(reloaded - test_probabilities)))
-    if maximum_probability_delta > 1e-12:
+    max_prob_diff = float(np.max(np.abs(reloaded - test_probabilities)))
+    if max_prob_diff > 1e-12:
         raise RuntimeError(f"Reload verification failed for {run_name}")
 
     positive_count = int(np.sum(selected_y == 1))
@@ -165,30 +167,24 @@ def train_run(
             "selected": int(len(selected)),
             "positive": positive_count,
             "negative": negative_count,
-            "positive_weight": (
-                float(np.max(sample_weight)) if sample_weight is not None else 1.0
-            ),
+            "positive_weight": (float(np.max(sample_weight)) if sample_weight is not None else 1.0),
         },
         "validation_metrics": validation_metrics,
         "test_metrics": test_metrics,
-        "data_sha256": file_sha256(DATA_PATH),
-        "split_sha256": file_sha256(SPLIT_PATHS[split_name]),
         "artifacts": {
             "model": model_path.name,
-            "model_sha256": file_sha256(model_path),
             "predictions": predictions_path.name,
-            "predictions_sha256": file_sha256(predictions_path),
         },
         "verification": {
             "model_reloaded": True,
-            "maximum_reloaded_probability_delta": maximum_probability_delta,
+            "max_reloaded_prob_diff": max_prob_diff,
         },
         "runtime": {
             "started_at": started.isoformat(),
             "finished_at": finished.isoformat(),
             "elapsed_seconds": (finished - started).total_seconds(),
             "python": platform.python_version(),
-            "python_executable": sys.executable,
+            "python_executable": Path(sys.executable).name,
             "numpy": np.__version__,
             "pandas": pd.__version__,
             "scikit_learn": package_version("scikit-learn"),
@@ -197,6 +193,8 @@ def train_run(
             "rdkit": rdBase.rdkitVersion,
         },
     }
+    history = model.get_evals_result() if algorithm == "catboost" else model.evals_result_
+    (output_dir / "history.json").write_text(json.dumps(history, indent=2), encoding="utf-8")
     report_path.write_text(json.dumps(report, indent=2), encoding="utf-8")
     print(
         f"{run_name}: ACC={test_metrics['accuracy']:.4f}, "
@@ -204,6 +202,7 @@ def train_run(
         flush=True,
     )
     return report
+
 
 def summarize(output_dir: Path, reports: list[dict[str, Any]]) -> None:
     summary_rows = []
@@ -213,8 +212,7 @@ def summarize(output_dir: Path, reports: list[dict[str, Any]]) -> None:
                 [
                     report
                     for report in reports
-                    if report["algorithm"] == algorithm
-                    and report["strategy"] == strategy
+                    if report["algorithm"] == algorithm and report["strategy"] == strategy
                 ],
                 key=lambda report: report["seed"],
             )

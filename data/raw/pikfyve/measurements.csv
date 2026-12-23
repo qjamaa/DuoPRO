@@ -1,0 +1,23 @@
+compound,percent_100nM,percent_1000nM,doi,cell,hours,target,E3,primary_location,sample_id
+7a,0,0,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 1,rp_union_715
+7b,0,0,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 1,rp_union_716
+7c,0,0,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 1,rp_union_717
+7d,0,10,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 1,rp_union_718
+7e,3,0,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 1,rp_union_719
+7f,0,51,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 1,rp_union_720
+7g,30,17,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 1,rp_union_721
+7h,32,31,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 1,rp_union_722
+7i,72,32,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 1,rp_union_723
+7j,67,21,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 1,rp_union_724
+12a,0,0,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 2,rp_union_725
+12b,0,8,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 2,rp_union_726
+12c,0,0,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 2,rp_union_727
+12d,97,91,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 2,
+12e,90,75,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 2,rp_union_728
+12f,26,19,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 2,rp_union_729
+12g,84,92,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 2,rp_union_730
+12h,81,45,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 2,rp_union_731
+12i,64,41,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 2,rp_union_732
+12j,48,3,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 2,rp_union_733
+13a,47,44,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 2,
+12dN,0,0,10.1021/acs.jmedchem.3c00912,VCaP,24,PIKfyve,VHL,Table 2,

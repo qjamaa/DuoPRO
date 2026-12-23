@@ -1,0 +1,110 @@
+[
+  {
+    "split": 2025,
+    "training_seed": 202612051,
+    "mode": "full",
+    "best_epoch": 32,
+    "epochs": 47,
+    "validation_auc": 0.8474445018069179,
+    "test_auc": 0.8796227861268511
+  },
+  {
+    "split": 2025,
+    "training_seed": 202612051,
+    "mode": "no_gate",
+    "best_epoch": 51,
+    "epochs": 66,
+    "validation_auc": 0.855446566855963,
+    "test_auc": 0.8961293148285019
+  },
+  {
+    "split": 2025,
+    "training_seed": 202612052,
+    "mode": "full",
+    "best_epoch": 16,
+    "epochs": 31,
+    "validation_auc": 0.8511443813457236,
+    "test_auc": 0.8538912156798335
+  },
+  {
+    "split": 2025,
+    "training_seed": 202612052,
+    "mode": "no_gate",
+    "best_epoch": 30,
+    "epochs": 45,
+    "validation_auc": 0.8547582171743245,
+    "test_auc": 0.8785962607100817
+  },
+  {
+    "split": 2026,
+    "training_seed": 202612051,
+    "mode": "full",
+    "best_epoch": 42,
+    "epochs": 57,
+    "validation_auc": 0.8468183373246665,
+    "test_auc": 0.8860830527497193
+  },
+  {
+    "split": 2026,
+    "training_seed": 202612051,
+    "mode": "no_gate",
+    "best_epoch": 43,
+    "epochs": 58,
+    "validation_auc": 0.8436537803626412,
+    "test_auc": 0.8720128110372012
+  },
+  {
+    "split": 2026,
+    "training_seed": 202612052,
+    "mode": "full",
+    "best_epoch": 56,
+    "epochs": 71,
+    "validation_auc": 0.8587923366404379,
+    "test_auc": 0.8960950973146096
+  },
+  {
+    "split": 2026,
+    "training_seed": 202612052,
+    "mode": "no_gate",
+    "best_epoch": 46,
+    "epochs": 61,
+    "validation_auc": 0.8468183373246665,
+    "test_auc": 0.8800607703046727
+  },
+  {
+    "split": 2027,
+    "training_seed": 202612051,
+    "mode": "full",
+    "best_epoch": 52,
+    "epochs": 67,
+    "validation_auc": 0.8887273349298666,
+    "test_auc": 0.88292135446607
+  },
+  {
+    "split": 2027,
+    "training_seed": 202612051,
+    "mode": "no_gate",
+    "best_epoch": 42,
+    "epochs": 57,
+    "validation_auc": 0.8796613068764968,
+    "test_auc": 0.8790205578823466
+  },
+  {
+    "split": 2027,
+    "training_seed": 202612052,
+    "mode": "full",
+    "best_epoch": 100,
+    "epochs": 100,
+    "validation_auc": 0.8936024632227163,
+    "test_auc": 0.8947879882839234
+  },
+  {
+    "split": 2027,
+    "training_seed": 202612052,
+    "mode": "no_gate",
+    "best_epoch": 72,
+    "epochs": 87,
+    "validation_auc": 0.8752138214163531,
+    "test_auc": 0.8905176425501629
+  }
+]

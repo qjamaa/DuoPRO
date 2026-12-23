@@ -1,0 +1,25 @@
+{
+  "run_name": "catboost_no_categories_2025",
+  "algorithm": "catboost",
+  "feature_set": "no_categories",
+  "seed": 2025,
+  "split": "paper",
+  "features": {
+    "tfidf": true,
+    "descriptors": true,
+    "categories": false,
+    "tfidf_vocabulary_size": 1441
+  },
+  "test_metrics": {
+    "accuracy": 0.8412698412698413,
+    "log_loss": 0.38306874408361336,
+    "precision": 0.8176470588235294,
+    "recall": 0.702020202020202,
+    "f1": 0.7554347826086957,
+    "auc": 0.8999548328816621
+  },
+  "artifacts": {
+    "model": "model.joblib",
+    "predictions": "test_predictions.csv"
+  }
+}

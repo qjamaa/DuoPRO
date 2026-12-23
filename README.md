@@ -1,85 +1,322 @@
 # DuoPRO
 
-Code and saved results for PROTAC degradation prediction with feature-based machine learning and component-aware graph models.
+DuoPRO predicts PROTAC-induced protein degradation.
 
-## Layout
+Python 3.12 is required. Install Python and make the `python` command available in your terminal. On Windows, enable the option to add Python to PATH during installation, then open a new PowerShell window and run `python --version` to confirm it reports version 3.12. Run all commands from the `DuoPRO` project root.
 
-- `src/`: feature construction, model definitions, training, prediction and evaluation.
-- `data/`: modeling inputs, fixed partitions and cached protein representations.
-- `settings/`: training settings and fixed fusion configuration.
-- `results/`: saved predictions used for the reported analyses.
-- `models/`: trained DuoPRO ML and DL checkpoints, with training histories and saved predictions.
+## Reproduce the analyses from saved predictions
 
-## Recalculate saved results
-
-Run from this directory:
+The first command installs the analysis packages. The second reads the saved predictions in `results/` and the validation predictions in `runs/full/`. It runs the analyses and writes the results to `runs/analysis/`.
 
 ```sh
-python src/evaluate_results.py --skip-hashes
-python src/compare_models.py
-python src/common_bootstrap.py
-python src/publication_bootstrap.py
+python -m pip install -r requirements/analysis.txt
+python src/analyze.py --input-dir results --output runs/analysis
 ```
 
-The evaluation uses each seed's actual training records and model input fields for protein coverage. The fixed fusion is `0.60 * ML + 0.40 * DL`; it is retained for the corrected models rather than selected again for each evaluation.
+To run an analysis on its own, use the command in its section.
 
-## Training and prediction interfaces
+The package includes saved predictions in `results/`. Each section below gives the command to run and where to find the CSV files it creates. For example, `python src/analyze.py internal` saves the internal test analysis results to `runs/analysis/internal/`.
 
-Use Python 3.12. The ML and DL environments use different RDKit versions, matching the reported experiments. Install each environment separately:
+### Fusion weight comparison (Supplementary Table S2c)
+
+Run the following commands to reproduce Table S2c.
+
+```powershell
+python src/analyze.py fusion-weights
+if ($LASTEXITCODE -ne 0) { throw "Fusion weight analysis failed." }
+@'
+import pandas as pd
+
+path = "runs/analysis/fusion-weights/fusion_weights.csv"
+weights = pd.read_csv(path)
+weights["Sample SD"] = weights[["Seed 2025", "Seed 2026", "Seed 2027"]].std(axis=1, ddof=1)
+weights.to_csv(path, index=False)
+'@ | python -
+```
+
+`runs/analysis/fusion-weights/fusion_weights.csv` contains validation AUROCs by seed, their mean and sample standard deviation for all 11 weight pairs. To use validation predictions from a new run, pass its output directory with `--validation-runs`.
+
+### Internal testing (Section 4.1, Table 2 and Figure 4)
+
+The following command reproduces the results for Table 2 and Figure 4 on the 567 internal test records.
 
 ```sh
-python -m pip install -r requirements-ml.txt
-python -m pip install -r requirements-dl.txt --extra-index-url https://download.pytorch.org/whl/cu121
+python src/analyze.py internal
 ```
 
-For recalculating saved results only, `requirements-replay.txt` is sufficient. From the repository root, examples for the two model environments are:
+Results are saved in `runs/analysis/internal/`.
+
+- Table 2: `internal_ensemble.json` contains AUROC, accuracy, precision, recall and F1, calculated after averaging each record's predicted probabilities across the three seeds. DuoPRO's AUROC is under `fusion.auroc`.
+- Figure 4: `training_predictions.csv` contains the CatBoost predictions for seed 2025 used to calculate the confusion matrix at a threshold of 0.5. The corresponding precision, recall and F1 are in `training_metrics.csv`.
+
+### Comparison with published methods (Section 4.1, Table 3 and Figure 5)
+
+The following command summarizes the results for both fusion models and five published methods on the 375 test records.
 
 ```sh
-python src/predict_ml.py --algorithm catboost --seed 2025 --output replay/ml.csv
-python src/train_predict_dl.py predict --task main_full_normal_2025 --device cpu --output replay/dl.json
-python src/predict_ml.py --cohort common --seed 2025 --output replay/common_ml.csv
-python src/train_predict_dl.py predict --task common_full_normal_2025 --device cpu --output replay/common_dl.json
-python src/predict_ml.py --dataset external --seed 2025 --output replay/external_ml.csv
-python src/train_predict_dl.py predict --dataset external --task main_full_normal_2025 --device cpu --output replay/external_dl.json
-python src/feature_contributions.py --seed 2025 --output replay/feature_contributions.npz
-python src/train_ml.py --algorithm catboost --seed 2025 --output rerun/ml
-python src/train_predict_dl.py train --task main_full_normal_2025 --device cuda --output rerun/dl
+python src/analyze.py comparison
 ```
 
-`train_ml.py` supports the main, molecular-group, common-data and matched-training comparisons, ML feature ablations and class balancing. `settings/dl.json` lists 42 main/grouped DL configurations; `settings/common_dl.json` adds the three common-data models. The prediction commands also accept `--dataset rp1383`. Each training command writes to a new output path and uses the saved training and validation partitions.
+Results are saved in `runs/analysis/comparison/`. `common_mean_sd.csv` contains the means and standard deviations of AUROC, accuracy, precision, recall and F1. `common_per_seed.csv` contains the results by seed. `common_predictions.csv` contains the predicted probabilities.
 
-## Data and reported analyses
+### Ablation experiments (Sections 3.3, 3.4, 4.2 and 4.3, Figures 6 and 7)
 
-The original 2,832 records are from PROTAC-Databank; the additional 929 records are used for DL training and the matched-training comparison. `data/label_corrections.json` and `data/component_corrections.json` identify the label and component changes. `data/discordant_labels.csv` lists the 15 same-molecule/target-sequence/E3-sequence groups with opposite source labels. Source labels are retained for these 30 records.
-
-`results/S1/external_inputs.json` contains the 50 external records included in the paper. RP-PROTAC records support the cross-dataset and complementarity analyses. Files in `results/S1`–`results/S10` correspond to the supplement sections. The top-level prediction files support the main, grouped, ablation and uncertainty comparisons. `results/fusion_validation_grid.csv` records the corrected-model validation grid; all reported evaluations retain ML/DL weights 0.60/0.40.
-
-## Dedicated-method comparisons
-
-`results/S3` contains per-record predictions, per-seed metrics and summary results for the 375 common test records. `settings/comparator_versions.json` records the exact author-source SHA-256 fingerprints, the RP-PROTAC commit, input fields, local adaptations and correction counts by partition. The reported SE3-PROTACs results use all three completed corrected-input runs.
-
-The supplied training and replay commands cover DuoPRO. Dedicated third-party methods are supplied as saved predictions and implementation settings; their upstream repositories are linked in `settings/comparator_versions.json`.
-
-## Reproduction checks
-
-Full internal-test replay covers all 567 records for each of three CatBoost, LightGBM and DL models. Saved-result checks also cover class balancing, ablations, the common-data and grouped fusion comparisons, external classification and source-pair effects, target-input controls, protein coverage and publication-level bootstrap intervals.
-
-## Protein sequence encoding
-
-The experimental residue encoder is provided as `src/encode_sequences.py`. It accepts the packaged modeling JSON/CSV or a sequence catalog and uses local ESM-2 weights:
+The following command summarizes the results for Figures 6 and 7.
 
 ```sh
-python src/encode_sequences.py --input data/dl_corrected_3761.json --checkpoint /path/to/esm2_t30_150M_UR50D.pt --output rerun/protein_vectors.pt --device cpu
+python src/analyze.py ablation
 ```
 
-Install `requirements-encoder.txt` in the DL environment. Model checkpoint SHA-256: `881c7176cf198ef8dec26a3c375d40eb58d0c33df95c22562ca6cc6d3f812c62`. The original encoder functions are unchanged: layer 30, 640 dimensions, no BOS/EOS residues, nonoverlapping chunks of at most 1,022 residues, float32 residue pooling and chunk-length weighting. CUDA inference uses float16 autocast; hardware/backend differences can produce small floating-point differences from the supplied caches.
+The means and standard deviations of AUROC, accuracy, precision, recall and F1 for Figures 6 and 7 are in `runs/analysis/ablation/training_mean_sd.csv`. In the same directory, `training_metrics.csv` lists these results by seed, along with log loss, Brier score, prediction errors and errors at extreme predicted probabilities.
 
-`settings/database_export.json` identifies the actual PROTAC-DB download by filename, date and SHA-256. `results/S1/bmx_label_provenance.csv` lists all 17 Table 1 compounds, including the five excluded because DC50 <100 nM and Dmax is unreported.
+### Class balance experiments (Sections 3.5, 4.4 and 4.5, Figures 8 and 9)
 
-## Review access
+The following command summarizes the results for Figures 8 and 9.
 
-This repository is private during manuscript preparation. Review materials are supplied as the accompanying reproducibility ZIP, with a SHA-256 file and a complete internal file manifest. The manuscript version identifies the repository tag; reviewer access can use the supplied archive independently of GitHub permissions.
+```sh
+python src/analyze.py balance
+```
 
-## Comparator implementation adapters
+The means and standard deviations of AUROC, accuracy, precision, recall and F1 for Figures 8 and 9 are in `runs/analysis/balance/training_mean_sd.csv`. In the same directory, `training_metrics.csv` lists these results by seed, along with log loss, Brier score, prediction errors and errors at extreme predicted probabilities.
 
-`comparators/` now includes the actual training operations used for DeepPROTACs, PROTAC-STAN, supervised DegradeMaster, SE3-PROTACs and four-head RP-PROTAC, together with existing training histories, fixed input maps and saved-run diagnostics. Configure paths as documented in `comparators/README.md`. These adapters require the identified upstream code and model-specific assets; the core DuoPRO installation is separate.
+Run the following command in the ML environment described below to reproduce the training counts and positive weights in Supplementary Table S4a.
+
+```powershell
+@'
+import json
+from pathlib import Path
+import sys
+
+import numpy as np
+import pandas as pd
+
+sys.path.insert(0, "src")
+from class_balance import training_selection
+
+def read(path):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+ml_labels = np.array([int(row["label"]) for row in read("data/processed/ml_records.json")])
+dl_labels = {str(row["recovered_index"]): int(row["label"]) for row in read("data/processed/dl_records.json")}
+rows = []
+for split in read("data/splits/record.json"):
+    seed = split["seed"]
+    labels = ml_labels[split["train"]]
+    for strategy in ("normal", "undersample", "oversample", "weighted"):
+        selected, _ = training_selection(labels, strategy, seed)
+        sampled = read(f"runs/full/dl/main_full_{strategy}_{seed}/sampled_training.json")
+        ids = sampled["recovered_indices"]
+        positives = [i for i in ids if dl_labels[str(i)] == 1]
+        rows.append({
+            "Seed": seed, "Strategy": strategy, "Positives": len(positives),
+            "Negatives": len(ids) - len(positives),
+            "Distinct positives (ML)": len(set(selected[labels[selected] == 1])),
+            "Distinct positives (DL)": len(set(positives)),
+            "Positive weight": sampled["positive_weight"] or 1,
+        })
+
+output = Path("runs/analysis/balance/training_counts.csv")
+output.parent.mkdir(parents=True, exist_ok=True)
+pd.DataFrame(rows).to_csv(output, index=False)
+'@ | & .\.venv-ml\Scripts\python.exe -
+```
+
+`runs/analysis/balance/training_counts.csv` contains the training counts, distinct positive counts for each branch and positive weight by seed and strategy.
+
+### Standard and grouped splits (Sections 3.1 and 4.6, Table 4)
+
+The following command summarizes the results for the standard and grouped splits.
+
+```sh
+python src/analyze.py splits
+```
+
+Table 4 results are in `runs/analysis/splits/training_mean_sd.csv`. DuoPRO’s mean AUROC is 0.9124 for the standard split and 0.8733 for the grouped split.
+
+### External validation on EGFR (Sections 3.6 and 4.7, Table 5 and Supplementary Table S1)
+
+The following command calculates AUROC for the two EGFR series.
+
+```sh
+python src/analyze.py egfr
+```
+
+The AUROC for each series is saved in `runs/analysis/egfr/egfr_series_metrics.csv`.
+
+### Complementarity between CatBoost and the graph neural network (Sections 3.7 and 4.8, Figure 10 and Supplementary Table S5)
+
+The following command summarizes CatBoost and graph neural network compound rankings in the RP-PROTAC paired data.
+
+```sh
+python src/analyze.py complementarity
+```
+
+Results are saved in `runs/analysis/complementarity/`.
+
+- In `pairs.csv`, `ml_only` marks pairs ranked correctly by CatBoost alone and `dl_only` marks pairs ranked correctly by the graph neural network alone.
+- `sources.csv` lists, for each publication, the number of pairs ranked correctly by CatBoost alone and by the graph neural network alone. `complementarity.json` gives the totals for Figure 10 and Supplementary Table S5.
+- `ldha_pair_comparison.csv` and `ido1_pair_comparison.csv` compare predicted rankings with measured activity for Supplementary Tables S6a and S6b.
+
+### Performance before and after fusion (Sections 3.7 and 4.8, Supplementary Tables S7a to S7c)
+
+The following command reproduces the results in Supplementary Tables S7a to S7c.
+
+```sh
+python src/analyze.py fusion
+```
+
+Results are saved in `runs/analysis/fusion/`.
+
+- For Table S7a, `pair_accounting.csv` lists active–inactive compound pairs whose ordering improved or worsened after fusion and the change in AUROC.
+- For Table S7b, `internal_ensemble.json` and `rp_metrics.csv` list AUROC, accuracy, precision, recall, F1, log loss, Brier score and prediction errors for the internal test set and RP-PROTAC, respectively.
+- `publication_bootstrap.csv` contains model differences in AUROC, log loss and Brier score with their 95% confidence intervals for Table S7c.
+
+### Effect of concentration on degradation (Section 4.9, Table 7 and Supplementary Section S10)
+
+The following command summarizes the PIKfyve concentration results.
+
+```sh
+python src/analyze.py pikfyve
+```
+
+Results are saved in `runs/analysis/pikfyve/`. `pikfyve_table7.csv` contains the measurements and predicted probabilities. `pikfyve_all_pairs.csv` records which pairs reversed order and `pikfyve_summary.json` summarizes the changes.
+
+## Predict with the trained models
+
+Load the models in `models/` to obtain predictions for individual records. These examples use seed 2025 and the 567 internal test records from the standard split. Each output file contains the sample ID, observed label and predicted probability.
+
+### CatBoost and LightGBM (Sections 2.3 and 3.1, Supplementary Section S2)
+
+`results/training/validation.csv` contains the validation AUROCs for CatBoost and LightGBM for each seed.
+
+Install both packages in the analysis environment, then run each model. The commands save the predictions in `runs/catboost.csv` and `runs/lgbm.csv`.
+
+```sh
+python -m pip install -r requirements/ml.txt
+python src/predict.py --kind ml --model models/catboost/2025.joblib --dataset internal --seed 2025 --output runs/catboost.csv
+python src/predict.py --kind ml --model models/lgbm/2025.joblib --dataset internal --seed 2025 --output runs/lgbm.csv
+```
+
+### Graph neural network (Section 2.4, Figure 3)
+
+Install the DL packages in a separate Python 3.12 environment. The predictions are saved in `runs/dl.csv`.
+
+```sh
+python -m pip install -r requirements/dl.txt --extra-index-url https://download.pytorch.org/whl/cu121
+python src/predict.py --kind dl --model models/dl/2025.pt --dataset internal --seed 2025 --output runs/dl.csv
+```
+
+### Choose a dataset and seed
+
+- Use `--dataset internal` for internal testing (Section 4.1) and `--dataset egfr` for EGFR validation (Section 4.7).
+- `--dataset rp` returns predictions for 1,383 RP-PROTAC records. The 1,225 records used in the paper are listed as `eligible_unseen_publication` in `data/provenance/rp_screening_manifest.csv`.
+- To switch seeds, replace `2025` with `2026` or `2027` in both the model filename and `--seed`. Use a different `--output` filename for each seed.
+
+## Retrain the models
+
+Run these commands from the project root in Windows PowerShell with Python 3.12. Create separate environments for CatBoost/LightGBM and for the graph neural network/comparison methods.
+
+```powershell
+python -m venv .venv-ml
+python -m venv .venv-dl
+.\.venv-ml\Scripts\python.exe -m pip install -r requirements\ml.txt -r requirements\analysis.txt
+.\.venv-dl\Scripts\python.exe -m pip install -r requirements\baselines.txt --extra-index-url https://download.pytorch.org/whl/cu121
+```
+
+The command below trains DuoPRO and the five comparison methods using the data in the package, then collects predictions and analysis results.
+
+```powershell
+$mlPython = (Resolve-Path .\.venv-ml\Scripts\python.exe).Path
+$dlPython = (Resolve-Path .\.venv-dl\Scripts\python.exe).Path
+& $mlPython run.py all --ml-python $mlPython --analysis-python $mlPython --dl-python $dlPython --device cuda --runs runs\retrain
+```
+
+Training uses the included model code for SE3-PROTACs and DegradeMaster in `baselines/upstream/`. The command above saves the training results to `runs\retrain`. For another run, you can change the `--runs` path to keep the previous results.
+
+After the command above finishes, use the new results in `runs/retrain/` to regenerate these two tables.
+
+- **Table S4a.** Copy the training-count command from the class balance section. Change the input path from `runs/full/dl/` to `runs/retrain/dl/`. Change the output path to `runs/retrain/analysis/balance/training_counts.csv`, then run the command.
+- **Table S11.** Copy the last part of the feature contribution commands, starting at `@'`. Change `runs/shap` to `runs/retrain/shap` and run that part. The results are saved to `runs/retrain/shap/shap_summary.csv`.
+
+The comparison-method inputs are in `baselines/data/common.json`, `baselines/data/components.json` and `baselines/assets/common_graphs.zip`. Prediction features are in `data/cache/` and `baselines/assets/`.
+
+## Other analysis commands
+
+### Molecular similarity and protein coverage (Sections 3.8 and 4.9, Table 6, Supplementary Tables S8a and S8b)
+
+The following command summarizes molecular similarity, exact-match counts and protein coverage for the internal test set and RP-PROTAC data, and lists linker classes for RP-PROTAC records.
+
+```powershell
+& .\.venv-ml\Scripts\python.exe src\coverage.py --output runs\coverage
+```
+
+Results are saved in `runs/coverage/`:
+
+- `similarity_medians.csv` lists median molecular-similarity results by dataset and seed.
+- `similarity_per_record.csv` lists molecular similarity for each record.
+- `exact_molecule_counts.csv` lists exact matches to training molecules by dataset and seed.
+- `protein_coverage.csv` lists target, E3 and target-E3 coverage in the test and RP-PROTAC data.
+- `linker_classes.csv` lists linker classes for RP-PROTAC records used in Supplementary Table S5.
+
+### Gating experiment summary (Sections 3.3 and 4.2, Supplementary Table S3c)
+
+The following command reads the saved gating results in `results/gate/` and produces the results used for Supplementary Table S3c.
+
+```powershell
+& .\.venv-ml\Scripts\python.exe src\gate_repeats.py --summarize-only --output results\gate --results-dir runs\gate
+```
+
+`runs/gate/paired_results.csv` lists AUROC for the full and no-gate models by data split and seed. The summary is in `runs/gate/summary.json`.
+
+### Target protein input analysis (Sections 3.8 and 4.9, Figure 11, Supplementary Section S9 and Table S9)
+
+This analysis compares predictions using each record’s target protein, predictions averaged across target proteins, and averaged predictions with the target’s overall effect added. It corresponds to Sections 3.8 and 4.9 and Figure 11, and Supplementary Section S9 and Table S9. The following command reads `results/controls/predictions.csv` and summarizes AUROC and error counts for the internal test set and RP-PROTAC.
+
+```powershell
+& .\.venv-ml\Scripts\python.exe src\target_controls.py --ensemble-predictions results\controls\predictions.csv --output runs\controls
+```
+
+`runs/controls/target_controls.csv` contains AUROCs. `runs/controls/target_control_errors.csv` contains error counts.
+
+### CatBoost and LightGBM feature contributions (Sections 3.4 and 4.3, Supplementary Table S11)
+
+Run the following commands to summarize feature contributions for both models across the three seeds.
+
+```powershell
+foreach ($algorithm in @('catboost', 'lgbm')) {
+    foreach ($seed in 2025, 2026, 2027) {
+        & .\.venv-ml\Scripts\python.exe src\shap_groups.py --algorithm $algorithm --model "models/$algorithm/$seed.joblib" --seed $seed --output runs\shap
+        if ($LASTEXITCODE -ne 0) { throw "SHAP failed for $algorithm, seed $seed." }
+    }
+}
+@'
+import json
+from pathlib import Path
+
+import pandas as pd
+
+folder = Path("runs/shap")
+groups = ["TF-IDF", "descriptors", "protein_categories"]
+rows = []
+for algorithm in ("catboost", "lgbm"):
+    seeds = (2025, 2026, 2027)
+    values = pd.DataFrame([
+        json.loads((folder / f"{algorithm}_{seed}_summary.json").read_text(encoding="utf-8"))["mean_absolute"]
+        for seed in seeds
+    ], index=seeds)[groups]
+    values.loc["Mean"] = values.mean()
+    values.loc["Sample SD"] = values.loc[list(seeds)].std(ddof=1)
+    for seed, row in values.iterrows():
+        rows.append({"Model": algorithm, "Seed or statistic": seed, **row.to_dict()})
+
+pd.DataFrame(rows).to_csv(folder / "shap_summary.csv", index=False)
+'@ | & .\.venv-ml\Scripts\python.exe -
+```
+
+`runs/shap/shap_summary.csv` contains the per-seed contributions, means and sample standard deviations for Supplementary Table S11. The `*_contributions.csv` files contain the contributions by record.
+
+## Data files and licenses
+
+Raw data are in `data/raw/`; sources and screening records are in `data/provenance/`. Predictions for internal testing, the common test set, EGFR and RP-PROTAC are in `results/training/`, `results/common/`, `results/egfr/` and `results/rp/`. Compound pairs, case records, PIKfyve results and feature contributions are in `results/complementarity/`, `results/cases/`, `results/pikfyve/` and `results/shap/`.
+
+License file locations: DeepPROTACs code, `baselines/upstream/deep/LICENSE` (GPL-3.0); PROTAC-STAN code, `baselines/upstream/stan/LICENSE` (MIT); RP-PROTAC code, `baselines/upstream/rp/LICENSE` (PolyForm Noncommercial License 1.0.0); RP-PROTAC data, `data/raw/rp/author_repository/LICENSE` (CC BY-NC-SA 4.0). The PROTAC-8K molecular graphs and ligand files are from Jie Liu’s [PROTAC-8K](https://doi.org/10.5281/zenodo.14728925) subset and use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The full license text is in `licenses/PROTAC-8K-CC-BY-4.0.txt`.

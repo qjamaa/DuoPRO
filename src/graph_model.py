@@ -12,7 +12,6 @@ from rdkit.Chem import Crippen, Descriptors, Lipinski, rdMolDescriptors
 from torch.utils.data import Dataset
 from torch_geometric.utils.smiles import e_map, from_smiles, x_map
 
-
 COMPONENT_FIELDS = ("canonical_smiles", "warhead", "linker", "e3_ligand")
 COMPONENT_NAMES = ("full", "warhead", "linker", "e3_ligand")
 ABLATION_MODES = (
@@ -74,7 +73,7 @@ class GraphBatch:
         )
 
 
-def categorical_one_hot(values: torch.Tensor, cardinalities: tuple[int, ...]) -> torch.Tensor:
+def one_hot(values: torch.Tensor, cardinalities: tuple[int, ...]) -> torch.Tensor:
     if values.ndim != 2 or values.shape[1] != len(cardinalities):
         raise ValueError(
             f"Categorical feature shape {tuple(values.shape)} does not match "
@@ -88,7 +87,7 @@ def categorical_one_hot(values: torch.Tensor, cardinalities: tuple[int, ...]) ->
 
 
 def molecule_descriptors(molecule: Chem.Mol) -> torch.Tensor:
-    """计算一个分子的 10 项 RDKit 描述符，返回固定顺序的浮点向量。"""
+    """Return the ten RDKit descriptors in feature order."""
     formal_charge = sum(atom.GetFormalCharge() for atom in molecule.GetAtoms())
     values = [
         Descriptors.MolWt(molecule),
@@ -105,13 +104,12 @@ def molecule_descriptors(molecule: Chem.Mol) -> torch.Tensor:
     return torch.tensor(values, dtype=torch.float32)
 
 
-def _reverse_edge_indexes(edge_index: torch.Tensor) -> torch.Tensor:
+def _reverse_edges(edge_index: torch.Tensor) -> torch.Tensor:
     edge_count = edge_index.shape[1]
     if edge_count == 0:
         return torch.empty(0, dtype=torch.long)
     lookup = {
-        (int(edge_index[0, edge]), int(edge_index[1, edge])): edge
-        for edge in range(edge_count)
+        (int(edge_index[0, edge]), int(edge_index[1, edge])): edge for edge in range(edge_count)
     }
     reverse = []
     for edge in range(edge_count):
@@ -124,7 +122,7 @@ def _reverse_edge_indexes(edge_index: torch.Tensor) -> torch.Tensor:
 
 
 def featurize_molecule(smiles: str, required: bool = False) -> tuple[MoleculeGraph, torch.Tensor]:
-    """把 SMILES 转为原子-键图和描述符；可选组件无效时返回零特征。"""
+    """Build a molecular graph and descriptors, using zeros for invalid optional components."""
     text = (smiles or "").strip()
     molecule = None if text in {"", "None", "nan", "no link"} else Chem.MolFromSmiles(text)
     valid = molecule is not None
@@ -136,9 +134,9 @@ def featurize_molecule(smiles: str, required: bool = False) -> tuple[MoleculeGra
 
     canonical = Chem.MolToSmiles(molecule, canonical=True, isomericSmiles=True)
     graph = from_smiles(canonical)
-    atom_features = categorical_one_hot(graph.x, ATOM_CARDINALITIES)
-    bond_features = categorical_one_hot(graph.edge_attr, BOND_CARDINALITIES)
-    reverse_edge_index = _reverse_edge_indexes(graph.edge_index)
+    atom_features = one_hot(graph.x, ATOM_CARDINALITIES)
+    bond_features = one_hot(graph.edge_attr, BOND_CARDINALITIES)
+    reverse_edge_index = _reverse_edges(graph.edge_index)
     descriptor_values = (
         molecule_descriptors(molecule)
         if valid
@@ -157,7 +155,8 @@ def featurize_molecule(smiles: str, required: bool = False) -> tuple[MoleculeGra
 
 
 class MoleculeFeatureStore:
-    """缓存同批样本的分子图和描述符，避免三个模型重复执行 RDKit 解析。"""
+    """Cache molecular graphs and descriptors across models."""
+
     """Parse each unique full/component SMILES once and retain row-level mappings."""
 
     def __init__(self, rows: list[dict[str, str]]):
@@ -196,18 +195,16 @@ class MoleculeFeatureStore:
     def descriptor_dimension(self) -> int:
         return len(COMPONENT_NAMES) * len(DESCRIPTOR_NAMES)
 
-    def fit_descriptor_scaler(
+    def fit_scaler(
         self, rows: list[dict[str, str]]
     ) -> tuple[torch.Tensor, torch.Tensor]:
-        matrix = torch.stack(
-            [self.row_descriptors[int(row["recovered_index"])] for row in rows]
-        )
+        matrix = torch.stack([self.row_descriptors[int(row["recovered_index"])] for row in rows])
         mean = matrix.mean(dim=0)
         std = matrix.std(dim=0, unbiased=False)
         std = torch.where(std < 1e-8, torch.ones_like(std), std)
         return mean, std
 
-    def normalized_descriptors(
+    def scale_descriptors(
         self, index: int, mean: torch.Tensor, std: torch.Tensor
     ) -> torch.Tensor:
         values = (self.row_descriptors[index] - mean) / std
@@ -221,7 +218,8 @@ class MoleculeFeatureStore:
 
 
 class ComponentDataset(Dataset):
-    """把一条标准记录组装为四类分子、40维描述符、mask和两类蛋白向量。"""
+    """Combine four molecular graphs, descriptors, a mask and two protein vectors."""
+
     def __init__(
         self,
         rows: list[dict[str, str]],
@@ -246,7 +244,7 @@ class ComponentDataset(Dataset):
             "recovered_index": index,
             "graphs": self.feature_store.row_graphs[index],
             "component_validity": self.feature_store.row_validity[index],
-            "descriptors": self.feature_store.normalized_descriptors(
+            "descriptors": self.feature_store.scale_descriptors(
                 index, self.descriptor_mean, self.descriptor_std
             ),
             "target_esm": self.embeddings[row["target_sequence_key"]].float(),
@@ -255,8 +253,8 @@ class ComponentDataset(Dataset):
         }
 
 
-def batch_molecule_graphs(graphs: list[MoleculeGraph]) -> GraphBatch:
-    """把多条大小不同的分子图拼成可由神经网络并行处理的一个批次。"""
+def batch_graphs(graphs: list[MoleculeGraph]) -> GraphBatch:
+    """Batch molecular graphs of different sizes."""
     atom_features = []
     edge_indexes = []
     bond_features = []
@@ -284,10 +282,10 @@ def batch_molecule_graphs(graphs: list[MoleculeGraph]) -> GraphBatch:
     )
 
 
-def collate_component_batch(samples: list[dict[str, object]]) -> dict[str, object]:
-    """DataLoader 组批函数：分别合并图、描述符、蛋白向量和标签。"""
+def collate_batch(samples: list[dict[str, object]]) -> dict[str, object]:
+    """Collate graphs, descriptors, protein vectors and labels for the data loader."""
     graph_batches = {
-        name: batch_molecule_graphs(
+        name: batch_graphs(
             [sample["graphs"][position] for sample in samples]  # type: ignore[index]
         )
         for position, name in enumerate(COMPONENT_NAMES)
@@ -309,14 +307,12 @@ def collate_component_batch(samples: list[dict[str, object]]) -> dict[str, objec
         "e3_esm": torch.stack(
             [sample["e3_esm"] for sample in samples]  # type: ignore[list-item]
         ),
-        "label": torch.tensor(
-            [sample["label"] for sample in samples], dtype=torch.float32
-        ),
+        "label": torch.tensor([sample["label"] for sample in samples], dtype=torch.float32),
     }
 
 
-class DirectedMessagePassingEncoder(nn.Module):
-    """沿有向化学键传递消息，最后把所有原子聚合成一个分子向量。"""
+class DMPNNEncoder(nn.Module):
+    """Pass messages along directed bonds and pool atoms into a molecular vector."""
 
     def __init__(self, hidden_dimension: int = 128, depth: int = 3, dropout: float = 0.15):
         super().__init__()
@@ -329,13 +325,11 @@ class DirectedMessagePassingEncoder(nn.Module):
             ATOM_FEATURE_DIM + BOND_FEATURE_DIM, hidden_dimension, bias=False
         )
         self.message_layer = nn.Linear(hidden_dimension, hidden_dimension, bias=False)
-        self.atom_layer = nn.Linear(
-            ATOM_FEATURE_DIM + hidden_dimension, hidden_dimension
-        )
+        self.atom_layer = nn.Linear(ATOM_FEATURE_DIM + hidden_dimension, hidden_dimension)
         self.output_norm = nn.LayerNorm(hidden_dimension)
 
     def forward(self, graph: GraphBatch) -> torch.Tensor:
-        # 原子/键特征 -> 有向键消息 -> 原子表示 -> 分子平均池化。
+        # Directed bond messages are pooled first by atom, then by molecule.
         atom_count = graph.atom_features.shape[0]
         edge_count = graph.edge_index.shape[1]
         if edge_count:
@@ -378,15 +372,14 @@ class DirectedMessagePassingEncoder(nn.Module):
             dtype=atom_hidden.dtype,
         )
         molecule_hidden.index_add_(0, graph.atom_batch, atom_hidden)
-        counts = torch.bincount(
-            graph.atom_batch, minlength=graph.molecule_count
-        ).clamp_min(1)
+        counts = torch.bincount(graph.atom_batch, minlength=graph.molecule_count).clamp_min(1)
         molecule_hidden = molecule_hidden / counts.unsqueeze(1)
         return self.output_norm(molecule_hidden)
 
 
 class PairInteraction(nn.Module):
-    """组合分子组件与对应蛋白：原向量、乘积和绝对差共同参与学习。"""
+    """Combine each component and protein with their product and absolute difference."""
+
     def __init__(self, dimension: int, dropout: float):
         super().__init__()
         self.network = nn.Sequential(
@@ -403,12 +396,9 @@ class PairInteraction(nn.Module):
         return self.network(values)
 
 
-class ComponentDMPNNESM2Classifier(nn.Module):
-    """DL 主模型：融合四类分子图、两类蛋白表示、描述符和有效性 mask。
+class DuoPROModel(nn.Module):
+    """Predict one logit per record from component graphs, protein vectors and descriptors."""
 
-    输入由 ComponentDataset/组批函数生成，forward 返回每条样本的一个
-    logit。训练时 logit 用于计算损失，预测时经 sigmoid 转为 Positive 概率。
-    """
     def __init__(
         self,
         descriptor_dimension: int,
@@ -416,18 +406,18 @@ class ComponentDMPNNESM2Classifier(nn.Module):
         message_depth: int = 3,
         dropout: float = 0.20,
         ablation: str = "full",
-        force_no_e3_interaction: bool = False,
+        no_e3_interaction: bool = False,
     ):
         super().__init__()
         if ablation not in ABLATION_MODES:
             raise ValueError(f"Unknown ablation mode: {ablation}")
         self.ablation = ablation
-        self.force_no_e3_interaction = force_no_e3_interaction
+        self.no_e3_interaction = no_e3_interaction
         self.descriptor_dimension = descriptor_dimension
         if descriptor_dimension % len(COMPONENT_NAMES):
             raise ValueError("Descriptor dimension is not divisible by component count")
         self.descriptor_block = descriptor_dimension // len(COMPONENT_NAMES)
-        self.graph_encoder = DirectedMessagePassingEncoder(
+        self.graph_encoder = DMPNNEncoder(
             hidden_dimension=hidden_dimension,
             depth=message_depth,
             dropout=dropout,
@@ -482,7 +472,7 @@ class ComponentDMPNNESM2Classifier(nn.Module):
         )
 
     def forward(self, batch: dict[str, object]) -> torch.Tensor:
-        # 1. 根据消融设置屏蔽指定组件；正式部署模型的 ablation 为 full。
+        # Mask the components specified by the ablation.
         graph_batches: dict[str, GraphBatch] = batch["graphs"]  # type: ignore[assignment]
         base_validity: torch.Tensor = batch["component_validity"]  # type: ignore[assignment]
         base_descriptors: torch.Tensor = batch["descriptors"]  # type: ignore[assignment]
@@ -507,28 +497,26 @@ class ComponentDMPNNESM2Classifier(nn.Module):
         validity = base_validity * component_mask
         descriptors = base_descriptors * descriptor_mask
 
-        # 2. 同一个 D-MPNN 分别编码 full、warhead、linker 和 E3-ligand 图。
+        # Encode all four molecular graphs with shared weights.
         component_embeddings = {}
         for position, name in enumerate(COMPONENT_NAMES):
             encoded = self.graph_encoder(graph_batches[name])
             encoded = self.component_projections[name](encoded)
             component_embeddings[name] = encoded * validity[:, position : position + 1]
 
-        # 3. 将 ESM-2 的 640 维 target/E3 序列表示投影到 128 维。
+        # Project the 640-dimensional ESM-2 vectors to 128 dimensions.
         target = self.target_projection(batch["target_esm"])  # type: ignore[arg-type]
         e3 = self.e3_projection(batch["e3_esm"])  # type: ignore[arg-type]
         if self.ablation == "no_esm2":
             target = torch.zeros_like(target)
             e3 = torch.zeros_like(e3)
-        # 4. 分别学习 warhead-target 与 E3-ligand-E3 的配对关系。
+        # Pair the warhead and E3 ligand with their respective proteins.
         target_pair = self.target_interaction(component_embeddings["warhead"], target)
         e3_pair = self.e3_interaction(component_embeddings["e3_ligand"], e3)
         descriptor_embedding = self.descriptor_network(descriptors)
-        # 5. linker、40 维描述符和四元素 mask 共同形成连接上下文。
+        # Combine the linker, 40 descriptors and four mask entries.
         linker_context = self.linker_context(
-            torch.cat(
-                [component_embeddings["linker"], descriptor_embedding, validity], dim=1
-            )
+            torch.cat([component_embeddings["linker"], descriptor_embedding, validity], dim=1)
         )
         if self.ablation == "no_linker":
             linker_context = torch.zeros_like(linker_context)
@@ -550,9 +538,9 @@ class ComponentDMPNNESM2Classifier(nn.Module):
             "no_target_side_warhead",
         }:
             target_context = torch.zeros_like(target_context)
-        if self.force_no_e3_interaction:
+        if self.no_e3_interaction:
             e3_context = torch.zeros_like(e3_context)
-        # 6. 两侧上下文逐元素相乘，表示模型学习到的协同信息。
+        # Compute the elementwise product of the two contexts.
         cooperative = target_context * e3_context
         fused = torch.cat(
             [
@@ -566,14 +554,12 @@ class ComponentDMPNNESM2Classifier(nn.Module):
             ],
             dim=1,
         )
-        # 输出是 logit；推理文件再用 sigmoid 将它变为 0~1 的 Positive 概率。
+        # Inference applies a sigmoid to the logit.
         return self.classifier(fused).squeeze(1)
 
 
-def move_component_batch(
-    batch: dict[str, object], device: torch.device
-) -> dict[str, object]:
-    """把一个完整批次的所有张量移动到 CPU 或指定 GPU。"""
+def move_batch(batch: dict[str, object], device: torch.device) -> dict[str, object]:
+    """Move all batch tensors to the selected device."""
     return {
         "recovered_index": batch["recovered_index"].to(device),  # type: ignore[union-attr]
         "graphs": {
@@ -589,7 +575,7 @@ def move_component_batch(
 
 
 def descriptor_schema() -> list[str]:
-    """生成 4 个分子部分 × 10 项描述符的固定 40 维列名顺序。"""
+    """List the four sets of ten descriptor names in model input order."""
     return [
         f"{component}.{descriptor}"
         for component in COMPONENT_NAMES

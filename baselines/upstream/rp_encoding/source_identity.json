@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/GIST-CSBL/RP-PROTAC",
+  "files": [
+    "data_processing.py",
+    "lemon_model.py"
+  ],
+  "encoding_recipe": "Original local LEMON preprocessing and fair-esm ESM2-t33-650M adapter used to build the paper input caches."
+}

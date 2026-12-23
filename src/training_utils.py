@@ -1,25 +1,11 @@
 from __future__ import annotations
 
-
-import hashlib
-
 import os
-
 import random
 
-from pathlib import Path
-
 import numpy as np
-
 import torch
 
-
-def file_sha256(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
 
 def set_seed(seed: int) -> None:
     os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
@@ -34,11 +20,13 @@ def set_seed(seed: int) -> None:
         torch.backends.cudnn.allow_tf32 = False
         torch.use_deterministic_algorithms(True)
 
+
 def label_summary(rows: list[dict[str, str]]) -> dict[str, int]:
     labels = [int(row["label"]) for row in rows]
     return {"rows": len(rows), "good": sum(labels), "bad": len(labels) - sum(labels)}
 
-def apply_balance_strategy(
+
+def balance_samples(
     rows: list[dict[str, str]], strategy: str, seed: int
 ) -> tuple[list[dict[str, str]], float | None]:
     positive = [row for row in rows if int(row["label"]) == 1]

@@ -1,0 +1,742 @@
+ID   PC-9
+AC   CVCL_B260
+SY   PC9; PC-9/S1; PC-9S1
+DR   BTO; BTO_0005518
+DR   CLO; CLO_0050067
+DR   EFO; EFO_0002847
+DR   BCRJ; 0331
+DR   BioGRID_ORCS_Cell_line; 1203
+DR   BioSample; SAMN03470946
+DR   BioSample; SAMN10989619
+DR   cancercelllines; CVCL_B260
+DR   Cell_Model_Passport; SIDM00236
+DR   ChEMBL-Cells; CHEMBL3307867
+DR   ChEMBL-Targets; CHEMBL614102
+DR   CLS; 305045
+DR   Cosmic; 713867
+DR   Cosmic; 801574
+DR   Cosmic; 876137
+DR   Cosmic; 897746
+DR   Cosmic; 911753
+DR   Cosmic; 915329
+DR   Cosmic; 917985
+DR   Cosmic; 929156
+DR   Cosmic; 946058
+DR   Cosmic; 1001658
+DR   Cosmic; 1002731
+DR   Cosmic; 1047092
+DR   Cosmic; 1128254
+DR   Cosmic; 1146943
+DR   Cosmic; 1239896
+DR   Cosmic; 1336875
+DR   Cosmic; 1571735
+DR   Cosmic; 1656893
+DR   Cosmic; 1731370
+DR   Cosmic; 1745414
+DR   Cosmic; 2015224
+DR   Cosmic; 2125285
+DR   Cosmic; 2668307
+DR   DepMap; ACH-000779
+DR   EDITGENE; EDC00363
+DR   ENCODE; ENCBS177ANS
+DR   ENCODE; ENCBS480XRH
+DR   ENCODE; ENCBS761VSF
+DR   ENCODE; ENCBS987JQH
+DR   GEO; GSM434290
+DR   GEO; GSM481160
+DR   GEO; GSM784274
+DR   GEO; GSM794406
+DR   GEO; GSM827407
+DR   GEO; GSM1374821
+DR   GEO; GSM5599283
+DR   Hysigen; TCH-C380
+DR   IARC_TP53; 2385
+DR   IGRhCellID; PC9GEO
+DR   LINCS_HMS; 50038
+DR   LINCS_LDP; LCL-1630
+DR   PRIDE; PXD001548
+DR   PRIDE; PXD002224
+DR   Progenetix; CVCL_B260
+DR   PubChem_Cell_line; CVCL_B260
+DR   RCB; RCB4455
+DR   Ubigene; YC-C114
+DR   Wikidata; Q54938469
+RX   DOI=10.5795/jjscc.24.451;
+RX   PubMed=758928;
+RX   PubMed=1737336;
+RX   PubMed=1847845;
+RX   PubMed=4094096;
+RX   PubMed=8263009;
+RX   PubMed=9023415;
+RX   PubMed=9178645;
+RX   PubMed=9538136;
+RX   PubMed=10536175;
+RX   PubMed=11005564;
+RX   PubMed=11078804;
+RX   PubMed=16105816;
+RX   PubMed=17332333;
+RX   PubMed=17511773;
+RX   PubMed=19472407;
+RX   PubMed=19799608;
+RX   PubMed=20215515;
+RX   PubMed=20557307;
+RX   PubMed=22313637;
+RX   PubMed=23733853;
+RX   PubMed=25877200;
+RX   PubMed=26202522;
+RX   PubMed=26554430;
+RX   PubMed=28196595;
+RX   PubMed=28290473;
+RX   PubMed=29681454;
+RX   PubMed=31068700;
+RX   PubMed=34320349;
+RX   PubMed=38639832;
+RX   PubMed=39061985;
+WW   Info; MCLP; -; https://tcpaportal.org/mclp/
+CC   Part of: Cancer Dependency Map project (DepMap) (includes Cancer Cell Line Encyclopedia - CCLE).
+CC   Part of: MD Anderson Cell Lines Project.
+CC   From: Immuno-Biological Laboratories (IBL); Tokyo; Japan.
+CC   Population: Chinese; Han and Japanese.
+CC   HLA typing: A*02:06,24:02; B*07:02,55:02; C*03:03,07:02 (PubMed=9178645).
+CC   Sequence variation: Mutation; HGNC; HGNC:3236; EGFR; Simple; p.Glu746_Ala750del (c.2235_2249del15); ClinVar=VCV000163343; Zygosity=Unspecified (PubMed=16105816; PubMed=17332333; DepMap=ACH-000779).
+CC   Sequence variation: Mutation; HGNC; HGNC:11998; TP53; Simple; p.Arg248Gln (c.743G>A); ClinVar=VCV000012356; Zygosity=Homozygous (PubMed=8263009; PubMed=10536175; PubMed=20557307; DepMap=ACH-000779).
+CC   Omics: Genomics; Whole exome sequencing.
+CC   Omics: Proteomics; Expression; Reverse-phase protein array.
+CC   Omics: Proteomics; PTM; Phosphorylation.
+CC   Omics: Proteomics; Subcellular; Membrane.
+CC   Omics: Transcriptomics; Microarray.
+CC   Omics: Transcriptomics; RNAseq.
+CC   Omics: Variations; SNP array analysis.
+CC   Derived from site: Metastatic; Lymph node; UBERON=UBERON_0000029.
+ST   Source(s): PubMed=25877200; Technion Genomics Center
+ST   Amelogenin: X
+ST   CSF1PO: 11
+ST   D10S1248: 13
+ST   D12S391: 18
+ST   D13S317: 8
+ST   D16S539: 9
+ST   D18S51: 15
+ST   D19S433: 13,15.2
+ST   D1S1656: 15
+ST   D21S11: 30
+ST   D22S1045: 16,17
+ST   D2S1338: 19,20
+ST   D2S441: 11
+ST   D3S1358: 16
+ST   D5S818: 11
+ST   D7S820: 10,11
+ST   D8S1179: 11,15
+ST   FGA: 23
+ST   Penta D: 13
+ST   Penta E: 11
+ST   TH01: 7
+ST   TPOX: 11
+ST   vWA: 17
+DI   NCIt; C3512; Lung adenocarcinoma
+OX   NCBI_TaxID=9606; ! Homo sapiens (Human)
+SX   Male
+AG   45Y
+CA   Cancer cell line
+DT   Created: 06-06-12; Last updated: 25-06-26; Version: 43
+CH   CVCL_F5QD ! EDITGENE PC-9-Cas9
+CH   CVCL_F4KF ! HyCyte PC-9 hEGFR_p.L704N cell line
+CH   CVCL_F4FH ! HyCyte PC-9 KO-hTP53
+CH   CVCL_F4QD ! HyCyte PC-9 stable cell line for hIL6 overexpression
+CH   CVCL_E3IE ! HyCyte PC-9-Luc
+CH   CVCL_E3IF ! HyCyte PC-9-Luc-GFP
+CH   CVCL_1640 ! PC-14
+CH   CVCL_E8FK ! PC-9(gFGFR1)
+CH   CVCL_S706 ! PC-9-GR-high
+CH   CVCL_S707 ! PC-9-GR-step
+CH   CVCL_T015 ! PC-9/BR
+CH   CVCL_ZZ72 ! PC-9/CDDP
+CH   CVCL_DG28 ! PC-9/ER/WR
+CH   CVCL_D778 ! PC-9/ER1
+CH   CVCL_D726 ! PC-9/ER3
+CH   CVCL_U150 ! PC-9/f9
+CH   CVCL_E7RA ! PC-9/GR
+CH   CVCL_DG27 ! PC-9/GR/WR
+CH   CVCL_DI28 ! PC-9/GR1
+CH   CVCL_DI29 ! PC-9/GR2
+CH   CVCL_DI30 ! PC-9/GR3
+CH   CVCL_DH34 ! PC-9/GR4
+CH   CVCL_DI31 ! PC-9/GR5
+CH   CVCL_DI32 ! PC-9/GR6
+CH   CVCL_DP47 ! PC-9/IR
+CH   CVCL_S750 ! PC-9/R
+CH   CVCL_T016 ! PC-9/S2
+CH   CVCL_DG29 ! PC-9/WR
+CH   CVCL_V337 ! PC-9/ZD
+CH   CVCL_E4DL ! PC9 BIR
+CH   CVCL_E6ZD ! PC9 fat-1
+CH   CVCL_S977 ! PC9-DPE2
+CH   CVCL_D7FL ! PC9-OR#1
+CH   CVCL_D7FM ! PC9-OR#2
+CH   CVCL_D7FN ! PC9-OR#3
+CH   CVCL_D7FG ! PC9-OR1
+CH   CVCL_D7FH ! PC9-OR2
+CH   CVCL_D7FI ! PC9-OR3
+CH   CVCL_D7FJ ! PC9-OR4
+CH   CVCL_D7FK ! PC9-OR5
+CH   CVCL_XA18 ! PC9-TGL
+CH   CVCL_E4DE ! PC9/3-14
+CH   CVCL_E4DF ! PC9/3-2
+CH   CVCL_B7N9 ! PC9/TS1
+CH   CVCL_B7NA ! PC9/TS2
+CH   CVCL_B263 ! RPC-9
+//
+RX   PubMed=11005564; DOI=10.1038/sj.neo.7900094; PMCID=PMC1550293;
+RA   Kohno, Takashi
+RA   Sato, Takako
+RA   Takakura, Satoshi
+RA   Takei, Kimiko
+RA   Inoue, Kaoru
+RA   Nishioka, Michiho
+RA   Yokota, Jun
+RT   "Mutation and expression of the DCC gene in human lung cancer.";
+RL   Neoplasia 2:300-305(2000).
+//
+RX   PubMed=26554430; DOI=10.1021/acs.analchem.5b03639;
+RA   Dimayacyac-Esleta, Baby Rorielyn T.
+RA   Tsai, Chia-Feng
+RA   Kitata, Reta Birhanu
+RA   Lin, Pei-Yi
+RA   Choong, Wai-Kok
+RA   Lin, Tai-Du
+RA   Wang, Yi-Ting
+RA   Weng, Shao-Hsing
+RA   Yang, Pan-Chyr
+RA   Arco, Susan D.
+RA   Sung, Ting-Yi
+RA   Chen, Yu-Ju
+RT   "Rapid high-pH reverse phase stagetip for sensitive small-scale
+RT   membrane proteomic profiling.";
+RL   Anal. Chem. 87:12016-12023(2015).
+//
+RX   PubMed=9178645; DOI=10.1006/cimm.1997.1108;
+RA   Nakao, Masanobu
+RA   Sata, Michio
+RA   Saitsu, Hideki
+RA   Yutani, Shigeru
+RA   Kawamoto, Mayumi
+RA   Kojiro, Masamichi
+RA   Itoh, Kyogo
+RT   "CD4+ hepatic cancer-specific cytotoxic T lymphocytes in patients with
+RT   hepatocellular carcinoma.";
+RL   Cell. Immunol. 177:176-181(1997).
+//
+RX   PubMed=17332333; DOI=10.1158/0008-5472.CAN-06-3339;
+RA   Okabe, Takafumi
+RA   Okamoto, Isamu
+RA   Tamura, Kenji
+RA   Terashima, Masaaki
+RA   Yoshida, Takeshi
+RA   Satoh, Taroh
+RA   Takada, Minoru
+RA   Fukuoka, Masahiro
+RA   Nakagawa, Kazuhiko
+RT   "Differential constitutive activation of the epidermal growth factor
+RT   receptor in non-small cell lung cancer cells bearing EGFR gene
+RT   mutation and amplification.";
+RL   Cancer Res. 67:2046-2053(2007).
+//
+RX   PubMed=9023415; DOI=10.1006/cimm.1996.1062;
+RA   Seki, Naoko
+RA   Hoshino, Tomoaki
+RA   Kikuchi, Megumi
+RA   Hayashi, Akihiro
+RA   Itoh, Kyogo
+RT   "HLA-A locus-restricted and tumor-specific CTLs in tumor-infiltrating
+RT   lymphocytes of patients with non-small cell lung cancer.";
+RL   Cell. Immunol. 175:101-110(1997).
+//
+RX   PubMed=31068700; DOI=10.1038/s41586-019-1186-3; PMCID=PMC6697103;
+RA   Ghandi, Mahmoud
+RA   Huang, Franklin W.
+RA   Jane-Valbuena, Judit
+RA   Kryukov, Gregory V.
+RA   Lo, Christopher C.
+RA   McDonald, E. Robert 3rd
+RA   Barretina, Jordi Ginesta
+RA   Gelfand, Ellen T.
+RA   Bielski, Craig M.
+RA   Li, Hao-Xin
+RA   Hu, Kevin
+RA   Andreev-Drakhlin, Alexander Y.
+RA   Kim, Jaegil
+RA   Hess, Julian M.
+RA   Haas, Brian J.
+RA   Aguet, Francois
+RA   Weir, Barbara A.
+RA   Rothberg, Michael V.
+RA   Paolella, Brenton R.
+RA   Lawrence, Michael Scott
+RA   Akbani, Rehan
+RA   Lu, Yi-Ling
+RA   Tiv, Hong L.
+RA   Gokhale, Prafulla C.
+RA   de Weck, Antoine
+RA   Mansour, Ali Amin
+RA   Oh, Coyin
+RA   Shih, Juliann
+RA   Hadi, Kevin
+RA   Rosen, Yanay
+RA   Bistline, Jonathan
+RA   Venkatesan, Kavitha
+RA   Reddy, Anupama
+RA   Sonkin, Dmitriy
+RA   Liu, Manway
+RA   Lehar, Joseph
+RA   Korn, Joshua M.
+RA   Porter, Dale A.
+RA   Jones, Michael D.
+RA   Golji, Javad
+RA   Caponigro, Giordano
+RA   Taylor, Jordan E.
+RA   Dunning, Caitlin M.
+RA   Creech, Amanda L.
+RA   Warren, Allison C.
+RA   McFarland, James M.
+RA   Zamanighomi, Mahdi
+RA   Kauffmann, Audrey
+RA   Stransky, Nicolas
+RA   Imielinski, Marcin
+RA   Maruvka, Yosef E.
+RA   Cherniack, Andrew D.
+RA   Tsherniak, Aviad
+RA   Vazquez, Francisca
+RA   Jaffe, Jacob D.
+RA   Lane, Andrew Alan
+RA   Weinstock, David M.
+RA   Johannessen, Cory M.
+RA   Morrissey, Michael P.
+RA   Stegmeier, Frank
+RA   Schlegel, Robert
+RA   Hahn, William Chun
+RA   Getz, Gad
+RA   Mills, Gordon B.
+RA   Boehm, Jesse S.
+RA   Golub, Todd Robert
+RA   Garraway, Levi Alexander
+RA   Sellers, William Raj
+RT   "Next-generation characterization of the Cancer Cell Line
+RT   Encyclopedia.";
+RL   Nature 569:503-508(2019).
+//
+RX   PubMed=1737336;
+RA   Yoshino, Ichiro
+RA   Yano, Tokujiro
+RA   Murata, Mitsuhiro
+RA   Ishida, Teruyoshi
+RA   Sugimachi, Keizo
+RA   Kimura, Genki
+RA   Nomoto, Kikuo
+RT   "Tumor-reactive T-cells accumulate in lung cancer tissues but fail to
+RT   respond due to tumor cell-derived factor.";
+RL   Cancer Res. 52:775-781(1992).
+//
+RX   PubMed=19799608; DOI=10.1111/j.1349-7006.2009.01351.x; PMCID=PMC11159900;
+RA   Kuroda, Koji
+RA   Takenoyama, Mitsuhiro
+RA   Baba, Tetsuro
+RA   Shigematsu, Yoshiki
+RA   Shiota, Hironobu
+RA   Ichiki, Yoshinobu
+RA   Yasuda, Manabu
+RA   Uramoto, Hidetaka
+RA   Hanagiri, Takeshi
+RA   Yasumoto, Kosei
+RT   "Identification of ribosomal protein L19 as a novel tumor antigen
+RT   recognized by autologous cytotoxic T lymphocytes in lung
+RT   adenocarcinoma.";
+RL   Cancer Sci. 101:46-53(2010).
+//
+RX   PubMed=10536175; DOI=10.3892/ijo.15.5.927;
+RA   Fujita, Takeshi
+RA   Kiyama, Masaharu
+RA   Tomizawa, Yoshio
+RA   Kohno, Takashi
+RA   Yokota, Jun
+RT   "Comprehensive analysis of p53 gene mutation characteristics in lung
+RT   carcinoma with special reference to histological subtypes.";
+RL   Int. J. Oncol. 15:927-934(1999).
+//
+RX   PubMed=19472407; DOI=10.1002/humu.21028; PMCID=PMC2900846;
+RA   Blanco, Raquel
+RA   Iwakawa, Reika
+RA   Tang, Mo-Ying
+RA   Kohno, Takashi
+RA   Angulo, Barbara
+RA   Pio, Ruben
+RA   Montuenga, Luis M.
+RA   Minna, John D.
+RA   Yokota, Jun
+RA   Sanchez-Cespedes, Montse
+RT   "A gene-alteration profile of human lung cancer cell lines.";
+RL   Hum. Mutat. 30:1199-1206(2009).
+//
+RX   PubMed=17511773; DOI=10.1111/j.1349-7006.2007.00507.x; PMCID=PMC11159702;
+RA   Fukuyama, Takashi
+RA   Ichiki, Yoshinobu
+RA   Yamada, Sousuke
+RA   Shigematsu, Yoshiki
+RA   Baba, Tetsuro
+RA   Nagata, Yoshika
+RA   Mizukami, Makiko
+RA   Sugaya, Masakazu
+RA   Takenoyama, Mitsuhiro
+RA   Hanagiri, Takeshi
+RA   Sugio, Kenji
+RA   Yasumoto, Kosei
+RT   "Cytokine production of lung cancer cell lines: correlation between
+RT   their production and the inflammatory/immunological responses both in
+RT   vivo and in vitro.";
+RL   Cancer Sci. 98:1048-1054(2007).
+//
+RX   PubMed=29681454; DOI=10.1016/j.cell.2018.03.028; PMCID=PMC5935540;
+RA   McMillan, Elizabeth A.
+RA   Ryu, Myung-Jeom
+RA   Diep, Caroline H.
+RA   Mendiratta, Saurabh
+RA   Clemenceau, Jean Rene
+RA   Vaden, Rachel M.
+RA   Kim, Ju-Hwa
+RA   Motoyaji, Takashi
+RA   Covington, Kyle R.
+RA   Peyton, Michael
+RA   Huffman, Kenneth
+RA   Wu, Xiao-Feng
+RA   Girard, Luc
+RA   Sung, Yeojin
+RA   Chen, Pei-Hsaun
+RA   Mallipeddi, Prema Latha
+RA   Lee, Joo Young
+RA   Hanson, Jordan
+RA   Voruganti, Sukesh
+RA   Yu, Yunku
+RA   Park, Sunho
+RA   Sudderth, Jessica
+RA   DeSevo, Christopher
+RA   Muzny, Donna M.
+RA   Doddapaneni, HarshaVardhan
+RA   Gazdar, Adi F.
+RA   Gibbs, Richard Alexander
+RA   Hwang, Tae Hyun
+RA   Heymach, John Victor
+RA   Wistuba, Ignacio Ivan
+RA   Coombes, Kevin Robert
+RA   Williams, Noelle S.
+RA   Wheeler, David A.
+RA   MacMillan, John B.
+RA   DeBerardinis, Ralph J.
+RA   Roth, Michael G.
+RA   Posner, Bruce Arthur
+RA   Minna, John D.
+RA   Kim, Hyun Seok
+RA   White, Michael A.
+RT   "Chemistry-first approach for nomination of personalized treatment in
+RT   lung cancer.";
+RL   Cell 173:864-878.e29(2018).
+//
+RX   PubMed=34320349; DOI=10.1016/j.celrep.2021.109441; PMCID=PMC8333195;
+RA   Jochems, Fleur
+RA   Thijssen, Bram
+RA   De Conti, Giulia
+RA   Jansen, Robin
+RA   Pogacar, Ziva
+RA   Groot, Kelvin
+RA   Wang, Li-Qin
+RA   Schepers, Arnout
+RA   Wang, Cun
+RA   Jin, Hao-Jie
+RA   Beijersbergen, Roderick L.
+RA   Leite de Oliveira, Rodrigo
+RA   Wessels, Lodewyk F.A.
+RA   Bernards, Rene
+RT   "The cancer SENESCopedia: a delineation of cancer cell senescence.";
+RL   Cell Rep. 36:109441.1-109441.22(2021).
+//
+RX   PubMed=23733853; DOI=10.1101/gr.152322.112; PMCID=PMC3759720;
+RA   Jia, Pei-Lin
+RA   Jin, Hai-Ling
+RA   Meador, Catherine Belle
+RA   Xia, Jun-Feng
+RA   Ohashi, Kadoaki
+RA   Liu, Lin
+RA   Pirazzoli, Valentina
+RA   Dahlman, Kimberly Brown
+RA   Politi, Katerina
+RA   Michor, Franziska
+RA   Zhao, Zhong-Ming
+RA   Pao, William
+RT   "Next-generation sequencing of paired tyrosine kinase
+RT   inhibitor-sensitive and -resistant EGFR mutant lung cancer cell lines
+RT   identifies spectrum of DNA changes associated with drug resistance.";
+RL   Genome Res. 23:1434-1445(2013).
+//
+RX   PubMed=20215515; DOI=10.1158/0008-5472.CAN-09-3458; PMCID=PMC2881662;
+RA   Rothenberg, S. Michael
+RA   Mohapatra, Gayatry
+RA   Rivera, Miguel N.
+RA   Winokur, Daniel
+RA   Greninger, Patricia
+RA   Nitta, Mai
+RA   Sadow, Peter M.
+RA   Sooriyakumar, Gaya
+RA   Brannigan, Brian W.
+RA   Ulman, Matthew J.
+RA   Perera, Rushika M.
+RA   Wang, Rui
+RA   Tam, Angela
+RA   Ma, Xiao-Jun
+RA   Erlander, Mark
+RA   Sgroi, Dennis C.
+RA   Rocco, James W.
+RA   Lingen, Mark W.
+RA   Cohen, Ezra E.W.
+RA   Louis, David Neil
+RA   Settleman, Jeffrey
+RA   Haber, Daniel Arie
+RT   "A genome-wide screen for microdeletions reveals disruption of
+RT   polarity complex genes in diverse human cancers.";
+RL   Cancer Res. 70:2158-2164(2010).
+//
+RX   PubMed=8263009; DOI=10.1007/BF01202192;
+RA   Kashii, Tatsuhiko
+RA   Mizushima, Yutaka
+RA   Monno, Satoshi
+RA   Nakagawa, Keiko
+RA   Kobayashi, Masashi
+RT   "Gene analysis of K-, H-ras, p53, and retinoblastoma susceptibility
+RT   genes in human lung cancer cell lines by the polymerase chain
+RT   reaction/single-strand conformation polymorphism method.";
+RL   J. Cancer Res. Clin. Oncol. 120:143-148(1994).
+//
+RX   PubMed=20557307; DOI=10.1111/j.1349-7006.2010.01622.x; PMCID=PMC11158680;
+RA   Iwakawa, Reika
+RA   Kohno, Takashi
+RA   Enari, Masatoshi
+RA   Kiyono, Tohru
+RA   Yokota, Jun
+RT   "Prevalence of human papillomavirus 16/18/33 infection and p53
+RT   mutation in lung adenocarcinoma.";
+RL   Cancer Sci. 101:1891-1896(2010).
+//
+RX   PubMed=28290473; DOI=10.1038/srep44021; PMCID=PMC5349541;
+RA   Wang, Yi-Ting
+RA   Pan, Szu-Hua
+RA   Tsai, Chia-Feng
+RA   Kuo, Ting-Chun
+RA   Hsu, Yuan-Ling
+RA   Yen, Hsin-Yung
+RA   Choong, Wai-Kok
+RA   Wu, Hsin-Yi
+RA   Liao, Yen-Chen
+RA   Hong, Tse-Ming
+RA   Sung, Ting-Yi
+RA   Yang, Pan-Chyr
+RA   Chen, Yu-Ju
+RT   "Phosphoproteomics reveals HMGA1, a CK2 substrate, as a drug-resistant
+RT   target in non-small cell lung cancer.";
+RL   Sci. Rep. 7:44021.1-44021.14(2017).
+//
+RX   PubMed=1847845; DOI=10.1007/BF00685110;
+RA   Sasaki, Yasutsuna
+RA   Shinkai, Tetsu
+RA   Eguchi, Kenji
+RA   Tamura, Tomohide
+RA   Ohe, Yuichiro
+RA   Ohmori, Tohru
+RA   Saijo, Nagahiro
+RT   "Prediction of the antitumor activity of new platinum analogs based on
+RT   their ex vivo pharmacodynamics as determined by bioassay.";
+RL   Cancer Chemother. Pharmacol. 27:263-270(1991).
+//
+RX   PubMed=11078804; DOI=10.3892/ijo.17.6.1187;
+RA   Takenaka, Kiyoshi
+RA   Shibuya, Masahiko
+RA   Takeda, Yuichiro
+RA   Hibino, Suguru
+RA   Gemma, Akihiko
+RA   Ono, Yasushi
+RA   Kudoh, Shoji
+RT   "Altered expression and function of beta1 integrins in a highly
+RT   metastatic human lung adenocarcinoma cell line.";
+RL   Int. J. Oncol. 17:1187-1194(2000).
+//
+RX   PubMed=39061985; DOI=10.3390/biomedicines12071412; PMCID=PMC11273927;
+RA   Fukuda, Shota
+RA   Suda, Kenichi
+RA   Hamada, Akira
+RA   Oiki, Hana
+RA   Ohara, Shuta
+RA   Ito, Masaoki
+RA   Soh, Junichi
+RA   Mitsudomi, Tetsuya
+RA   Tsutani, Yasuhiro
+RT   "Potential utility of a 4th-generation EGFR-TKI and exploration of
+RT   resistance mechanisms -- an in vitro study.";
+RL   Biomedicines 12:1412.1-1412.13(2024).
+//
+RX   PubMed=9538136; DOI=10.3892/ijo.12.5.1103;
+RA   Takaki, Toshiyuki
+RA   Hiraki, Akio
+RA   Uenaka, Akiko
+RA   Gomi, Shinya
+RA   Itoh, Kyogo
+RA   Udono, Heiichiro
+RA   Shibuya, Akira
+RA   Tsuji, Takao
+RA   Sekiguchi, Sadayoshi
+RA   Nakayama, Eiichi
+RT   "Variable expression on lung cancer cell lines of HLA-A2-binding MAGE-3
+RT   peptide recognized by cytotoxic T lymphocytes.";
+RL   Int. J. Oncol. 12:1103-1109(1998).
+//
+RX   PubMed=16105816; DOI=10.1158/0008-5472.CAN-05-0331;
+RA   Nagai, Yoshiaki
+RA   Miyazawa, Hitoshi
+RA   No_last_name, Huqun
+RA   Tanaka, Tomoaki
+RA   Udagawa, Kiyoshi
+RA   Kato, Motoyasu
+RA   Fukuyama, Shunichiro
+RA   Yokote, Akemi
+RA   Kobayashi, Kunihiko
+RA   Kanazawa, Minoru
+RA   Hagiwara, Koichi
+RT   "Genetic heterogeneity of the epidermal growth factor receptor in
+RT   non-small cell lung cancer cell lines revealed by a rapid and
+RT   sensitive detection system, the peptide nucleic acid-locked nucleic
+RT   acid PCR clamp.";
+RL   Cancer Res. 65:7276-7282(2005).
+//
+RX   PubMed=28196595; DOI=10.1016/j.ccell.2017.01.005; PMCID=PMC5501076;
+RA   Li, Jun
+RA   Zhao, Wei
+RA   Akbani, Rehan
+RA   Liu, Wen-Bin
+RA   Ju, Zhen-Lin
+RA   Ling, Shi-Yun
+RA   Vellano, Christopher P.
+RA   Roebuck, Paul
+RA   Yu, Qing-Hua
+RA   Eterovic, Agda Karina
+RA   Byers, Lauren Averett
+RA   Davies, Michael A.
+RA   Deng, Wan-Leng
+RA   Gopal, Y.N. Vashisht
+RA   Chen, Guo
+RA   von Euw, Erika Maria
+RA   Slamon, Dennis Joseph
+RA   Conklin, Dylan
+RA   Heymach, John Victor
+RA   Gazdar, Adi F.
+RA   Minna, John D.
+RA   Myers, Jeffrey N.
+RA   Lu, Yi-Ling
+RA   Mills, Gordon B.
+RA   Liang, Han
+RT   "Characterization of human cancer cell lines by reverse-phase protein
+RT   arrays.";
+RL   Cancer Cell 31:225-239(2017).
+//
+RX   PubMed=26202522; DOI=10.1021/acs.jproteome.5b00477; PMCID=PMC4761227;
+RA   Kitata, Reta Birhanu
+RA   Dimayacyac-Esleta, Baby Rorielyn T.
+RA   Choong, Wai-Kok
+RA   Tsai, Chia-Feng
+RA   Lin, Tai-Du
+RA   Tsou, Chih-Chiang
+RA   Weng, Shao-Hsing
+RA   Chen, Yi-Ju
+RA   Yang, Pan-Chyr
+RA   Arco, Susan D.
+RA   Nesvizhskii, Alexey I.
+RA   Sung, Ting-Yi
+RA   Chen, Yu-Ju
+RT   "Mining missing membrane proteins by high-pH reverse-phase stagetip
+RT   fractionation and multiple reaction monitoring mass spectrometry.";
+RL   J. Proteome Res. 14:3658-3669(2015).
+//
+RX   PubMed=4094096; DOI=10.1093/oxfordjournals.jjco.a039097;
+RA   Lee, Yung-Chie
+RA   Saijo, Nagahiro
+RA   Sasaki, Yasutsuna
+RA   Takahashi, Hidenobu
+RA   Sakurai, Masanori
+RA   Ishihara, Junichi
+RA   Hoshi, Akio
+RA   Chen, Kai-Mo
+RA   Hamburger, Anne W.
+RT   "Clonogenic patterns of human pulmonary adenocarcinoma cell lines (PC-9,
+RT   PC-13 and PC-14) and how they influence the results of test for
+RT   chemosensitivity to cisplatin in the human tumor clonogenic assay.";
+RL   Jpn. J. Clin. Oncol. 15:637-644(1985).
+//
+RX   PubMed=22313637; DOI=10.4161/cbt.19238;
+RA   Takata, Miyako
+RA   Chikumi, Hiroki
+RA   Miyake, Naomi
+RA   Adachi, Kaori
+RA   Kanamori, Yasunobu
+RA   Yamasaki, Akira
+RA   Igishi, Tadashi
+RA   Burioka, Naoto
+RA   Nanba, Eiji
+RA   Shimizu, Eiji
+RT   "Lack of AKT activation in lung cancer cells with EGFR mutation is a
+RT   novel marker of cetuximab sensitivity.";
+RL   Cancer Biol. Ther. 13:369-378(2012).
+//
+RX   PubMed=25877200; DOI=10.1038/nature14397;
+RA   Yu, Ma-Mie
+RA   Selvaraj, Suresh K.
+RA   Liang-Chu, May M.Y.
+RA   Aghajani, Sahar
+RA   Busse, Matthew
+RA   Yuan, Jean
+RA   Lee, Genee
+RA   Peale, Franklin V.
+RA   Klijn, Christiaan
+RA   Bourgon, Richard
+RA   Kaminker, Joshua S.
+RA   Neve, Richard M.
+RT   "A resource for cell line authentication, annotation and quality
+RT   control.";
+RL   Nature 520:307-311(2015).
+//
+RX   PubMed=38639832; DOI=10.1007/s13577-024-01055-0; PMCID=PMC11194210;
+RA   Kasai, Fumio
+RA   Fukushima, Makoto
+RA   Miyagi, Yohei
+RA   Nakamura, Yukio
+RT   "Genetic diversity among the present Japanese population: evidence
+RT   from genotyping of human cell lines established in Japan.";
+RL   Hum. Cell 37:944-950(2024).
+//
+RX   DOI=10.5795/jjscc.24.451;
+RA   Tsumuraya, Masaru
+RA   Nakajima, Takashi
+RA   Terasaki, Takeo
+RA   Kodama, Tetsuro
+RA   Shimosato, Yukio
+RA   Higuchi, Hisaaki
+RA   Uei, Yoshio
+RT   "Analysis of LDH isoenzyme patterns in cell lines of the small cell
+RT   carcinoma (lung) and retinoblastoma.";
+RL   Nihon Rinsho Saibo Gakkai Zasshi 24:451-456(1985).
+//
+RX   PubMed=758928; DOI=10.1038/bjc.1979.3; PMCID=PMC2009802;
+RA   Kinjo, Mitsuru
+RA   Oka, Kazunari
+RA   Naito, Seiji
+RA   Kohga, Shin
+RA   Tanaka, Kenzo
+RA   Oboshi, Shoichi
+RA   Hayata, Yoshihiro
+RA   Yasumoto, Kosei
+RT   "Thromboplastic and fibrinolytic activities of cultured human cancer
+RT   cell lines.";
+RL   Br. J. Cancer 39:15-23(1979).
+//

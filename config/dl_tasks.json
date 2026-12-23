@@ -1,0 +1,272 @@
+[
+  {
+    "cohort": "main",
+    "mode": "full",
+    "balance": "normal",
+    "seed": 2025
+  },
+  {
+    "cohort": "main",
+    "mode": "full",
+    "balance": "normal",
+    "seed": 2026
+  },
+  {
+    "cohort": "main",
+    "mode": "full",
+    "balance": "normal",
+    "seed": 2027
+  },
+  {
+    "cohort": "main",
+    "mode": "no_e3_ligand",
+    "balance": "normal",
+    "seed": 2025
+  },
+  {
+    "cohort": "main",
+    "mode": "no_e3_ligand",
+    "balance": "normal",
+    "seed": 2026
+  },
+  {
+    "cohort": "main",
+    "mode": "no_e3_ligand",
+    "balance": "normal",
+    "seed": 2027
+  },
+  {
+    "cohort": "main",
+    "mode": "no_target_side",
+    "balance": "normal",
+    "seed": 2025
+  },
+  {
+    "cohort": "main",
+    "mode": "no_target_side",
+    "balance": "normal",
+    "seed": 2026
+  },
+  {
+    "cohort": "main",
+    "mode": "no_target_side",
+    "balance": "normal",
+    "seed": 2027
+  },
+  {
+    "cohort": "main",
+    "mode": "no_warhead",
+    "balance": "normal",
+    "seed": 2025
+  },
+  {
+    "cohort": "main",
+    "mode": "no_warhead",
+    "balance": "normal",
+    "seed": 2026
+  },
+  {
+    "cohort": "main",
+    "mode": "no_warhead",
+    "balance": "normal",
+    "seed": 2027
+  },
+  {
+    "cohort": "main",
+    "mode": "no_linker",
+    "balance": "normal",
+    "seed": 2025
+  },
+  {
+    "cohort": "main",
+    "mode": "no_linker",
+    "balance": "normal",
+    "seed": 2026
+  },
+  {
+    "cohort": "main",
+    "mode": "no_linker",
+    "balance": "normal",
+    "seed": 2027
+  },
+  {
+    "cohort": "main",
+    "mode": "no_target_side_warhead",
+    "balance": "normal",
+    "seed": 2025
+  },
+  {
+    "cohort": "main",
+    "mode": "no_target_side_warhead",
+    "balance": "normal",
+    "seed": 2026
+  },
+  {
+    "cohort": "main",
+    "mode": "no_target_side_warhead",
+    "balance": "normal",
+    "seed": 2027
+  },
+  {
+    "cohort": "main",
+    "mode": "no_esm2",
+    "balance": "normal",
+    "seed": 2025
+  },
+  {
+    "cohort": "main",
+    "mode": "no_esm2",
+    "balance": "normal",
+    "seed": 2026
+  },
+  {
+    "cohort": "main",
+    "mode": "no_esm2",
+    "balance": "normal",
+    "seed": 2027
+  },
+  {
+    "cohort": "main",
+    "mode": "full_graph_only",
+    "balance": "normal",
+    "seed": 2025
+  },
+  {
+    "cohort": "main",
+    "mode": "full_graph_only",
+    "balance": "normal",
+    "seed": 2026
+  },
+  {
+    "cohort": "main",
+    "mode": "full_graph_only",
+    "balance": "normal",
+    "seed": 2027
+  },
+  {
+    "cohort": "main",
+    "mode": "no_gate",
+    "balance": "normal",
+    "seed": 2025
+  },
+  {
+    "cohort": "main",
+    "mode": "no_gate",
+    "balance": "normal",
+    "seed": 2026
+  },
+  {
+    "cohort": "main",
+    "mode": "no_gate",
+    "balance": "normal",
+    "seed": 2027
+  },
+  {
+    "cohort": "main",
+    "mode": "no_full_protac",
+    "balance": "normal",
+    "seed": 2025
+  },
+  {
+    "cohort": "main",
+    "mode": "no_full_protac",
+    "balance": "normal",
+    "seed": 2026
+  },
+  {
+    "cohort": "main",
+    "mode": "no_full_protac",
+    "balance": "normal",
+    "seed": 2027
+  },
+  {
+    "cohort": "main",
+    "mode": "full",
+    "balance": "undersample",
+    "seed": 2025
+  },
+  {
+    "cohort": "main",
+    "mode": "full",
+    "balance": "undersample",
+    "seed": 2026
+  },
+  {
+    "cohort": "main",
+    "mode": "full",
+    "balance": "undersample",
+    "seed": 2027
+  },
+  {
+    "cohort": "main",
+    "mode": "full",
+    "balance": "oversample",
+    "seed": 2025
+  },
+  {
+    "cohort": "main",
+    "mode": "full",
+    "balance": "oversample",
+    "seed": 2026
+  },
+  {
+    "cohort": "main",
+    "mode": "full",
+    "balance": "oversample",
+    "seed": 2027
+  },
+  {
+    "cohort": "main",
+    "mode": "full",
+    "balance": "weighted",
+    "seed": 2025
+  },
+  {
+    "cohort": "main",
+    "mode": "full",
+    "balance": "weighted",
+    "seed": 2026
+  },
+  {
+    "cohort": "main",
+    "mode": "full",
+    "balance": "weighted",
+    "seed": 2027
+  },
+  {
+    "cohort": "grouped",
+    "mode": "full",
+    "balance": "normal",
+    "seed": 2025
+  },
+  {
+    "cohort": "grouped",
+    "mode": "full",
+    "balance": "normal",
+    "seed": 2026
+  },
+  {
+    "cohort": "grouped",
+    "mode": "full",
+    "balance": "normal",
+    "seed": 2027
+  },
+  {
+    "cohort": "common",
+    "mode": "full",
+    "balance": "normal",
+    "seed": 2025
+  },
+  {
+    "cohort": "common",
+    "mode": "full",
+    "balance": "normal",
+    "seed": 2026
+  },
+  {
+    "cohort": "common",
+    "mode": "full",
+    "balance": "normal",
+    "seed": 2027
+  }
+]

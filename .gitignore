@@ -1,6 +1,4 @@
 __pycache__/
 *.pyc
-.venv/
-replay/
-rerun/
-verification/
+.venv*/
+runs/retrain/

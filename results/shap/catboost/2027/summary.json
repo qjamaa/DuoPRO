@@ -1,0 +1,10 @@
+{
+  "seed": 2027,
+  "algorithm": "catboost",
+  "mean_absolute": {
+    "TF-IDF": 1.5552541645600206,
+    "descriptors": 0.32586988357678626,
+    "protein_categories": 0.5671481057500734
+  },
+  "max_additivity_error": 1.2434497875801753e-14
+}

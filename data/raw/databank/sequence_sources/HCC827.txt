@@ -1,0 +1,978 @@
+ID   HCC827
+AC   CVCL_2063
+SY   HCC-827; HCC 827; HCC0827; HCC827-P; Hamon Cancer Center 827
+DR   BTO; BTO_0004082
+DR   CLO; CLO_0003659
+DR   CLO; CLO_0037015
+DR   EFO; EFO_0003137
+DR   ArrayExpress; E-MTAB-2706
+DR   ArrayExpress; E-MTAB-2770
+DR   ArrayExpress; E-MTAB-3610
+DR   ATCC; CRL-2868
+DR   BCRJ; 0351
+DR   BioGRID_ORCS_Cell_line; 424
+DR   BioSample; SAMN03472697
+DR   BioSample; SAMN10988440
+DR   cancercelllines; CVCL_2063
+DR   CCRID; 1101HUM-PUMC000478
+DR   CCRID; 3101HUMSCSP538
+DR   CCRID; 3101HUMTCHu153
+DR   Cell_Model_Passport; SIDM01067
+DR   ChEMBL-Cells; CHEMBL4295384
+DR   ChEMBL-Targets; CHEMBL4296422
+DR   CLS; 305041
+DR   Cosmic; 903634
+DR   Cosmic; 1028936
+DR   Cosmic; 1128251
+DR   Cosmic; 1146941
+DR   Cosmic; 1219071
+DR   Cosmic; 1352407
+DR   Cosmic; 1802300
+DR   Cosmic; 1995436
+DR   Cosmic; 2125263
+DR   Cosmic-CLP; 1240146
+DR   DepMap; ACH-000012
+DR   DSMZ; ACC-566
+DR   DSMZCellDive; ACC-566
+DR   EGA; EGAS00001000610
+DR   EGA; EGAS00001000978
+DR   GDSC; 1240146
+DR   GEO; GSM63350
+DR   GEO; GSM108883
+DR   GEO; GSM108884
+DR   GEO; GSM183436
+DR   GEO; GSM183437
+DR   GEO; GSM253425
+DR   GEO; GSM434274
+DR   GEO; GSM466319
+DR   GEO; GSM513969
+DR   GEO; GSM514323
+DR   GEO; GSM784276
+DR   GEO; GSM794382
+DR   GEO; GSM817117
+DR   GEO; GSM827206
+DR   GEO; GSM844553
+DR   GEO; GSM887060
+DR   GEO; GSM888130
+DR   GEO; GSM935083
+DR   GEO; GSM938752
+DR   GEO; GSM938753
+DR   GEO; GSM938754
+DR   GEO; GSM938755
+DR   GEO; GSM938756
+DR   GEO; GSM938757
+DR   GEO; GSM1557132
+DR   GEO; GSM1669864
+DR   Hysigen; TCH-C182
+DR   IARC_TP53; 28333
+DR   IGRhCellID; HCC827GEO
+DR   KCLB; 70827
+DR   LiGeA; CCLE_221
+DR   LINCS_LDP; LCL-1608
+DR   PharmacoDB; HCC827_512_2019
+DR   PRIDE; PXD002556
+DR   PRIDE; PXD030304
+DR   Progenetix; CVCL_2063
+DR   PubChem_Cell_line; CVCL_2063
+DR   Ubigene; YC-C043
+DR   Wikidata; Q54881781
+RX   PubMed=9559342;
+RX   PubMed=10987304;
+RX   PubMed=11314036;
+RX   PubMed=16187286;
+RX   PubMed=18083107;
+RX   PubMed=20215515;
+RX   PubMed=20679594;
+RX   PubMed=22460905;
+RX   PubMed=22751098;
+RX   PubMed=22961666;
+RX   PubMed=23733853;
+RX   PubMed=25485619;
+RX   PubMed=25877200;
+RX   PubMed=25960936;
+RX   PubMed=25984343;
+RX   PubMed=26361996;
+RX   PubMed=26589293;
+RX   PubMed=27397505;
+RX   PubMed=28196595;
+RX   PubMed=29444439;
+RX   PubMed=29681454;
+RX   PubMed=30038707;
+RX   PubMed=30894373;
+RX   PubMed=31068700;
+RX   PubMed=31803961;
+RX   PubMed=31978347;
+RX   PubMed=32163227;
+RX   PubMed=35117401;
+RX   PubMed=35839778;
+RX   PubMed=39061985;
+WW   Info; MCLP; -; https://tcpaportal.org/mclp/
+WW   Provider; UT Southwestern; -; https://www.utsouthwestern.edu/edumedia/edufiles/about_us/admin_offices/technology_development/available_technologies/cell-lines.pdf
+CC   Part of: Cancer Dependency Map project (DepMap) (includes Cancer Cell Line Encyclopedia - CCLE).
+CC   Part of: COSMIC cell lines project.
+CC   Part of: EGFR genetic alteration cell panel (ATCC TCP-1027).
+CC   Part of: MD Anderson Cell Lines Project.
+CC   Population: Caucasian.
+CC   Doubling time: 71 hours (PubMed=25984343); 44.5 hours (PubMed=29681454); 28 hours (ATCC=CRL-2868); ~50-60 hours (DSMZ=ACC-566); 72-84 hours (Hysigen=TCH-C182).
+CC   HLA typing: A*11:01,11:01; B*51:01,52:01; C*12:02,12:02; DRB1*09:07,15:02 (PubMed=25960936).
+CC   HLA typing: A*11:01,11:01; B*35:01,52:01; C*12:02,12:02; DQA1*03:02,05:01; DQB1*06:01,06:01; DRB1*01:01,15:01 (PubMed=26589293).
+CC   Karyotypic information: Flat-moded hypotriploid karyotype with 6% polyploidy (DSMZ=ACC-566).
+CC   Microsatellite instability: Stable (MSS) (Sanger).
+CC   Sequence variation: Mutation; HGNC; HGNC:3236; EGFR; Simple; p.Glu746_Ala750del (c.2236_2250del15); ClinVar=VCV000177620; Zygosity=Heterozygous (DepMap=ACH-000012).
+CC   Sequence variation: Mutation; HGNC; HGNC:11998; TP53; Simple; p.Val218del (c.646_648GTG[2]) (c.652_654delGTG); ClinVar=VCV000634761; Zygosity=Homozygous (Cosmic-CLP=1240146; DepMap=ACH-000012).
+CC   Omics: Genomics; DNA methylation analysis.
+CC   Omics: Genomics; Whole exome sequencing.
+CC   Omics: Phenotyping; Drug screening.
+CC   Omics: Phenotyping; shRNA library screening.
+CC   Omics: Proteomics.
+CC   Omics: Proteomics; Expression; Reverse-phase protein array.
+CC   Omics: Proteomics; Quantitative.
+CC   Omics: Transcriptomics; Microarray.
+CC   Omics: Transcriptomics; RNAseq.
+CC   Omics: Variations; Array-based CGH.
+CC   Omics: Variations; SNP array analysis.
+CC   Genome ancestry: African=1.62%; Native American=0.39%; East Asian, North=3.47%; East Asian, South=0%; South Asian=7.09%; European, North=19.48%; European, South=67.96% (PubMed=30894373).
+CC   Derived from site: In situ; Lung; UBERON=UBERON_0002048.
+ST   Source(s): ATCC=CRL-2868; CCRID; Cosmic-CLP=1240146; DSMZ=ACC-566; Hysigen=TCH-C182; KCLB=70827; PubMed=20679594; PubMed=25877200
+ST   Amelogenin: X
+ST   CSF1PO: 11
+ST   D12S391: 17
+ST   D13S317: 9
+ST   D16S539: 12
+ST   D18S51: 13
+ST   D19S433: 14
+ST   D21S11: 31
+ST   D2S1338: 17,24
+ST   D2S441: 11,11.3
+ST   D3S1358: 17
+ST   D5S818: 12
+ST   D6S1043: 12
+ST   D7S820: 11,12
+ST   D8S1179: 12
+ST   FGA: 22,24 (ATCC=CRL-2868; CCRID; DSMZ=ACC-566; KCLB=70827; PubMed=25877200)
+ST   FGA: 24 (Hysigen=TCH-C182)
+ST   Penta D: 14
+ST   Penta E: 20
+ST   TH01: 6
+ST   TPOX: 8
+ST   vWA: 18
+DI   NCIt; C3512; Lung adenocarcinoma
+OX   NCBI_TaxID=9606; ! Homo sapiens (Human)
+OI   CVCL_S840 ! HCC827 BL
+OI   CVCL_E9BP ! HCC842 BL
+SX   Female
+AG   39Y
+CA   Cancer cell line
+DT   Created: 04-04-12; Last updated: 31-03-26; Version: 46
+CH   CVCL_E4DK ! HCC827 BIR
+CH   CVCL_EJ07 ! HCC827 ER1
+CH   CVCL_EJ08 ! HCC827 ER2
+CH   CVCL_EJ09 ! HCC827 ER3
+CH   CVCL_EJ10 ! HCC827 ER4
+CH   CVCL_EJ11 ! HCC827 ER5
+CH   CVCL_V620 ! HCC827 GR1
+CH   CVCL_V621 ! HCC827 GR2
+CH   CVCL_V622 ! HCC827 GR5
+CH   CVCL_V623 ! HCC827 GR6
+CH   CVCL_V624 ! HCC827 GR7
+CH   CVCL_V625 ! HCC827 GR8
+CH   CVCL_DH92 ! HCC827 PFR1
+CH   CVCL_DH93 ! HCC827 PFR3
+CH   CVCL_DH94 ! HCC827 PFR4
+CH   CVCL_DH95 ! HCC827 PFR5
+CH   CVCL_DH96 ! HCC827 PFR6
+CH   CVCL_E8FJ ! HCC827(gFGFR1)
+CH   CVCL_C8VX ! HCC827-EGFP
+CH   CVCL_C9CW ! HCC827-GAS-Luc2
+CH   CVCL_S703 ! HCC827-GR-high1
+CH   CVCL_S704 ! HCC827-GR-high2
+CH   CVCL_S705 ! HCC827-GR-step
+CH   CVCL_B7N2 ! HCC827-HGF1
+CH   CVCL_B7N3 ! HCC827-HGF2
+CH   CVCL_4W94 ! HCC827-Luc [JCRB]
+CH   CVCL_C8VW ! HCC827-Luc [Ubigene]
+CH   CVCL_B3SC ! HCC827-Luc-mCh-Puro
+CH   CVCL_EQ68 ! HCC827-PR
+CH   CVCL_E6ZQ ! HCC827-TK
+CH   CVCL_C8PW ! HCC827/Cas9-hyg
+CH   CVCL_E7R9 ! HCC827/GR
+CH   CVCL_S748 ! HCC827/R1
+CH   CVCL_S749 ! HCC827/R2
+CH   CVCL_DG26 ! HCC827/WR
+CH   CVCL_V407 ! HCC827EPR
+CH   CVCL_V408 ! HCC827ER
+CH   CVCL_E3HA ! HyCyte HCC827-Luc
+//
+RX   PubMed=35839778; DOI=10.1016/j.ccell.2022.06.010; PMCID=PMC9387775;
+RA   Goncalves, Emanuel
+RA   Poulos, Rebecca C.
+RA   Cai, Zhao-Xiang
+RA   Barthorpe, Syd
+RA   Manda, Srikanth S.
+RA   Lucas, Natasha
+RA   Beck, Alexandra
+RA   Bucio-Noble, Daniel
+RA   Dausmann, Michael
+RA   Hall, Caitlin
+RA   Hecker, Michael
+RA   Koh, Jennifer
+RA   Lightfoot, Howard
+RA   Mahboob, Sadia
+RA   Mali, Iman
+RA   Morris, James
+RA   Richardson, Laura
+RA   Seneviratne, Akila J.
+RA   Shepherd, Rebecca
+RA   Sykes, Erin
+RA   Thomas, Frances
+RA   Valentini, Sara
+RA   Williams, Steven G.
+RA   Wu, Yang-Xiu
+RA   Xavier, Dylan
+RA   MacKenzie, Karen L.
+RA   Hains, Peter G.
+RA   Tully, Brett
+RA   Robinson, Phillip James
+RA   Zhong, Qing
+RA   Garnett, Mathew J.
+RA   Reddel, Roger Robert
+RT   "Pan-cancer proteomic map of 949 human cell lines.";
+RL   Cancer Cell 40:835-849.e8(2022).
+//
+RX   PubMed=25485619; DOI=10.1038/nbt.3080;
+RA   Klijn, Christiaan
+RA   Durinck, Steffen
+RA   Stawiski, Eric W.
+RA   Haverty, Peter M.
+RA   Jiang, Zhao-Shi
+RA   Liu, Han-Bin
+RA   Degenhardt, Jeremiah
+RA   Mayba, Oleg
+RA   Gnad, Florian
+RA   Liu, Jin-Feng
+RA   Pau, Gregoire
+RA   Reeder, Jens
+RA   Cao, Yi
+RA   Mukhyala, Kiran
+RA   Selvaraj, Suresh K.
+RA   Yu, Ma-Mie
+RA   Zynda, Gregory J.
+RA   Brauer, Matthew J.
+RA   Wu, Thomas D.
+RA   Gentleman, Robert Clifford
+RA   Manning, Gerard
+RA   Yauch, Robert L.
+RA   Bourgon, Richard
+RA   Stokoe, David
+RA   Modrusan, Zora
+RA   Neve, Richard M.
+RA   de Sauvage, Frederic J.
+RA   Settleman, Jeffrey
+RA   Seshagiri, Somasekar
+RA   Zhang, Ze-Min
+RT   "A comprehensive transcriptional portrait of human cancer cell
+RT   lines.";
+RL   Nat. Biotechnol. 33:306-312(2015).
+//
+RX   PubMed=35117401; DOI=10.21037/tcr.2019.12.04; PMCID=PMC8798965;
+RA   Hou, Wen-Li
+RA   Chang, Ming
+RA   Liu, Xiao-Feng
+RA   Hu, Lin-Sen
+RA   Hua, Shu-Cheng
+RT   "Proteomic and ultrastructural analysis of Clara cell and type II
+RT   alveolar epithelial cell-type lung cancer cells.";
+RL   Transl. Cancer Res. 9:565-576(2020).
+//
+RX   PubMed=22460905; DOI=10.1038/nature11003; PMCID=PMC3320027;
+RA   Barretina, Jordi Ginesta
+RA   Caponigro, Giordano
+RA   Stransky, Nicolas
+RA   Venkatesan, Kavitha
+RA   Margolin, Adam A.
+RA   Kim, Sungjoon
+RA   Wilson, Christopher J.
+RA   Lehar, Joseph
+RA   Kryukov, Gregory V.
+RA   Sonkin, Dmitriy
+RA   Reddy, Anupama
+RA   Liu, Manway
+RA   Murray, Lauren
+RA   Berger, Michael F.
+RA   Monahan, John E.
+RA   Morais, Paula
+RA   Meltzer, Jodi
+RA   Korejwa, Adam
+RA   Jane-Valbuena, Judit
+RA   Mapa, Felipa A.
+RA   Thibault, Joseph
+RA   Bric-Furlong, Eva
+RA   Raman, Pichai
+RA   Shipway, Aaron
+RA   Engels, Ingo H.
+RA   Cheng, Jill
+RA   Yu, Guo-Ying K.
+RA   Yu, Jian-Jun
+RA   Aspesi, Peter Jr.
+RA   de Silva, Melanie
+RA   Jagtap, Kalpana
+RA   Jones, Michael D.
+RA   Wang, Li
+RA   Hatton, Charles
+RA   Palescandolo, Emanuele
+RA   Gupta, Supriya
+RA   Mahan, Scott
+RA   Sougnez, Carrie
+RA   Onofrio, Robert C.
+RA   Liefeld, Ted
+RA   MacConaill, Laura Eleanor
+RA   Winckler, Wendy
+RA   Reich, Michael
+RA   Li, Nan-Xin
+RA   Mesirov, Jill P.
+RA   Gabriel, Stacey B.
+RA   Getz, Gad
+RA   Ardlie, Kristin
+RA   Chan, Vivien
+RA   Myer, Vic E.
+RA   Weber, Barbara L.
+RA   Porter, Jeff
+RA   Warmuth, Markus
+RA   Finan, Peter
+RA   Harris, Jennifer L.
+RA   Meyerson, Matthew Langer
+RA   Golub, Todd Robert
+RA   Morrissey, Michael P.
+RA   Sellers, William Raj
+RA   Schlegel, Robert
+RA   Garraway, Levi Alexander
+RT   "The Cancer Cell Line Encyclopedia enables predictive modelling of
+RT   anticancer drug sensitivity.";
+RL   Nature 483:603-607(2012).
+//
+RX   PubMed=9559342; DOI=10.1002/(SICI)1098-2264(199804)21:4<308::AID-GCC4>3.0.CO;2-2;
+RA   Virmani, Arvind K.
+RA   Fong, Kwun M.
+RA   Kodagoda, Dulmini R.
+RA   McIntire, Donald
+RA   Hung, Jaclyn Y.
+RA   Tonk, Vijay
+RA   Minna, John D.
+RA   Gazdar, Adi F.
+RT   "Allelotyping demonstrates common and distinct patterns of chromosomal
+RT   loss in human lung cancer types.";
+RL   Genes Chromosomes Cancer 21:308-319(1998).
+//
+RX   PubMed=27397505; DOI=10.1016/j.cell.2016.06.017; PMCID=PMC4967469;
+RA   Iorio, Francesco
+RA   Knijnenburg, Theo A.
+RA   Vis, Daniel J.
+RA   Bignell, Graham Robert
+RA   Menden, Michael Patrick
+RA   Schubert, Michael
+RA   Aben, Nanne
+RA   Goncalves, Emanuel
+RA   Barthorpe, Syd
+RA   Lightfoot, Howard
+RA   Cokelaer, Thomas
+RA   Greninger, Patricia
+RA   van Dyk, Ewald
+RA   Chang, Han
+RA   de Silva, Heshani
+RA   Heyn, Holger
+RA   Deng, Xian-Ming
+RA   Egan, Regina K.
+RA   Liu, Qing-Song
+RA   Mironenko, Tatiana
+RA   Mitropoulos, Xeni
+RA   Richardson, Laura
+RA   Wang, Jin-Hua
+RA   Zhang, Ting-Hu
+RA   Moran, Sebastian
+RA   Sayols, Sergi
+RA   Soleimani, Maryam
+RA   Tamborero, David
+RA   Lopez-Bigas, Nuria
+RA   Ross-Macdonald, Petra
+RA   Esteller, Manel
+RA   Gray, Nathanael S.
+RA   Haber, Daniel Arie
+RA   Stratton, Michael Rudolf
+RA   Benes, Cyril Henri
+RA   Wessels, Lodewyk F.A.
+RA   Saez-Rodriguez, Julio
+RA   McDermott, Ultan
+RA   Garnett, Mathew J.
+RT   "A landscape of pharmacogenomic interactions in cancer.";
+RL   Cell 166:740-754(2016).
+//
+RX   PubMed=26589293; DOI=10.1186/s13073-015-0240-5; PMCID=PMC4653878;
+RA   Scholtalbers, Jelle
+RA   Boegel, Sebastian
+RA   Bukur, Thomas
+RA   Byl, Marius
+RA   Goerges, Sebastian
+RA   Sorn, Patrick
+RA   Loewer, Martin
+RA   Sahin, Ugur
+RA   Castle, John C.
+RT   "TCLP: an online cancer cell line catalogue integrating HLA type,
+RT   predicted neo-epitopes, virus and gene expression.";
+RL   Genome Med. 7:118.1-118.7(2015).
+//
+RX   PubMed=32163227; DOI=10.1111/1759-7714.13342; PMCID=PMC7180561;
+RA   Yu, Tao
+RA   Xia, Qian
+RA   Gong, Ting
+RA   Wang, Jing
+RA   Zhong, Dian-Sheng
+RT   "Molecular mechanism of acquired drug resistance in the EGFR-TKI
+RT   resistant cell line HCC827-TR.";
+RL   Thorac. Cancer 11:1129-1138(2020).
+//
+RX   PubMed=22961666; DOI=10.1158/2159-8290.CD-12-0112; PMCID=PMC3567922;
+RA   Byers, Lauren Averett
+RA   Wang, Jing
+RA   Nilsson, Monique B.
+RA   Fujimoto, Junya
+RA   Saintigny, Pierre
+RA   Yordy, John Stuart
+RA   Giri, Uma
+RA   Peyton, Michael
+RA   Fan, You-Hong
+RA   Diao, Li-Xia
+RA   Masrorpour, Fatemeh
+RA   Shen, Li
+RA   Liu, Wen-Bin
+RA   Duchemann, Boris
+RA   Tumula, Praveen
+RA   Bhardwaj, Vikas
+RA   Welsh, James
+RA   Weber, Stephanie
+RA   Glisson, Bonnie S.
+RA   Kalhor, Neda
+RA   Wistuba, Ignacio Ivan
+RA   Girard, Luc
+RA   Lippman, Scott M.
+RA   Mills, Gordon B.
+RA   Coombes, Kevin Robert
+RA   Weinstein, John N.
+RA   Minna, John D.
+RA   Heymach, John Victor
+RT   "Proteomic profiling identifies dysregulated pathways in small cell
+RT   lung cancer and novel therapeutic targets including PARP1.";
+RL   Cancer Discov. 2:798-811(2012).
+//
+RX   PubMed=31978347; DOI=10.1016/j.cell.2019.12.023; PMCID=PMC7339254;
+RA   Nusinow, David Paul
+RA   Szpyt, John
+RA   Ghandi, Mahmoud
+RA   Rose, Christopher M.
+RA   McDonald, E. Robert 3rd
+RA   Kalocsay, Marian
+RA   Jane-Valbuena, Judit
+RA   Gelfand, Ellen T.
+RA   Schweppe, Devin Karl
+RA   Jedrychowski, Mark P.
+RA   Golji, Javad
+RA   Porter, Dale A.
+RA   Rejtar, Tomas
+RA   Wang, Y. Karen
+RA   Kryukov, Gregory V.
+RA   Stegmeier, Frank
+RA   Erickson, Brian K.
+RA   Garraway, Levi Alexander
+RA   Sellers, William Raj
+RA   Gygi, Steven P.
+RT   "Quantitative proteomics of the Cancer Cell Line Encyclopedia.";
+RL   Cell 180:387-402.e16(2020).
+//
+RX   PubMed=25984343; DOI=10.1038/sdata.2014.35; PMCID=PMC4432652;
+RA   Cowley, Glenn S.
+RA   Weir, Barbara A.
+RA   Vazquez, Francisca
+RA   Tamayo, Pablo
+RA   Scott, Justine A.
+RA   Rusin, Scott
+RA   East-Seletsky, Alexandra
+RA   Ali, Levi D.
+RA   Gerath, William F.J.
+RA   Pantel, Sarah E.
+RA   Lizotte, Patrick Hall
+RA   Jiang, Guo-Zhi
+RA   Hsiao, Jessica
+RA   Tsherniak, Aviad
+RA   Dwinell, Elizabeth
+RA   Aoyama, Simon
+RA   Okamoto, Michael
+RA   Harrington, William
+RA   Gelfand, Ellen T.
+RA   Green, Thomas M.
+RA   Tomko, Mark J.
+RA   Gopal, Shuba
+RA   Wong, Terence C.
+RA   Li, Hu-Bo
+RA   Howell, Sara
+RA   Stransky, Nicolas
+RA   Liefeld, Ted
+RA   Jang, Dongkeun
+RA   Bistline, Jonathan
+RA   Meyers, Barbara Hill
+RA   Armstrong, Scott Allen
+RA   Anderson, Kenneth Carl
+RA   Stegmaier, Kimberly
+RA   Reich, Michael
+RA   Pellman, David
+RA   Boehm, Jesse S.
+RA   Mesirov, Jill P.
+RA   Golub, Todd Robert
+RA   Root, David E.
+RA   Hahn, William Chun
+RT   "Parallel genome-scale loss of function screens in 216 cancer cell
+RT   lines for the identification of context-specific genetic
+RT   dependencies.";
+RL   Sci. Data 1:140035.1-140035.12(2014).
+//
+RX   PubMed=31068700; DOI=10.1038/s41586-019-1186-3; PMCID=PMC6697103;
+RA   Ghandi, Mahmoud
+RA   Huang, Franklin W.
+RA   Jane-Valbuena, Judit
+RA   Kryukov, Gregory V.
+RA   Lo, Christopher C.
+RA   McDonald, E. Robert 3rd
+RA   Barretina, Jordi Ginesta
+RA   Gelfand, Ellen T.
+RA   Bielski, Craig M.
+RA   Li, Hao-Xin
+RA   Hu, Kevin
+RA   Andreev-Drakhlin, Alexander Y.
+RA   Kim, Jaegil
+RA   Hess, Julian M.
+RA   Haas, Brian J.
+RA   Aguet, Francois
+RA   Weir, Barbara A.
+RA   Rothberg, Michael V.
+RA   Paolella, Brenton R.
+RA   Lawrence, Michael Scott
+RA   Akbani, Rehan
+RA   Lu, Yi-Ling
+RA   Tiv, Hong L.
+RA   Gokhale, Prafulla C.
+RA   de Weck, Antoine
+RA   Mansour, Ali Amin
+RA   Oh, Coyin
+RA   Shih, Juliann
+RA   Hadi, Kevin
+RA   Rosen, Yanay
+RA   Bistline, Jonathan
+RA   Venkatesan, Kavitha
+RA   Reddy, Anupama
+RA   Sonkin, Dmitriy
+RA   Liu, Manway
+RA   Lehar, Joseph
+RA   Korn, Joshua M.
+RA   Porter, Dale A.
+RA   Jones, Michael D.
+RA   Golji, Javad
+RA   Caponigro, Giordano
+RA   Taylor, Jordan E.
+RA   Dunning, Caitlin M.
+RA   Creech, Amanda L.
+RA   Warren, Allison C.
+RA   McFarland, James M.
+RA   Zamanighomi, Mahdi
+RA   Kauffmann, Audrey
+RA   Stransky, Nicolas
+RA   Imielinski, Marcin
+RA   Maruvka, Yosef E.
+RA   Cherniack, Andrew D.
+RA   Tsherniak, Aviad
+RA   Vazquez, Francisca
+RA   Jaffe, Jacob D.
+RA   Lane, Andrew Alan
+RA   Weinstock, David M.
+RA   Johannessen, Cory M.
+RA   Morrissey, Michael P.
+RA   Stegmeier, Frank
+RA   Schlegel, Robert
+RA   Hahn, William Chun
+RA   Getz, Gad
+RA   Mills, Gordon B.
+RA   Boehm, Jesse S.
+RA   Golub, Todd Robert
+RA   Garraway, Levi Alexander
+RA   Sellers, William Raj
+RT   "Next-generation characterization of the Cancer Cell Line
+RT   Encyclopedia.";
+RL   Nature 569:503-508(2019).
+//
+RX   PubMed=10987304;
+RA   Girard, Luc
+RA   Zochbauer-Muller, Sabine
+RA   Virmani, Arvind K.
+RA   Gazdar, Adi F.
+RA   Minna, John D.
+RT   "Genome-wide allelotyping of lung cancer identifies new regions of
+RT   allelic loss, differences between small cell lung cancer and non-small
+RT   cell lung cancer, and loci clustering.";
+RL   Cancer Res. 60:4894-4906(2000).
+//
+RX   PubMed=20679594; DOI=10.1093/jnci/djq279; PMCID=PMC2935474;
+RA   Gazdar, Adi F.
+RA   Girard, Luc
+RA   Lockwood, William W.
+RA   Lam, Wan L.
+RA   Minna, John D.
+RT   "Lung cancer cell lines as tools for biomedical discovery and
+RT   research.";
+RL   J. Natl. Cancer Inst. 102:1310-1321(2010).
+//
+RX   PubMed=25960936; DOI=10.4161/21624011.2014.954893; PMCID=PMC4355981;
+RA   Boegel, Sebastian
+RA   Lower, Martin
+RA   Bukur, Thomas
+RA   Sahin, Ugur
+RA   Castle, John C.
+RT   "A catalog of HLA type, HLA expression, and neo-epitope candidates in
+RT   human cancer cell lines.";
+RL   OncoImmunology 3:e954893.1-e954893.12(2014).
+//
+RX   PubMed=30038707; DOI=10.18632/oncotarget.25642; PMCID=PMC6049873;
+RA   Du, Li-Qin
+RA   Zhao, Zhen-Ze
+RA   Suraokar, Milind Bhalchandra
+RA   Shelton, Spencer S.
+RA   Ma, Xiu-Ye
+RA   Hsiao, Tzu-Hung
+RA   Minna, John D.
+RA   Wistuba, Ignacio Ivan
+RA   Pertsemlidis, Alexander
+RT   "LMO1 functions as an oncogene by regulating TTK expression and
+RT   correlates with neuroendocrine differentiation of lung cancer.";
+RL   Oncotarget 9:29601-29618(2018).
+//
+RX   PubMed=18083107; DOI=10.1016/j.cell.2007.11.025;
+RA   Rikova, Klarisa
+RA   Guo, Ai-Lan
+RA   Zeng, Qing-Fu
+RA   Possemato, Anthony
+RA   Yu, Jian
+RA   Haack, Herbert
+RA   Nardone, Julie
+RA   Lee, Kimberly
+RA   Reeves, Cynthia
+RA   Li, Yu
+RA   Hu, Ye-Rong
+RA   Tan, Zhi-Ping
+RA   Stokes, Matthew P.
+RA   Sullivan, Laura
+RA   Mitchell, Jeffrey
+RA   Wetzel, Randy
+RA   MacNeill, Joan
+RA   Ren, Jian-Min
+RA   Yuan, Jin
+RA   Bakalarski, Corey E.
+RA   Villen, Judit
+RA   Kornhauser, Jon M.
+RA   Smith, Bradley
+RA   Li, Dai-Qiang
+RA   Zhou, Xin-Min
+RA   Gygi, Steven P.
+RA   Gu, Ting-Lei
+RA   Polakiewicz, Roberto D.
+RA   Rush, John
+RA   Comb, Michael J.
+RT   "Global survey of phosphotyrosine signaling identifies oncogenic
+RT   kinases in lung cancer.";
+RL   Cell 131:1190-1203(2007).
+//
+RX   PubMed=29681454; DOI=10.1016/j.cell.2018.03.028; PMCID=PMC5935540;
+RA   McMillan, Elizabeth A.
+RA   Ryu, Myung-Jeom
+RA   Diep, Caroline H.
+RA   Mendiratta, Saurabh
+RA   Clemenceau, Jean Rene
+RA   Vaden, Rachel M.
+RA   Kim, Ju-Hwa
+RA   Motoyaji, Takashi
+RA   Covington, Kyle R.
+RA   Peyton, Michael
+RA   Huffman, Kenneth
+RA   Wu, Xiao-Feng
+RA   Girard, Luc
+RA   Sung, Yeojin
+RA   Chen, Pei-Hsaun
+RA   Mallipeddi, Prema Latha
+RA   Lee, Joo Young
+RA   Hanson, Jordan
+RA   Voruganti, Sukesh
+RA   Yu, Yunku
+RA   Park, Sunho
+RA   Sudderth, Jessica
+RA   DeSevo, Christopher
+RA   Muzny, Donna M.
+RA   Doddapaneni, HarshaVardhan
+RA   Gazdar, Adi F.
+RA   Gibbs, Richard Alexander
+RA   Hwang, Tae Hyun
+RA   Heymach, John Victor
+RA   Wistuba, Ignacio Ivan
+RA   Coombes, Kevin Robert
+RA   Williams, Noelle S.
+RA   Wheeler, David A.
+RA   MacMillan, John B.
+RA   DeBerardinis, Ralph J.
+RA   Roth, Michael G.
+RA   Posner, Bruce Arthur
+RA   Minna, John D.
+RA   Kim, Hyun Seok
+RA   White, Michael A.
+RT   "Chemistry-first approach for nomination of personalized treatment in
+RT   lung cancer.";
+RL   Cell 173:864-878.e29(2018).
+//
+RX   PubMed=16187286; DOI=10.1002/ijc.21491;
+RA   Garnis, Cathie
+RA   Lockwood, William W.
+RA   Vucic, Emily
+RA   Ge, Ying
+RA   Girard, Luc
+RA   Minna, John D.
+RA   Gazdar, Adi F.
+RA   Lam, Stephen
+RA   MacAulay, Calum
+RA   Lam, Wan L.
+RT   "High resolution analysis of non-small cell lung cancer cell lines by
+RT   whole genome tiling path array CGH.";
+RL   Int. J. Cancer 118:1556-1564(2006).
+//
+RX   PubMed=30894373; DOI=10.1158/0008-5472.CAN-18-2747; PMCID=PMC6445675;
+RA   Dutil, Julie
+RA   Chen, Zhi-Hua
+RA   Monteiro, Alvaro N.A.
+RA   Teer, Jamie K.
+RA   Eschrich, Steven A.
+RT   "An interactive resource to probe genetic diversity and estimated
+RT   ancestry in cancer cell lines.";
+RL   Cancer Res. 79:1263-1273(2019).
+//
+RX   PubMed=20215515; DOI=10.1158/0008-5472.CAN-09-3458; PMCID=PMC2881662;
+RA   Rothenberg, S. Michael
+RA   Mohapatra, Gayatry
+RA   Rivera, Miguel N.
+RA   Winokur, Daniel
+RA   Greninger, Patricia
+RA   Nitta, Mai
+RA   Sadow, Peter M.
+RA   Sooriyakumar, Gaya
+RA   Brannigan, Brian W.
+RA   Ulman, Matthew J.
+RA   Perera, Rushika M.
+RA   Wang, Rui
+RA   Tam, Angela
+RA   Ma, Xiao-Jun
+RA   Erlander, Mark
+RA   Sgroi, Dennis C.
+RA   Rocco, James W.
+RA   Lingen, Mark W.
+RA   Cohen, Ezra E.W.
+RA   Louis, David Neil
+RA   Settleman, Jeffrey
+RA   Haber, Daniel Arie
+RT   "A genome-wide screen for microdeletions reveals disruption of
+RT   polarity complex genes in diverse human cancers.";
+RL   Cancer Res. 70:2158-2164(2010).
+//
+RX   PubMed=39061985; DOI=10.3390/biomedicines12071412; PMCID=PMC11273927;
+RA   Fukuda, Shota
+RA   Suda, Kenichi
+RA   Hamada, Akira
+RA   Oiki, Hana
+RA   Ohara, Shuta
+RA   Ito, Masaoki
+RA   Soh, Junichi
+RA   Mitsudomi, Tetsuya
+RA   Tsutani, Yasuhiro
+RT   "Potential utility of a 4th-generation EGFR-TKI and exploration of
+RT   resistance mechanisms -- an in vitro study.";
+RL   Biomedicines 12:1412.1-1412.13(2024).
+//
+RX   PubMed=22751098; DOI=10.1038/ng.2330; PMCID=PMC3408577;
+RA   Zhang, Zhen-Feng
+RA   Lee, Jae Cheol
+RA   Lin, Lu-Ping
+RA   Olivas, Victor
+RA   Au, Valerie
+RA   LaFramboise, Thomas
+RA   Abdel-Rahman, Mohamed
+RA   Wang, Xiao-Qi
+RA   Levine, Alan D.
+RA   Rho, Jin Kyung
+RA   Choi, Yun Jung
+RA   Choi, Chang-Min
+RA   Kim, Sang-We
+RA   Jang, Se Jin
+RA   Park, Young Soo
+RA   Kim, Woo Sung
+RA   Lee, Dae Ho
+RA   Lee, Jung-Shin
+RA   Miller, Vincent A.
+RA   Arcila, Maria E.
+RA   Ladanyi, Marc
+RA   Moonsamy, Philicia
+RA   Sawyers, Charles Lazelle
+RA   Boggon, Titus J.
+RA   Ma, Patrick C.
+RA   Costa, Carlotta
+RA   Taron, Miquel
+RA   Rosell, Rafael
+RA   Halmos, Balazs
+RA   Bivona, Trever Grant
+RT   "Activation of the AXL kinase causes resistance to EGFR-targeted
+RT   therapy in lung cancer.";
+RL   Nat. Genet. 44:852-860(2012).
+//
+RX   PubMed=31803961; DOI=10.1002/jcb.29564; PMCID=PMC7496084;
+RA   Mulshine, James L.
+RA   Ujhazy, Peter
+RA   Antman, Melissa
+RA   Burgess, Christine M.
+RA   Kuzmin, Igor A.
+RA   Bunn, Paul A. Jr.
+RA   Johnson, Bruce E.
+RA   Roth, Jack Alan
+RA   Pass, Harvey I.
+RA   Ross, Sheila M.
+RA   Aldige, Carolyn R.
+RA   Wistuba, Ignacio Ivan
+RA   Minna, John D.
+RT   "From clinical specimens to human cancer preclinical models -- a journey
+RT   the NCI-cell line database-25 years later.";
+RL   J. Cell. Biochem. 121:3986-3999(2020).
+//
+RX   PubMed=28196595; DOI=10.1016/j.ccell.2017.01.005; PMCID=PMC5501076;
+RA   Li, Jun
+RA   Zhao, Wei
+RA   Akbani, Rehan
+RA   Liu, Wen-Bin
+RA   Ju, Zhen-Lin
+RA   Ling, Shi-Yun
+RA   Vellano, Christopher P.
+RA   Roebuck, Paul
+RA   Yu, Qing-Hua
+RA   Eterovic, Agda Karina
+RA   Byers, Lauren Averett
+RA   Davies, Michael A.
+RA   Deng, Wan-Leng
+RA   Gopal, Y.N. Vashisht
+RA   Chen, Guo
+RA   von Euw, Erika Maria
+RA   Slamon, Dennis Joseph
+RA   Conklin, Dylan
+RA   Heymach, John Victor
+RA   Gazdar, Adi F.
+RA   Minna, John D.
+RA   Myers, Jeffrey N.
+RA   Lu, Yi-Ling
+RA   Mills, Gordon B.
+RA   Liang, Han
+RT   "Characterization of human cancer cell lines by reverse-phase protein
+RT   arrays.";
+RL   Cancer Cell 31:225-239(2017).
+//
+RX   PubMed=29444439; DOI=10.1016/j.celrep.2018.01.051; PMCID=PMC6343826;
+RA   Yuan, Tina L.
+RA   Amzallag, Arnaud
+RA   Bagni, Rachel
+RA   Yi, Ming
+RA   Afghani, Shervin
+RA   Burgan, William
+RA   Fer, Nicole
+RA   Strathern, Leslie A.
+RA   Powell, Katie
+RA   Smith, Brian
+RA   Waters, Andrew Michael
+RA   Drubin, David Alan
+RA   Thomson, Ty
+RA   Liao, Rosy
+RA   Greninger, Patricia
+RA   Stein, Giovanna T.
+RA   Murchie, Ellen
+RA   Cortez, Eliane
+RA   Egan, Regina K.
+RA   Procter, Lauren
+RA   Bess, Matthew
+RA   Cheng, Kwong Tai
+RA   Lee, Chih-Shia
+RA   Lee, Liam Changwoo
+RA   Fellmann, Christof
+RA   Stephens, Robert
+RA   Luo, Ji
+RA   Lowe, Scott William
+RA   Benes, Cyril Henri
+RA   McCormick, Frank
+RT   "Differential effector engagement by oncogenic KRAS.";
+RL   Cell Rep. 22:1889-1902(2018).
+//
+RX   PubMed=25877200; DOI=10.1038/nature14397;
+RA   Yu, Ma-Mie
+RA   Selvaraj, Suresh K.
+RA   Liang-Chu, May M.Y.
+RA   Aghajani, Sahar
+RA   Busse, Matthew
+RA   Yuan, Jean
+RA   Lee, Genee
+RA   Peale, Franklin V.
+RA   Klijn, Christiaan
+RA   Bourgon, Richard
+RA   Kaminker, Joshua S.
+RA   Neve, Richard M.
+RT   "A resource for cell line authentication, annotation and quality
+RT   control.";
+RL   Nature 520:307-311(2015).
+//
+RX   PubMed=26361996; DOI=10.1016/j.jprot.2015.09.003;
+RA   Grundner-Culemann, Kathrin
+RA   Dybowski, J. Nikolaj
+RA   Klammer, Martin
+RA   Tebbe, Andreas
+RA   Schaab, Christoph
+RA   Daub, Henrik
+RT   "Comparative proteome analysis across non-small cell lung cancer cell
+RT   lines.";
+RL   J. Proteomics 130:1-10(2016).
+//
+RX   PubMed=11314036; DOI=10.1038/sj.onc.1204211;
+RA   Forgacs, Eva
+RA   Wren, Jonathan D.
+RA   Kamibayashi, Craig
+RA   Kondo, Masashi
+RA   Xu, Xie L.
+RA   Markowitz, Sanford David
+RA   Tomlinson, Gail E.
+RA   Muller, Carolyn Y.
+RA   Gazdar, Adi F.
+RA   Garner, Harold Ray
+RA   Minna, John D.
+RT   "Searching for microsatellite mutations in coding regions in lung,
+RT   breast, ovarian and colorectal cancers.";
+RL   Oncogene 20:1005-1009(2001).
+//
+RX   PubMed=23733853; DOI=10.1101/gr.152322.112; PMCID=PMC3759720;
+RA   Jia, Pei-Lin
+RA   Jin, Hai-Ling
+RA   Meador, Catherine Belle
+RA   Xia, Jun-Feng
+RA   Ohashi, Kadoaki
+RA   Liu, Lin
+RA   Pirazzoli, Valentina
+RA   Dahlman, Kimberly Brown
+RA   Politi, Katerina
+RA   Michor, Franziska
+RA   Zhao, Zhong-Ming
+RA   Pao, William
+RT   "Next-generation sequencing of paired tyrosine kinase
+RT   inhibitor-sensitive and -resistant EGFR mutant lung cancer cell lines
+RT   identifies spectrum of DNA changes associated with drug resistance.";
+RL   Genome Res. 23:1434-1445(2013).
+//

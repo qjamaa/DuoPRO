@@ -1,0 +1,7 @@
+seed,cohort,n,unseen_target_category,unseen_e3_category,unseen_target_sequence,unseen_e3_sequence,seen_protein_pairs
+2025,internal,567,3,0,3,0,563
+2025,rp,1225,396,31,401,24,673
+2026,internal,567,3,0,3,0,564
+2026,rp,1225,411,31,416,24,674
+2027,internal,567,3,0,3,0,564
+2027,rp,1225,396,31,401,24,674

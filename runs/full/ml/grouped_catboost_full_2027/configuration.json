@@ -1,0 +1,8 @@
+{
+  "cohort": "grouped",
+  "algorithm": "catboost",
+  "seed": 2027,
+  "setting": "full",
+  "output": ".",
+  "data_dir": "runs/full/prepared"
+}

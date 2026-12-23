@@ -1,8 +1,0 @@
-{
-  "seed": 2025,
-  "epoch": 72,
-  "best_epoch": 62,
-  "best_validation_auc": 0.9194645600175554,
-  "stale": 10,
-  "status": "training"
-}

@@ -1,0 +1,908 @@
+<?xml version="1.0" encoding="UTF-8"?><article xml:lang="en" article-type="research-article"><front><journal-meta><journal-id journal-id-type="pmc-domain-id">822</journal-id><journal-id journal-id-type="pmc-domain">acssd</journal-id><journal-title-group><journal-title>Journal of Medicinal Chemistry</journal-title><abbrev-journal-title>J Med Chem</abbrev-journal-title></journal-title-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10510382</article-id><article-id pub-id-type="pmcaid">10510382</article-id><article-id pub-id-type="pmcaiid">10510382</article-id><article-id pub-id-type="pmid">37605297</article-id><article-id pub-id-type="doi">10.1021/acs.jmedchem.3c00912</article-id><title-group><article-title>Discovery of
+a First-in-Class Degrader for the Lipid
+Kinase PIKfyve</article-title></title-group><contrib-group content-type="author"><contrib><name name-style="western"><surname>Li</surname><given-names initials="C">Chungen</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Qiao</surname><given-names initials="Y">Yuanyuan</given-names></name><xref ref-type="aff" rid="aff2">‡</xref><xref ref-type="aff" rid="aff4">∥</xref></contrib><contrib><name name-style="western"><surname>Jiang</surname><given-names initials="X">Xia</given-names></name><xref ref-type="aff" rid="aff2">‡</xref></contrib><contrib><name name-style="western"><surname>Liu</surname><given-names initials="L">Lianchao</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Zheng</surname><given-names initials="Y">Yang</given-names></name><xref ref-type="aff" rid="aff2">‡</xref></contrib><contrib><name name-style="western"><surname>Qiu</surname><given-names initials="Y">Yudi</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Cheng</surname><given-names initials="C">Caleb</given-names></name><xref ref-type="aff" rid="aff2">‡</xref></contrib><contrib><name name-style="western"><surname>Zhou</surname><given-names initials="F">Fengtao</given-names></name><xref ref-type="aff" rid="aff8">○</xref></contrib><contrib><name name-style="western"><surname>Zhou</surname><given-names initials="Y">Yang</given-names></name><xref ref-type="aff" rid="aff8">○</xref></contrib><contrib><name name-style="western"><surname>Huang</surname><given-names initials="W">Weixue</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Ren</surname><given-names initials="X">Xiaomei</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Wang</surname><given-names initials="Y">Yuzhuo</given-names></name><xref ref-type="aff" rid="aff3">§</xref></contrib><contrib><name name-style="western"><surname>Wang</surname><given-names initials="Z">Zhen</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref rid="cor1" ref-type="author-notes">*</xref></contrib><contrib><name name-style="western"><surname>Chinnaiyan</surname><given-names initials="AM">Arul M</given-names></name><xref ref-type="aff" rid="aff2">‡</xref><xref ref-type="aff" rid="aff4">∥</xref><xref ref-type="aff" rid="aff5">⊥</xref><xref ref-type="aff" rid="aff6">#</xref><xref rid="cor2" ref-type="author-notes">*</xref></contrib><contrib><name name-style="western"><surname>Ding</surname><given-names initials="K">Ke</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref ref-type="aff" rid="aff7">∇</xref><xref ref-type="aff" rid="aff8">○</xref><xref rid="cor3" ref-type="author-notes">*</xref></contrib></contrib-group><aff id="aff1"><label>†</label>State
+Key Laboratory of Chemical Biology, Shanghai Institute of Organic
+Chemistry, Chinese Academy of Sciences, #345 Lingling Roadd, Shanghai 200032, People’s Republic of China</aff><aff id="aff2"><label>‡</label>Michigan
+Center for Translational Pathology, University
+of Michigan, Ann Arbor, Michigan 48109, United States</aff><aff id="aff3"><label>§</label>The
+Vancouver Prostate Centre, Vancouver General Hospital and Department
+of Urologic Sciences, The University of
+British Columbia, Vancouver, British Columbia V6H 3Z6, Canada</aff><aff id="aff4"><label>∥</label>Department
+of Pathology, University of Michigan, Ann Arbor, Michigan 48109, United States</aff><aff id="aff5"><label>⊥</label>Howard
+Hughes Medical Institute, University of
+Michigan, Ann Arbor, Michigan 48109, United States</aff><aff id="aff6"><label>#</label>Department
+of Urology, University of Michigan, Ann Arbor, Michigan 48109, United States</aff><aff id="aff7"><label>∇</label>Institute
+of Basic Medicine and Cancer (IBMC), Chinese
+Academy of Sciences, Hangzhou, Zhejiang 310022, People’s Republic of China</aff><aff id="aff8"><label>○</label>International
+Cooperative Laboratory of Traditional Chinese Medicine Modernization
+and Innovative Drug Discovery of Chinese Ministry of Education (MOE),
+Guangzhou City Key Laboratory of Precision Chemical Drug Development,
+College of Pharmacy, Jinan University, 855 Xingye Avenue East, Guangzhou 511400, People’s Republic of China</aff><author-notes><fn id="cor1"><label>*</label><p>Email: <email>wangz@sioc.ac.cn</email>.</p></fn><fn id="cor2"><label>*</label><p>Email: <email>arul@med.umich.edu</email>.</p></fn><fn id="cor3"><label>*</label><p>Email: <email>dingk@sioc.ac.cn</email>. Tel.: +86-21-5492 5100.</p></fn></author-notes><pub-date><day>21</day><month>8</month><year>2023</year></pub-date><volume>66</volume><issue>17</issue><fpage>12432</fpage><page-range>12432–12445</page-range><pub-history><event event-type="pmc-release"><date><day>21</day><month>9</month><year>2023</year></date></event></pub-history><permissions><copyright-statement>© 2023 The Authors. Published by American Chemical Society</copyright-statement><license><license-p>Permits the broadest form of re-use including for commercial purposes, provided that author attribution and integrity are maintained (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://creativecommons.org/licenses/by/4.0/" ext-link-type="uri">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jm3c00912.pdf" content-type="pmc-pdf"><?cloudpmc-path c559/10510382/4a2d716fdee8/jm3c00912.pdf?><?cloudpmc-bucket app?><?size 5430605?></self-uri><abstract id="abstract1"><title>Abstract</title><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="ab-tgr1" xlink:href="jm3c00912_0013.jpg"><?cloudpmc-path blobs/c559/10510382/c9e73c98a2c5/jm3c00912_0013.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 778?><?original-width 2400?><?scaled-height 253?><?scaled-width 780?></graphic><p>The phosphoinositide kinase PIKfyve has emerged as a
+new potential
+therapeutic target in various cancers. However, limited clinical progress
+has been achieved with PIKfyve inhibitors. Here, we report the discovery
+of a first-in-class PIKfyve degrader <bold>12d (PIK5-12d)</bold> by
+employing the proteolysis-targeting chimera approach. <bold>PIK5-12d</bold> potently degraded PIKfyve protein with a DC<sub>50</sub> value of
+1.48 nM and a <italic>D</italic><sub>max</sub> value of 97.7% in prostate
+cancer VCaP cells. Mechanistic studies revealed that it selectively
+induced PIKfyve degradation in a VHL- and proteasome-dependent manner.
+PIKfyve degradation by <bold>PIK5-12d</bold> caused massive cytoplasmic
+vacuolization and blocked autophagic flux in multiple prostate cancer
+cell lines. Importantly, <bold>PIK5-12d</bold> was more effective
+in suppressing the growth of prostate cancer cells than the parent
+inhibitor and exerted prolonged inhibition of downstream signaling.
+Further, intraperitoneal administration of <bold>PIK5-12d</bold> exhibited
+potent PIKfyve degradation and suppressed tumor proliferation in vivo.
+Overall, <bold>PIK5-12d</bold> is a valuable chemical tool for exploring
+PIKfyve-based targeted therapy.</p></abstract><custom-meta-group><custom-meta><meta-name>status</meta-name><meta-value>released</meta-value></custom-meta><custom-meta><meta-name>display-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-in-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-journal-matter</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-scanned</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-retracted</meta-name><meta-value>no</meta-value></custom-meta></custom-meta-group></article-meta><notes notes-type="article-notes"><sec id="historyarticle-meta1" sec-type="history" disp-level="2"><p>Received 2023 May 22; Collection date 2023 Sep 14.</p></sec></notes></front><body><sec id="sec1" disp-level="1"><label>1.</label><title>Introduction</title><p>PIKfyve is a phosphoinositide
+kinase that is characterized by the
+presence of a FYVE finger-containing domain structure.<sup><xref rid="ref1" ref-type="bibr">1</xref></sup> As a lipid kinase, PIKfyve phosphorylates phosphatidylinositol-3-phosphate
+(PI(3)P) to produce phosphatidylinositol-3,5-bisphosphate (PI(3,5)P<sub>2</sub>), which is crucial to maintain endomembrane homeostasis.<sup><xref rid="ref2" ref-type="bibr">2</xref></sup> PIKfyve plays a critical role in regulating membrane
+homeostasis, endosomal trafficking, and autophagy in the endosomal
+and lysosomal system.<sup><xref rid="ref3" ref-type="bibr">3</xref>−<xref rid="ref6" ref-type="bibr">6</xref></sup> Accumulating evidence suggests that PIKfyve is a potential therapeutic
+target for various human cancers.<sup><xref rid="ref7" ref-type="bibr">7</xref>−<xref rid="ref9" ref-type="bibr">9</xref></sup> For example, shRNA knockdown
+of PIKfyve induced cytoplasmic vacuolization in dividing cells and
+suppressed cell proliferation.<sup><xref rid="ref10" ref-type="bibr">10</xref></sup> Apilimod
+(<bold>1</bold>, <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>), a potent and highly selective PIKfyve inhibitor, effectively inhibited
+the proliferation of B-cell non-Hodgkin lymphoma cells.<sup><xref rid="ref11" ref-type="bibr">11</xref></sup> Our previous work also demonstrated that the
+inhibition of PIKfyve could suppress autophagy and potentiate response
+to immune checkpoint blockade in prostate cancer.<sup><xref rid="ref12" ref-type="bibr">12</xref></sup></p><fig id="fig1" position="float"><?disp-level 2?><label>Figure 1</label><caption><p>Chemical structures of selected PIKfyve inhibitors.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr1" xlink:href="jm3c00912_0002.jpg"><?cloudpmc-path blobs/c559/10510382/ad151ddd8441/jm3c00912_0002.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 723?><?original-width 2400?><?scaled-height 235?><?scaled-width 780?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="jm3c00912_0002.gif"><?cloudpmc-path blobs/c559/10510382/3932adaa511a/jm3c00912_0002.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>Several selective small-molecule inhibitors of
+PIKfyve have been
+disclosed and YM201636 (<bold>2</bold>) and <bold>1</bold> were the
+most well-characterized examples (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>).<sup><xref rid="ref11" ref-type="bibr">11</xref>,<xref rid="ref13" ref-type="bibr">13</xref></sup> Compound <bold>2</bold>, an initially discovered PIKfyve inhibitor, potently inhibited the
+kinase activity with an IC<sub>50</sub> value of 33 nM and was selective
+over several other lipid kinase family members.<sup><xref rid="ref13" ref-type="bibr">13</xref>−<xref rid="ref15" ref-type="bibr">15</xref></sup> Compound <bold>1</bold>, as mentioned above, was another small-molecule PIKfyve
+inhibitor with both good kinase inhibitory activity (IC<sub>50</sub> = 14 nM) and high kinome selectivity.<sup><xref rid="ref11" ref-type="bibr">11</xref></sup> Compound <bold>1</bold> has been advanced into clinical trials for
+the treatment of lymphoma, autoimmune diseases, neurodegenerative
+diseases, and COVID-19 disease.<sup><xref rid="ref11" ref-type="bibr">11</xref>,<xref rid="ref16" ref-type="bibr">16</xref>−<xref rid="ref19" ref-type="bibr">19</xref></sup> However, due to compound stability issues in vivo, the effects in
+clinical trials have been limited. Therefore, the discovery of new
+PIKfyve modulators is highly desirable and thus we explored the potential
+of PIKfyve-based targeted therapy.</p><p>Proteolysis targeting chimera
+(PROTAC), a heterobifunctional molecule
+recruiting protein-of-interest (POI) to the E3 ligase and inducing
+POI degradation by the ubiquitin-proteasome system (UPS), has become
+a novel paradigm for drug discovery.<sup><xref rid="ref20" ref-type="bibr">20</xref></sup> The
+POI degradation mediated by PROTACs is a catalytic and event-driven
+process, which is usually more efficient than the inhibitor occupancy.
+Meanwhile, PROTACs can deplete both the catalytic and non-catalytic
+functions of the kinase, potentially outperforming kinase inhibitors.<sup><xref rid="ref21" ref-type="bibr">21</xref></sup> Herein, we report the discovery of the first
+series of PIKfyve PROTAC degraders. The optimal compound <bold>12d</bold> (<bold>PIK5-12d</bold>) showed potent degradative activity against
+PIKfyve with a DC<sub>50</sub> value of 1.48 nM and a <italic>D</italic><sub>max</sub> value of 97.7%, respectively, in prostate cancer VCaP
+cells. It also exhibited promising PIKfyve degradative effects in
+vivo. Importantly, <bold>PIK5-12d</bold> exerted prolonged inhibition
+of PIKfyve downstream signaling and outperformed the parent PIKfyve
+inhibitor in the suppression of the growth of prostate cancer cells.</p></sec><sec id="sec2" disp-level="1"><label>2.</label><title>Results and Discussion</title><sec id="sec2.1" disp-level="2"><label>2.1.</label><title>Design of PIKfyve PROTAC Degraders</title><p>We chose to utilize compound <bold>1</bold>, a PIKfyve inhibitor
+in Phase II clinical trials, as the “warhead” to develop
+PIKfyve PROTAC degraders. The computational modeling studies revealed
+that the pyridyl moiety of compound <bold>1</bold> extended to the
+solvent-exposed region (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>A). The reported structure–activity relationship (SAR)
+studies on compound <bold>1</bold> also indicated that the pyridyl
+group was well tolerated to various substituents.<sup><xref rid="ref22" ref-type="bibr">22</xref></sup> Based on these observations, a series of PIKfyve degraders
+were designed by tethering compound <bold>1</bold> to a ligand for
+the E3 ligase von Hippel–Lindau (VHL) via a diverse set of
+linkers (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>B).</p><fig id="fig2" position="float"><?disp-level 3?><label>Figure 2</label><caption><p>Design
+of PIKfyve PROTACs. (A) Docking model of compound <bold>1</bold> with
+PIKfyve protein (PDB: 7K2V); (B) chemical structures
+of compound <bold>1</bold> and the designed PIKfyve PROTACs.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr2" xlink:href="jm3c00912_0003.jpg"><?cloudpmc-path blobs/c559/10510382/3673be35194f/jm3c00912_0003.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 639?><?original-width 1666?><?scaled-height 255?><?scaled-width 666?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="jm3c00912_0003.gif"><?cloudpmc-path blobs/c559/10510382/46060a4e3014/jm3c00912_0003.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec><sec id="sec2.2" disp-level="2"><label>2.2.</label><title>Chemical Synthesis</title><p>The synthesis
+of compounds <bold>7a</bold>–<bold>7j</bold> is depicted in <xref rid="sch1" ref-type="fig">Scheme <xref rid="sch1" ref-type="fig">1</xref></xref>. The starting material
+4-(2,6-dichloropyrimidin-4-yl)morpholine went through a regioselective
+nucleophilic substitution with <italic>tert</italic>-butyl-<italic>N</italic>-(2-hydroxyethyl)carbamate to produce compound <bold>3</bold>, which reacted with hydrazine hydrate to give compound <bold>4</bold>. The subsequent condensation reaction of compound <bold>4</bold> with <italic>m</italic>-tolualdehyde afforded compound <bold>5</bold>, which was acylated by a series of linkers after the deprotection
+of <italic>N</italic>-Boc to yield key intermediates <bold>6a</bold>–<bold>6j</bold>. Subsequent deprotection of <italic>tert</italic>-butyl ester of compounds <bold>6a</bold>–<bold>6j</bold> and
+a further amide coupling reaction with the classical VHL ligand produced
+final compounds <bold>7a</bold>–<bold>7j</bold>.</p><fig id="sch1" position="float"><?disp-level 3?><label>Scheme 1</label><caption><title>Synthesis
+of Compounds <bold>7a</bold>–<bold>7j</bold></title><p id="sch1-fn1">Reagents and conditions:
+(a) <italic>tert</italic>-butyl-<italic>N</italic>-(2-hydroxyethyl)carbamate,
+NaH, <italic>N</italic>, <italic>N</italic>-dimethylformamide (DMF),
+0 °C, and 8 h; (b) hydrazine hydrate, 1,4-dioxane, 90 °C,
+and 12 h; (c) <italic>m</italic>-tolualdehyde, acetic acid (AcOH),
+ethyl alcohol (EtOH), reflux, and 6 h; (d) (i) trifluoroacetic acid
+(TFA), dichloromethane (CH<sub>2</sub>Cl<sub>2</sub>), rt., and 3
+h; (ii) 2-(7-azabenzotriazol-1-yl)-<italic>N′</italic>, <italic>N′</italic>, <italic>N′</italic>-tetramethyluronium
+hexafluorophosphate (HATU), triethylamine (Et<sub>3</sub>N), DMF,
+rt., and 5 h; (iii) TFA, CH<sub>2</sub>Cl<sub>2</sub>, rt., and 3
+h; (e) HATU, Et<sub>3</sub>N, DMF, rt., and 5 h.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr8" xlink:href="jm3c00912_0009.jpg"><?cloudpmc-path blobs/c559/10510382/3129df74fe4a/jm3c00912_0009.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 320?><?original-width 920?><?scaled-height 1333?><?scaled-width 3833?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="jm3c00912_0009.gif"><?cloudpmc-path blobs/c559/10510382/e0cab9b10589/jm3c00912_0009.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>Compounds <bold>12a</bold>–<bold>12j</bold>, <bold>13a</bold>, and <bold>12dN</bold> were synthesized by the same reactions and
+conditions used in the synthesis of compounds <bold>7a</bold>–<bold>7j</bold> (<xref rid="sch2" ref-type="fig">Scheme <xref rid="sch2" ref-type="fig">2</xref></xref>). The major difference was that intermediate <bold>8</bold> was
+constructed from <italic>tert</italic>-butyl-(4-(2-hydroxyethyl)phenyl)
+carbamate instead of <italic>tert</italic>-butyl-<italic>N</italic>-(2-hydroxyethyl)carbamate.</p><fig id="sch2" position="float"><?disp-level 3?><label>Scheme 2</label><caption><title>Synthesis of Compounds <bold>12a</bold>–<bold>12j</bold>, <bold>13a</bold>, and <bold>12dN</bold></title><p id="sch2-fn1">Reagents and conditions:
+(a) <italic>tert</italic>-butyl-(4-(2-hydroxyethyl)phenyl)carbamate,
+NaH, DMF,
+0 °C, and 6 h; (b) hydrazine hydrate, 1,4-dioxane, 90 °C,
+and 12 h; (c) <italic>m</italic>-tolualdehyde, AcOH, EtOH, reflux,
+and 6 h; (d) (i) TFA, CH<sub>2</sub>Cl<sub>2</sub>, rt., and 3 h;
+(ii) HATU, Et<sub>3</sub>N, DMF, rt., and 5 h; (iii) TFA, CH<sub>2</sub>Cl<sub>2</sub>, rt., and 3 h; (e) HATU, Et<sub>3</sub>N, DMF, rt.,
+and 5 h.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr9" xlink:href="jm3c00912_0010.jpg"><?cloudpmc-path blobs/c559/10510382/ddaeb24a3c04/jm3c00912_0010.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 290?><?original-width 920?><?scaled-height 1207?><?scaled-width 3833?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="jm3c00912_0010.gif"><?cloudpmc-path blobs/c559/10510382/788abe77afc2/jm3c00912_0010.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec><sec id="sec2.3" disp-level="2"><label>2.3.</label><title>Structure–Degradation Relationship
+Study of PIKfyve Degraders</title><p>Based on the design strategy noted
+above, we first obtained a set of PIKfyve degraders by connecting
+the VHL ligand directly to the central pyrimidine ring via linkers
+of different lengths (<xref rid="tbl1" ref-type="table">Table <xref rid="tbl1" ref-type="table">1</xref></xref>). The degradation efficiency of these degraders was assessed
+by immunoblotting assays in VCaP cells with high expression levels
+of PIKfyve.<sup><xref rid="ref12" ref-type="bibr">12</xref></sup> The results showed that only
+compounds with longer linkers displayed good PIKfyve degradative activities.
+For example, compounds <bold>7i</bold> and <bold>7j</bold> achieved
+degradation rates of 72 and 67% at 0.1 μM, respectively, for
+PIKfyve, while other compounds with shorter linkers were much less
+active. Interestingly, compounds <bold>7i</bold> and <bold>7j</bold> displayed decreased degradative effect on PIKfyve at 1.0 μM,
+which may be due to the hook effects.<sup><xref rid="ref23" ref-type="bibr">23</xref></sup></p><table-wrap id="tbl1" position="float"><?disp-level 3?><label>Table 1</label><caption><title>Degradation Efficiency of Compounds <bold>7a</bold>–<bold>7j</bold><xref rid="t1fn1" ref-type="table-fn"><sup>a</sup></xref></title></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr10" xlink:href="jm3c00912_0011.jpg"><?cloudpmc-path blobs/c559/10510382/e845df519321/jm3c00912_0011.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 760?><?original-width 2400?><?scaled-height 247?><?scaled-width 780?></graphic><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th rowspan="2" style="border:none;" align="left" colspan="1">compds</th><th rowspan="2" style="border:none;" align="left" colspan="1">linker (<italic>n</italic>)</th><th colspan="2" align="center" rowspan="1">% degradation (VCaP)<hr/></th></tr><tr><th style="border:none;" align="left" colspan="1" rowspan="1">0.1 μM</th><th style="border:none;" align="left" colspan="1" rowspan="1">1.0 μM</th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>7a</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">0</td><td style="border:none;" align="left" colspan="1" rowspan="1">0</td><td style="border:none;" align="left" colspan="1" rowspan="1">0</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>7b</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">0</td><td style="border:none;" align="left" colspan="1" rowspan="1">0</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>7c</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">2</td><td style="border:none;" align="left" colspan="1" rowspan="1">0</td><td style="border:none;" align="left" colspan="1" rowspan="1">0</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>7d</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">3</td><td style="border:none;" align="left" colspan="1" rowspan="1">0</td><td style="border:none;" align="left" colspan="1" rowspan="1">10</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>7e</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">4</td><td style="border:none;" align="left" colspan="1" rowspan="1">3</td><td style="border:none;" align="left" colspan="1" rowspan="1">0</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>7f</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">5</td><td style="border:none;" align="left" colspan="1" rowspan="1">0</td><td style="border:none;" align="left" colspan="1" rowspan="1">51</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>7g</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">6</td><td style="border:none;" align="left" colspan="1" rowspan="1">30</td><td style="border:none;" align="left" colspan="1" rowspan="1">17</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>7h</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">7</td><td style="border:none;" align="left" colspan="1" rowspan="1">32</td><td style="border:none;" align="left" colspan="1" rowspan="1">31</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>7i</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">8</td><td style="border:none;" align="left" colspan="1" rowspan="1">72</td><td style="border:none;" align="left" colspan="1" rowspan="1">32</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>7j</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">9</td><td style="border:none;" align="left" colspan="1" rowspan="1">67</td><td style="border:none;" align="left" colspan="1" rowspan="1">21</td></tr></tbody></table><table-wrap-foot><fn id="t1fn1"><label>a</label><p>Degradation efficiency was determined
+by immunoblotting after treatment with compounds in VCaP cells for
+24 h.</p></fn></table-wrap-foot></table-wrap><p>We reasoned that although the pyridyl group of compound <bold>1</bold> was exposed to the solvent area, its aromatic ring structure
+may
+still contribute to its binding with PIKfyve protein. Thus, the second
+series of degraders were designed by connecting the VHL ligand to
+the phenyl ring that retained the aromatic ring character of the pyridyl
+group (<xref rid="tbl2" ref-type="table">Table <xref rid="tbl2" ref-type="table">2</xref></xref>). Investigation
+of the linker length revealed that compound <bold>12d</bold> (<bold>PIK5-12d</bold>) with 4 −CH<sub>2</sub>– in the middle
+of the linker showed the best PIKfyve degradative activity with the
+degradation rates of 97 and 91% at 0.1 and 1 μM, respectively.
+Interestingly, the substitution of the VHL ligand in <bold>PIK5-12d</bold> with a more potent version resulted in compound <bold>13a</bold> with decreased activity.<sup><xref rid="ref24" ref-type="bibr">24</xref></sup> We also synthesized
+compound <bold>12dN</bold> (<bold>PIK5-12dN)</bold> as a negative
+control by using the inactive isomer of the VHL ligand,<sup><xref rid="ref25" ref-type="bibr">25</xref></sup> and it turned out to have no degradative activity
+against PIKfyve as expected (<xref rid="tbl2" ref-type="table">Table <xref rid="tbl2" ref-type="table">2</xref></xref>).</p><table-wrap id="tbl2" position="float"><?disp-level 3?><label>Table 2</label><caption><title>Degradation Efficiency of PIKfyve
+Degraders <bold>12a</bold>–<bold>12j</bold>, <bold>13a</bold>, and <bold>12dN</bold><xref rid="t2fn1" ref-type="table-fn"><sup>a</sup></xref></title></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr11" xlink:href="jm3c00912_0012.jpg"><?cloudpmc-path blobs/c559/10510382/e9fa825bfa7f/jm3c00912_0012.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 618?><?original-width 2400?><?scaled-height 201?><?scaled-width 780?></graphic><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th rowspan="2" style="border:none;" align="left" colspan="1">compds</th><th rowspan="2" style="border:none;" align="left" colspan="1"><italic>R</italic><sup>1</sup></th><th rowspan="2" style="border:none;" align="left" colspan="1"><italic>R</italic><sup>2</sup></th><th rowspan="2" style="border:none;" align="left" colspan="1">linker (<italic>n</italic>)</th><th colspan="2" align="center" rowspan="1">% degradation (VCaP)<hr/></th></tr><tr><th style="border:none;" align="left" colspan="1" rowspan="1">0.1 μM</th><th style="border:none;" align="left" colspan="1" rowspan="1">1.0 μM</th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>12a</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">H</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic>R</italic>-hydroxy</td><td style="border:none;" align="left" colspan="1" rowspan="1">0</td><td style="border:none;" align="left" colspan="1" rowspan="1">0</td><td style="border:none;" align="left" colspan="1" rowspan="1">0</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>12b</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">H</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic>R</italic>-hydroxy</td><td style="border:none;" align="left" colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">0</td><td style="border:none;" align="left" colspan="1" rowspan="1">8</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>12c</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">H</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic>R</italic>-hydroxy</td><td style="border:none;" align="left" colspan="1" rowspan="1">2</td><td style="border:none;" align="left" colspan="1" rowspan="1">0</td><td style="border:none;" align="left" colspan="1" rowspan="1">0</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>12d (PIK5-12d)</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">H</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic>R</italic>-hydroxy</td><td style="border:none;" align="left" colspan="1" rowspan="1">3</td><td style="border:none;" align="left" colspan="1" rowspan="1">97</td><td style="border:none;" align="left" colspan="1" rowspan="1">91</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>12e</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">H</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic>R</italic>-hydroxy</td><td style="border:none;" align="left" colspan="1" rowspan="1">4</td><td style="border:none;" align="left" colspan="1" rowspan="1">90</td><td style="border:none;" align="left" colspan="1" rowspan="1">75</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>12f</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">H</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic>R</italic>-hydroxy</td><td style="border:none;" align="left" colspan="1" rowspan="1">5</td><td style="border:none;" align="left" colspan="1" rowspan="1">26</td><td style="border:none;" align="left" colspan="1" rowspan="1">19</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>12g</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">H</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic>R</italic>-hydroxy</td><td style="border:none;" align="left" colspan="1" rowspan="1">6</td><td style="border:none;" align="left" colspan="1" rowspan="1">84</td><td style="border:none;" align="left" colspan="1" rowspan="1">92</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>12h</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">H</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic>R</italic>-hydroxy</td><td style="border:none;" align="left" colspan="1" rowspan="1">7</td><td style="border:none;" align="left" colspan="1" rowspan="1">81</td><td style="border:none;" align="left" colspan="1" rowspan="1">45</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>12i</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">H</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic>R</italic>-hydroxy</td><td style="border:none;" align="left" colspan="1" rowspan="1">8</td><td style="border:none;" align="left" colspan="1" rowspan="1">64</td><td style="border:none;" align="left" colspan="1" rowspan="1">41</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>12j</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">H</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic>R</italic>-hydroxy</td><td style="border:none;" align="left" colspan="1" rowspan="1">9</td><td style="border:none;" align="left" colspan="1" rowspan="1">48</td><td style="border:none;" align="left" colspan="1" rowspan="1">3</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>13a</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic>S</italic>-methyl</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic>R</italic>-hydroxy</td><td style="border:none;" align="left" colspan="1" rowspan="1">3</td><td style="border:none;" align="left" colspan="1" rowspan="1">47</td><td style="border:none;" align="left" colspan="1" rowspan="1">44</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>12dN</bold><bold>(PIK5-12dN)</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">H</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic>S</italic>-hydroxy</td><td style="border:none;" align="left" colspan="1" rowspan="1">3</td><td style="border:none;" align="left" colspan="1" rowspan="1">0</td><td style="border:none;" align="left" colspan="1" rowspan="1">0</td></tr></tbody></table><table-wrap-foot><fn id="t2fn1"><label>a</label><p>Degradation efficiency was determined
+by immunoblotting after treatment with compounds in VCaP cells for
+24 h.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec2.4" disp-level="2"><label>2.4.</label><title>Compound <bold>PIK5-12d</bold> Selectively
+Induced the Degradation of PIKfyve Protein in a Concentration-, Time-,
+VHL-, and Proteasome-Dependent Manner</title><p><bold>PIK5-12d</bold> displayed the most potent degradative effects on PIKfyve in the
+preliminary screening. To further characterize this compound, we treated
+VCaP cells with <bold>PIK5-12d</bold> with different concentrations
+for 24 h. The results showed that compound <bold>PIK5-12d</bold> dose-dependently
+induced PIKfyve degradation with a DC<sub>50</sub> value of 1.48 nM
+and a <italic>D</italic><sub>max</sub> value of 97.9% (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>A). The kinetics experiments
+revealed that <bold>PIK5-12d</bold> at a concentration of 100 nM caused
+fast degradation of PIKfyve protein with a <italic>t</italic><sub>1/2</sub> value of 1.5 h (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>B). We further performed global proteomic analysis
+using tandem mass tags (TMT) labeled mass-spectrometry to unbiasedly
+quantify the protein change upon <bold>PIK5-12d</bold> treatment in
+VCaP cells. The results indicated that <bold>PIK5-12d</bold> is a
+very specific PIKfyve degrader with only 3 proteins significantly
+downregulated including PIKfyve, which accounts for the off-target
+rate at 2 out of 7573 detectable proteins. It is worth noting that <bold>PIK5-12d</bold> is selective for PIKfyve over other lipid kinases
+(<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>C). In addition, <bold>PIK5-12d</bold> also effectively reduced PIKfyve in other prostate
+cancer PC3, LNCaP, and 22RV1 cells (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>D).</p><fig id="fig3" position="float"><?disp-level 3?><label>Figure 3</label><caption><p><bold>PIK5-12d</bold> in a concentration-dependent
+fashion reduced
+PIKfyve protein in multiple human prostate cancer cells in vitro.
+(A) Immunoblotting of PIKfyve and GAPDH in VCaP cells treated with
+increasing concentrations of <bold>PIK5-12d</bold> for 24 h (left),
+percent remaining PIKfyve protein was plotted for DC<sub>50</sub> and <italic>D</italic><sub>max</sub> determination (right); (B) immunoblotting
+of PIKfyve and GAPDH in VCaP with 100 nM <bold>PIK5-12d</bold> for
+various timepoints (left), percent remaining PIKfyve protein was quantified
+(right); (C) global proteomic analysis of <bold>PIK5-12d</bold> in
+VCaP cells after 4 h treatment of DMSO or 300 nM <bold>PIK5-12d</bold> (left), mass-spec quantification of PIKfyve protein (middle), lipid
+kinase changes (right); and (D) immunoblotting of PIKfyve and GAPDH
+in multiple human prostate cancer cell lines with increasing concentrations
+of <bold>PIK5-12d</bold> for 24 h.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr3" xlink:href="jm3c00912_0004.jpg"><?cloudpmc-path blobs/c559/10510382/0e4dcb06af79/jm3c00912_0004.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 967?><?original-width 2100?><?scaled-height 322?><?scaled-width 700?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="jm3c00912_0004.gif"><?cloudpmc-path blobs/c559/10510382/f7f97b3e4335/jm3c00912_0004.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>We further investigated the mechanism of PIKfyve
+degradation by <bold>PIK5-12d</bold> in VCaP cells. Western blot results
+showed that <bold>PIK5-12d</bold> and its analogues (<bold>12f</bold> and <bold>12h</bold>) at 0.1 and 1 μM can degrade PIKfyve
+protein to different
+extents, in VCaP cells after treatment for 24 h, while pretreatment
+with the proteasome inhibitor bortezomib completely rescued the level
+of PIKfyve protein (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>A). In addition, both the warhead compound <bold>1</bold> and
+VHL ligand VL285 competitively blocked the PIKfyve degradation by <bold>PIK5-12d</bold> (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>B).<sup><xref rid="ref26" ref-type="bibr">26</xref></sup> These results demonstrated
+that <bold>PIK5-12d</bold> induced PIKfyve degradation in a VHL- and
+proteasome-dependent manner.</p><fig id="fig4" position="float"><?disp-level 3?><label>Figure 4</label><caption><p><bold>PIK5-12d</bold> mediated-PIKfyve degradation
+was VHL and
+proteasome-dependent. (A) Immunoblotting of PIKfyve and GAPDH in VCaP
+cells treated with increasing concentrations of <bold>12d</bold> (<bold>PIK5-12d</bold>), <bold>12f</bold>, or <bold>12h</bold> in the conditions
+of with or without 1 μM of proteasome inhibitor bortezomib for
+24 h; (B) immunoblotting of PIKfyve and GAPDH in VCaP cells treated
+with increasing concentration of <bold>PIK5-12d</bold> with or without
+warhead <bold>1</bold> or VHL ligand VL285 for 24 h.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr4" xlink:href="jm3c00912_0005.jpg"><?cloudpmc-path blobs/c559/10510382/4abc3cba9950/jm3c00912_0005.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 962?><?original-width 3334?><?scaled-height 214?><?scaled-width 740?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="jm3c00912_0005.gif"><?cloudpmc-path blobs/c559/10510382/60762cd7075d/jm3c00912_0005.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec><sec id="sec2.5" disp-level="2"><label>2.5.</label><title><bold>PIK5-12d</bold> Induced Massive Cytoplasmic
+Vacuolization and Blocked Autophagy in Prostate Cancer Cells</title><p>Previous work showed that the PIKfyve inhibition could induce cytoplasmic
+vacuolization and block autophagy.<sup><xref rid="ref12" ref-type="bibr">12</xref></sup> Thus,
+we investigated the effects of <bold>PIK5-12d</bold> on these phenotypes
+in prostate cancer DU145 cells. The results showed that <bold>PIK5-12d</bold> has comparable vacuolization induction ability to inhibitor <bold>1</bold> in a dose-dependent manner in RFP-labeled DU145 cells (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>A). In addition, <bold>PIK5-12d</bold> also concentration-dependently increased autophagy
+markers LC3A/B and p62 in different prostate cancer cell lines (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>B).</p><fig id="fig5" position="float"><?disp-level 3?><label>Figure 5</label><caption><p><bold>PIK5-12d</bold> induced massive cytoplasmic vacuolization
+and blocked autophagy. (A) Representative images of DU145-RFP cells
+with treatments of DMSO, 300 nM <bold>PIK5-12d</bold>, or <bold>1</bold> for 24 h. The vacuole area per cell is quantified in indicated conditions;
+(B) immunoblotting of PIKfyve and autophagy markers in indicated human
+prostate cancer cells with increasing concentrations of <bold>PIK5-12d</bold> for 24 h.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr5" xlink:href="jm3c00912_0006.jpg"><?cloudpmc-path blobs/c559/10510382/2b0eff32e06f/jm3c00912_0006.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 828?><?original-width 917?><?scaled-height 552?><?scaled-width 611?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="jm3c00912_0006.gif"><?cloudpmc-path blobs/c559/10510382/e1085eb8fa2f/jm3c00912_0006.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec><sec id="sec2.6" disp-level="2"><label>2.6.</label><title><bold>PIK5-12d</bold> Decreased Prostate Cancer
+Cell Proliferation and Exerted Prolonged Suppression of PIKfyve Downstream
+Signaling</title><p>PROTACs usually have prolonged therapeutic effects
+due to the irreversible depletion of the target protein.<sup><xref rid="ref27" ref-type="bibr">27</xref></sup> Thus, we conducted an in vitro washout experiment
+where VCaP cells were incubated with <bold>PIK5-12d</bold> or <bold>1</bold> for 24 h before compounds were removed. Cells were then
+cultured in compound-free media for 2 weeks. The results showed that <bold>PIK5-12d</bold> inhibited VCaP cell proliferation with an IC<sub>50</sub> of 522.3 nM, which is over twofold lower than that of compound <bold>1</bold> (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>A). The anti-proliferative effects were significantly enhanced when
+VCaP cells were incubated with the compounds for 2 weeks, and <bold>PIK5-12d</bold> was found to be ∼5 times more potent than
+compound <bold>1</bold> in this experiment. <bold>PIK5-12d</bold> also
+outperformed the negative control <bold>PIK5-12dN</bold> in long-term
+anti-proliferation assay after 4 h treatment and followed by culturing
+in a drug-free medium for 2 weeks (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>B). We further investigated the effect of
+the compounds on PIKfyve and its downstream signaling using the washout
+approach. In the experiment, VCaP cells were incubated with <bold>PIK5-12d</bold>, <bold>PIK5-12dN</bold>, or <bold>1</bold> for 4
+h, and compounds were then removed. Cells were further cultured in
+compound-free media for 72 h. It was shown that <bold>PIK5-12d</bold> significantly reduced PIKfyve and increased LC3A/B at 300 nM, while
+the negative control <bold>PIK5-12dN</bold> and inhibitor <bold>1</bold> did not show any effect on these proteins (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>C). It is worth noting that the vacuolization
+ability triggered by <bold>PIK5-12d</bold>, negative control <bold>PIK5-12dN</bold>, and inhibitor <bold>1</bold> at 4 h has no significant
+difference (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>D). These results collectively suggested that <bold>PIK5-12d</bold> exerted prolonged suppression of prostate cancer cell proliferation
+and PIKfyve downstream signaling.</p><fig id="fig6" position="float"><?disp-level 3?><label>Figure 6</label><caption><p><bold>PIK5-12d</bold> decreased prostate
+cancer cell proliferation
+and exerted prolonged suppression of PIKfyve downstream signaling.
+(A) Long-term cell viability is visualized by crystal violet staining
+in VCaP either treated with <bold>PIK5-12d</bold> or <bold>1</bold> for 24 h and chased for 2 weeks, or continuous treatment for 2 weeks
+(top), IC<sub>50</sub>s were calculated for indicated conditions (bottom);
+(B) long-term cell viability is determined in VCaP cells with washout
+in drug-free medium after 4 h treatment of <bold>PIK5-12d</bold> or
+negative control <bold>PIK5-12dN</bold>; and (C) immunoblotting of
+PIKfyve, LC3A/B, and GAPDH in whole cell lysate of VCaP cells treated
+with <bold>PIK5-12d</bold>, negative control <bold>PIK5-12dN</bold>, or inhibitor <bold>1</bold> for 4 h and chased in drug-free medium
+for 72 h. (D) Quantification of vacuole per cell in DU145-RFP cells
+for 4 h of treatment of <bold>PIK5-12d</bold>, negative control <bold>PIK5-12dN</bold>, or inhibitor <bold>1</bold>.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr6" xlink:href="jm3c00912_0007.jpg"><?cloudpmc-path blobs/c559/10510382/93a868cba8f8/jm3c00912_0007.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1569?><?original-width 1750?><?scaled-height 628?><?scaled-width 700?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="jm3c00912_0007.gif"><?cloudpmc-path blobs/c559/10510382/5b470fa0ab4b/jm3c00912_0007.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec><sec id="sec2.7" disp-level="2"><label>2.7.</label><title><bold>PIK5-12d</bold> Depleted PIKfyve Protein
+and Suppressed Tumor Proliferation In Vivo</title><p>We further performed
+a pharmacodynamic assessment of <bold>PIK5-12d</bold> in an LTL-331R
+human prostate cancer patient-derived xenograft (PDX) model. <bold>PIK5-12d</bold> was administrated by intraperitoneal (IP) injection
+with two doses of 4 and 10 mg/kg, respectively, for 3 days. The tumor
+tissues were harvested on day 4 and subjected to western blot analysis
+(<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>A). As shown
+in <xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>B, <bold>PIK5-12d</bold> almost completely depleted PIKfyve protein at both
+doses compared to the vehicle control group, indicating its strong
+PIKfyve degradation efficiency in vivo. In addition, the depletion
+of PIKfyve protein by <bold>PIK5-12d</bold> also triggered tumor cell
+death (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>C).
+Then, long-term tumor efficacy of the LTL-331R model was determined
+by once-daily administration of <bold>PIK5-12d</bold> at 5 days on
+and 2 days off regimen for 17 days. It was shown that <bold>PIK5-12d</bold> significantly suppressed tumor proliferation in vivo (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>D). These results collectively
+suggested the promising therapeutic potential of PIKfyve degradation
+for prostate cancer treatment.</p><fig id="fig7" position="float"><?disp-level 3?><label>Figure 7</label><caption><p><bold>PIK5-12d</bold> depleted PIKfyve
+protein in vivo. (A) Study
+design of pharmacodynamic assessment on target engagement of PIKfyve
+PROTAC degrader in LTL-331R human prostate cancer patient-derived
+xenograft model; (B) immunoblotting of PIKfyve, LC3A/B, and GAPDH
+in the whole cell lysate of human LTL-331R tumors treated with vehicle
+or various concentrations of <bold>PIK5-12d</bold> for 4 days; (C)
+representative images of TUNEL signal of LTL-331R tumors treated with
+vehicle or 10 mg/kg <bold>PIK5-12d</bold> for 4 days; and (D) tumor
+proliferation of LTL-331R tumors treated with vehicle or 15 mg/kg <bold>PIK5-12d</bold> at 5 days on and 2 days off regimen for 17 days,
+the <italic>p</italic> value was determined by two-tailed unpaired <italic>t</italic> test between vehicle and <bold>PIK5-12d</bold> groups.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr7" xlink:href="jm3c00912_0008.jpg"><?cloudpmc-path blobs/c559/10510382/61d77995d088/jm3c00912_0008.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 949?><?original-width 1500?><?scaled-height 475?><?scaled-width 750?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="jm3c00912_0008.gif"><?cloudpmc-path blobs/c559/10510382/4fe58a4a9f65/jm3c00912_0008.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec></sec><sec id="sec3" disp-level="1"><label>3.</label><title>Conclusions</title><p>The lipid kinase PIKfyve
+has been increasingly recognized as a
+therapeutic target for multiple types of cancer including multiple
+myeloma, prostate cancer, non-Hodgkin lymphoma, and other diseases
+such as neurodegenerative disorders and SARS-CoV-2 infection. Although
+a number of small-molecule inhibitors have been developed, only a
+few of them advanced in clinical development such as compound <bold>1</bold>. Published data suggested that compound <bold>1</bold> has
+low plasma stability which limited its in vivo efficacy.<sup><xref rid="ref1" ref-type="bibr">1</xref>,<xref rid="ref11" ref-type="bibr">11</xref></sup> Thus, there is an urgent need for the development of other modulators
+to target PIKfyve.</p><p>PROTAC, as a new modulator type, has become
+a novel paradigm for
+kinase drug discovery. PROTAC often outperformed kinase inhibitors
+because it not only functions in a catalytic and event-driven manner
+but can disrupt both the enzymatic and scaffolding functions of the
+kinase. Here, we report the discovery of a first-in-class PIKfyve
+PROTAC degrader <bold>PIK5-12d</bold>. <bold>PIK5-12d</bold> effectively
+degraded PIKfyve with a DC<sub>50</sub> value of 1.48 nM and a <italic>D</italic><sub>max</sub> value of 97.7% in prostate cancer VCaP cells.
+Mechanistic studies showed that <bold>PIK5-12d</bold> induced PIKfyve
+degradation through the VHL- and proteasome-dependent manner. <bold>PIK5-12d</bold> also induced massive cytoplasmic vacuolization and
+blocked autophagy in prostate cancer cells. Importantly, <bold>PIK5-12d</bold> exerted prolonged suppression of prostate cancer cell proliferation
+and PIKfyve downstream signaling compared to the kinase inhibitor <bold>1</bold>. In addition, <bold>PIK5-12d</bold> exhibited potent PIKfyve
+degradation effects, triggered tumor cell death, and suppressed tumor
+proliferation in vivo. Taken together, this study discovered a first-in-class
+PIKfyve degrader as the valuable tool compound for the research community
+and provided the proof-of-concept for the degradation of PIKfyve as
+a promising therapeutic approach for prostate cancer as well as other
+cancers.</p></sec><sec id="sec3.1" disp-level="1"><label>4.</label><title>Experimental Section</title><sec id="sec3.2" disp-level="2"><label>4.1.</label><title>General Methods for Chemistry</title><p>The
+reagents and solvents used in chemical synthesis were obtained from
+commercial agents without further purification. All reactions were
+monitored by using thin-layer chromatography (TLC). All final compounds
+were purified by a column chromatography on silica gel (300–400
+mesh). The NMR spectra were recorded on Agilent DD2 500 spectrometer
+(Agilent Technologies Inc., USA) or Bruker AVANCE 600 spectrometer
+(Bruker Company, Germany) in CDCl<sub>3</sub> or DMSO-<italic>d</italic><sub>6</sub>. The spectra of high-resolution mass (HRMS) were monitored
+by Bruker MaXis 4G TOF mass spectrometer. The purities of all final
+compounds were identified by HPLC analysis with the Agilent 1200 system
+and were proved to be &gt;95%. HPLC condition: Triart C18 reversed-phase
+column, 5 μm, 4.6 mm × 250 mm, and flow rate 1.0 mL/min,
+starting with a 15 min-gradient from 0.1% TFA in water and acetonitrile
+1:9 mixture to 0.1% TFA in acetonitrile, then ending with 0.1% TFA
+in acetonitrile for 5 min.</p><sec id="sec3.2.1" disp-level="3"><label>4.1.1.</label><title><italic>tert</italic>-Butyl (2-((4-Chloro-6-morpholinopyrimidin-2-yl)oxy)ethyl)carbamate
+(<bold>3</bold>)</title><p>NaH (0.2 g, 7.8 mmol, 60% dispersion in
+mineral oil) was added into a solution of <italic>tert</italic>-butyl-<italic>N</italic>-(2-hydroxyethyl)carbamate (0.5 g, 3.1 mmol) in anhydrous
+DMF (10 mL) at 0 °C. The resulting mixture was stirred at 0 °C
+for 30 min. Then, 4-(2,6-dichloropyrimidin-4-yl)morpholine (0.7 g,
+3.1 mmol) dissolved in anhydrous DMF (5 mL) was added dropwise. The
+reaction solution was stirred at the same temperature for a further
+8 h, then was diluted with 50 mL of water to precipitate a white solid,
+which was filtered and washed with water three times (50 mL per wash).
+The resulting solid was dried to give a mixture of isomers <italic>tert</italic>-butyl (2-((4-chloro-6-morpholinopyrimidin-2-yl)oxy)ethyl)carbamate
+and tert-butyl (2-((2-chloro-6-morpholinopyrimidin-4-yl)oxy)ethyl)carbamate
+and was purified by column chromatography [petroleum ether (PE)/ethyl
+acetate (EA)] to give specific intermediate <bold>3</bold> (600 mg,
+54%). <sup>1</sup>H NMR (500 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 6.97 (t, <italic>J</italic> = 5.8 Hz, 1H), 6.60 (s, 1H),
+4.16 (t, <italic>J</italic> = 5.8 Hz, 2H), 3.66–3.55 (m, 8H),
+3.22 (q, <italic>J</italic> = 5.8 Hz, 2H), 1.35 (s, 9H).</p></sec><sec id="sec3.2.2" disp-level="3"><label>4.1.2.</label><title><italic>tert</italic>-Butyl (2-((4-Hydrazineyl-6-morpholinopyrimidin-2-yl)oxy)ethyl)carbamate
+(<bold>4</bold>)</title><p>A solution of intermediate <bold>3</bold> (0.5 g, 1.4 mmol) and 2.5 mL of 50% hydrazine hydrate solution dissolved
+in dioxane (15 mL) was stirred at 90 °C for 12 h. Intermediate <bold>3</bold> was exhausted by a monitoring of TLC. The reaction solution
+was concentrated under reduced pressure to obtain a white solid, which
+was washed with 50 mL of water and dried to give the intermediate <bold>4</bold> (470 mg, 95%). <sup>1</sup>H NMR (500 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 8.96 (brs, 2H), 7.65 (s, 1H), 6.94
+(t, <italic>J</italic> = 5.7 Hz, 1H), 4.05 (t, <italic>J</italic> =
+6.0 Hz, 2H), 3.64–3.58 (m, 4H), 3.38 (t, <italic>J</italic> = 4.8 Hz, 4H), 3.18 (q, <italic>J</italic> = 6.0 Hz, 2H), 1.72 (s,
+3H), 1.35 (s, 9H).</p></sec><sec id="sec3.2.3" disp-level="3"><label>4.1.3.</label><title><italic>tert</italic>-Butyl (E)-(2-((4-(2-(3-Methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)carbamate
+(<bold>5</bold>)</title><p>Intermediate <bold>4</bold> (400 mg, 1.1
+mmol) and 3-methylbenzaldehyde (142 mg, 1.2 mmol) were dissolved in
+anhydrous ethanol (10 mL). Then, a catalytic amount of acetic acid
+was added. The resulting solution was refluxed for 6 h, cooled to
+room temperature, and concentrated under reduced pressure to obtain
+a white solid, which was resuspended into a mixture solution of PE
+(5 mL) and CH<sub>2</sub>Cl<sub>2</sub> (5 mL), then was filtered
+to give intermediate <bold>5</bold> (450 mg, 90%). <sup>1</sup>H NMR
+(500 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.82 (s, 1H),
+7.99 (s, 1H), 7.48 (d, <italic>J</italic> = 7.7 Hz, 1H), 7.46 (s,
+1H), 7.27 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.15 (d, <italic>J</italic> = 7.5 Hz, 1H), 6.96 (t, <italic>J</italic> = 5.6 Hz, 1H), 6.05 (s,
+1H), 4.13 (t, <italic>J</italic> = 5.9 Hz, 2H), 3.65 (t, <italic>J</italic> = 4.9 Hz, 4H), 3.51 (t, <italic>J</italic> = 4.8 Hz, 4H), 3.23 (q, <italic>J</italic> = 5.9 Hz, 2H), 2.32 (s, 3H), 1.36 (s, 9H).</p></sec><sec id="sec3.2.4" disp-level="3"><label>4.1.4.</label><title>General Procedures for the Synthesis of
+Intermediates <bold>6a</bold>–<bold>6j</bold></title><p>A solution
+of intermediate <bold>5</bold> (100 mg, 0.2 mmol) dissolved in CH<sub>2</sub>Cl<sub>2</sub> (5 mL) was added 1 mL of TFA. The reaction
+solution was stirred at room temperature for 3 h and was concentrated
+under reduced pressure to obtain the deprotected intermediate residue,
+which was redissolved in anhydrous DMF (3.5 mL). Then, 3-(<italic>tert</italic>-butoxy)-3-oxopropanoic acid (48 mg, 0.3 mmol), Et<sub>3</sub>N (202 mg, 2.0 mmol), and HATU (190 mg, 0.5 mmol) were added
+in order. The resulting solution was stirred at room temperature for
+5 h, diluted with 30 mL of water, and extracted with EtOAc for three
+times. The organic phase was dried with anhydrous Na<sub>2</sub>SO<sub>4</sub>, filtered, and concentrated. The resulting residue was redissolved
+in 5 mL of CH<sub>2</sub>Cl<sub>2</sub>, which was added 1 mL of TFA.
+The resulting mixture was stirred at room temperature for another
+3 h to deprotect the <italic>tert</italic>-butyl ester. The reaction
+solution was concentrated to obtain a crude residue, which was purified
+by chromatography on a silica gel column with CH<sub>2</sub>Cl<sub>2</sub>/MeOH to give white intermediate <bold>6a</bold> (65 mg, 63%). <sup>1</sup>H NMR (500 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ
+10.97 (brs, 1H), 8.30 (t, <italic>J</italic> = 5.6 Hz, 1H), 8.02 (s,
+1H), 7.59–7.46 (m, 2H), 7.28 (t, <italic>J</italic> = 7.6 Hz,
+1H), 7.17 (d, <italic>J</italic> = 7.6 Hz, 1H), 6.03 (s, 1H), 4.22
+(t, <italic>J</italic> = 5.6 Hz, 2H), 3.66 (t, <italic>J</italic> =
+4.7 Hz, 4H), 3.60–3.50 (m, 4H), 3.41 (q, <italic>J</italic> = 5.6 Hz, 2H), 3.14 (s, 2H), 2.33 (s, 3H). Intermediates <bold>6b</bold>–<bold>6j</bold> were obtained according to the procedure
+of <bold>6a</bold>.</p></sec><sec id="sec3.2.5" disp-level="3"><label>4.1.5.</label><title>General Procedures for the Synthesis of
+Intermediates <bold>7a</bold>–<bold>7j</bold></title><p>A solution
+of intermediate <bold>6a</bold> (50 mg, 0.1 mmol) dissolved in anhydrous
+DMF (3.5 mL) was added the classical VHL ligand (2<italic>S</italic>,4<italic>R</italic>)-1-((<italic>S</italic>)-2-amino-3,3-dimethylbutanoyl)-4-hydroxy-<italic>N</italic>-(4-(4-methylthiazol-5-yl)benzyl)pyrrolidine-2-carboxamide
+(42 mg, 0.1 mmol), Et<sub>3</sub>N (30 mg, 0.3 mmol), and HATU (76
+mg, 0.2 mmol) in order. The resulting mixture was stirred at room
+temperature for 5 h, diluted with 15 mL of water, and extracted with
+EtOAc for two times. The organic phase was dried with anhydrous Na<sub>2</sub>SO<sub>4</sub>, filtered, and concentrated. The resulting
+residue was purified by chromatography on a silica gel column with
+CH<sub>2</sub>Cl<sub>2</sub>/MeOH to obtain the final compound <bold>7a</bold> (40 mg, 48%). Compounds <bold>7b</bold>–<bold>7j</bold> were obtained according to the procedure of <bold>7a</bold>.</p></sec><sec id="sec3.2.6" disp-level="3"><label>4.1.6.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>3</sup>-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)malonamide
+(<bold>7a</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.85 (s, 1H), 8.98 (s, 1H), 8.59
+(t, <italic>J</italic> = 6.1 Hz, 1H), 8.32 (t, <italic>J</italic> =
+5.6 Hz, 1H), 8.21 (d, <italic>J</italic> = 9.4 Hz, 1H), 8.02 (s, 1H),
+7.51 (d, <italic>J</italic> = 7.6 Hz, 1H), 7.48 (s, 1H), 7.43–7.38
+(m, 4H), 7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.17 (d, <italic>J</italic> = 7.6 Hz, 1H), 6.08 (s, 1H), 5.15 (brs, 1H), 4.54 (d, <italic>J</italic> = 9.4 Hz, 1H), 4.46–4.40 (m, 2H), 4.37–4.34
+(m, 1H), 4.23 (dd, <italic>J</italic> = 15.9, 5.6 Hz, 1H), 4.20 (t, <italic>J</italic> = 5.8 Hz, 2H), 3.69–3.61 (m, 6H), 3.56–3.51
+(m, 4H), 3.44–3.39 (m, 2H), 3.25 (d, <italic>J</italic> = 15.0
+Hz, 1H), 3.16 (d, <italic>J</italic> = 15.0 Hz, 1H), 2.45 (s, 3H),
+2.34 (s, 3H), 2.08–2.01 (m, 1H), 1.94–1.87 (m, 1H),
+0.94 (s, 9H). <sup>13</sup>C NMR (150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 171.25, 168.64, 166.85, 165.70, 163.71, 163.27,
+162.81, 150.82, 147.11, 140.74, 138.86, 137.31, 134.12, 130.54, 129.17,
+129.04, 128.04, 127.99, 126.81, 126.42, 122.95, 75.14, 68.26, 65.30,
+63.90, 58.09, 55.80, 55.75, 43.61, 42.03, 41.04, 37.70, 37.32, 34.95,
+25.62, 20.32, 15.32. HRMS [electrospray ionization (ESI)] calcd for
+C<sub>43</sub>H<sub>54</sub>N<sub>10</sub>O<sub>7</sub>S [M + H]<sup>+</sup> 855.3976, found 855.3977. HPLC purity 98.63%.</p></sec><sec id="sec3.2.7" disp-level="3"><label>4.1.7.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>4</sup>-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)succinimide
+(<bold>7b</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.84 (s, 1H), 8.98 (s, 1H), 8.57
+(t, <italic>J</italic> = 6.0 Hz, 1H), 8.07 (t, <italic>J</italic> =
+5.5 Hz, 1H), 8.02 (s, 1H), 7.91 (d, <italic>J</italic> = 9.3 Hz, 1H),
+7.50 (d, <italic>J</italic> = 7.8 Hz, 1H), 7.48 (s, 1H), 7.42 (d, <italic>J</italic> = 8.4 Hz, 2H), 7.38 (d, <italic>J</italic> = 8.3 Hz, 2H),
+7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.17 (d, <italic>J</italic> = 7.5 Hz, 1H), 6.07 (s, 1H), 5.13 (brs, 1H), 4.52 (d, <italic>J</italic> = 9.4 Hz, 1H), 4.45–4.39 (m, 2H), 4.35 (s, 1H), 4.22 (dd, <italic>J</italic> = 15.9, 5.5 Hz, 1H), 4.17 (t, <italic>J</italic> = 5.8
+Hz, 2H), 3.69–3.60 (m, 6H), 3.57–3.50 (m, 4H), 3.41–3.35
+(m, 3H), 2.44 (s, 3H), 2.40–2.28 (m, 6H), 2.07–2.01
+(m, 1H), 1.93–1.86 (m, 1H), 0.93 (s, 9H). <sup>13</sup>C NMR
+(150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 171.31, 171.04,
+170.64, 168.96, 163.71, 163.31, 162.82, 150.83, 147.09, 140.72, 138.88,
+137.30, 134.13, 130.54, 129.16, 129.01, 128.02, 127.99, 126.80, 126.42,
+122.94, 75.11, 68.26, 65.30, 63.93, 58.08, 55.80, 55.69, 43.60, 41.02,
+37.60, 37.31, 34.71, 30.24, 29.87, 25.73, 20.31, 15.32. HRMS (ESI)
+calcd for C<sub>44</sub>H<sub>56</sub>N<sub>10</sub>O<sub>7</sub>S
+[M + Na]<sup>+</sup> 891.3952, found 891.3949. HPLC purity 98.73%.</p></sec><sec id="sec3.2.8" disp-level="3"><label>4.1.8.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>5</sup>-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)glutaramide
+(<bold>7c</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.85 (s, 1H), 8.98 (s, 1H), 8.57
+(t, <italic>J</italic> = 6.1 Hz, 1H), 8.01 (s, 1H), 8.00 (t, <italic>J</italic> = 5.7 Hz, 1H), 7.93 (d, <italic>J</italic> = 9.3 Hz, 1H),
+7.50 (d, <italic>J</italic> = 7.8 Hz, 1H), 7.48 (s, 1H), 7.41 (d, <italic>J</italic> = 8.3 Hz, 2H), 7.37 (d, <italic>J</italic> = 8.3 Hz, 2H),
+7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.17 (d, <italic>J</italic> = 7.5 Hz, 1H), 6.07 (s, 1H), 5.14 (brs, 1H), 4.58–4.51 (m,
+1H), 4.47–4.39 (m, 2H), 4.37–4.34 (m, 1H), 4.25–4.15
+(m, 3H), 3.70–3.64 (m, 6H), 3.54 (t, <italic>J</italic> = 4.9
+Hz, 4H), 3.42–3.36 (m, 2H), 2.44 (s, 3H), 2.34 (s, 3H), 2.28–2.21
+(m, 1H), 2.18–2.11 (m, 1H), 2.08 (t, <italic>J</italic> = 7.6
+Hz, 2H), 2.06–2.01 (m, 1H), 1.94–1.87 (m, 1H), 1.75–1.67
+(m, 2H), 0.94 (s, 9H). <sup>13</sup>C NMR (150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 171.45, 171.31, 171.14, 169.21, 163.67, 163.25,
+162.81, 150.85, 150.82, 147.08, 140.76, 138.85, 137.28, 134.12, 130.53,
+129.15, 129.01, 128.00, 127.97, 126.78, 126.43, 122.95, 75.10, 68.26,
+65.30, 63.87, 58.11, 55.82, 55.77, 43.60, 41.03, 37.46, 37.33, 34.55,
+34.22, 33.66, 25.78, 21.15, 20.31, 15.31. HRMS (ESI) calcd for C<sub>45</sub>H<sub>58</sub>N<sub>10</sub>O<sub>7</sub>S [M + H]<sup>+</sup> 883.4289, found 883.4285. HPLC purity 98.43%.</p></sec><sec id="sec3.2.9" disp-level="3"><label>4.1.9.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>6</sup>-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)adipamide
+(<bold>7d</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.85 (s, 1H), 8.98 (s, 1H), 8.57
+(t, <italic>J</italic> = 6.1 Hz, 1H), 8.04–7.98 (m, 2H), 7.88
+(d, <italic>J</italic> = 9.3 Hz, 1H), 7.51 (d, <italic>J</italic> =
+7.8 Hz, 1H), 7.48 (s, 1H), 7.41 (d, <italic>J</italic> = 8.3 Hz, 2H),
+7.38 (d, <italic>J</italic> = 8.3 Hz, 2H), 7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.17 (d, <italic>J</italic> = 7.5 Hz, 1H), 6.07 (s,
+1H), 5.14 (brs, 1H), 4.54 (d, <italic>J</italic> = 9.4 Hz, 1H), 4.46–4.39
+(m, 2H), 4.35 (s, 1H), 4.24–4.13 (m, 3H), 3.70–3.63
+(m, 6H), 3.57–3.51 (m, 4H), 3.44–3.32 (m, 2H), 2.44
+(s, 3H), 2.34 (s, 3H), 2.29–2.23 (m, 1H), 2.13–2.01
+(m, 4H), 1.94–1.87 (m, 1H), 1.45 (dt, <italic>J</italic> =
+11.7, 5.3 Hz, 4H), 0.93 (s, 9H). <sup>13</sup>C NMR (150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 171.67, 171.33, 169.13, 163.66, 163.23,
+162.76, 150.83, 147.09, 140.79, 138.87, 137.29, 134.11, 130.54, 129.17,
+129.01, 128.01, 127.98, 126.79, 126.44, 122.96, 75.09, 68.25, 65.30,
+64.03, 58.08, 55.75, 55.71, 43.61, 41.02, 37.46, 37.32, 34.57, 34.45,
+34.02, 25.76, 24.53, 24.30, 20.31, 15.32. HRMS (ESI) calcd for C<sub>46</sub>H<sub>60</sub>N<sub>10</sub>O<sub>7</sub>S [M + Na]<sup>+</sup> 919.4265, found 919.4255. HPLC purity 99.08%.</p></sec><sec id="sec3.2.10" disp-level="3"><label>4.1.10.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>7</sup>-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)heptanediamide
+(<bold>7e</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.84 (s, 1H), 8.98 (s, 1H), 8.56
+(t, <italic>J</italic> = 6.1 Hz, 1H), 8.02 (s, 1H), 8.00 (t, <italic>J</italic> = 5.6 Hz, 1H), 7.86 (d, <italic>J</italic> = 9.4 Hz, 1H),
+7.50 (d, <italic>J</italic> = 7.9 Hz, 1H), 7.48 (s, 1H), 7.42 (d, <italic>J</italic> = 8.3 Hz, 2H), 7.38 (d, <italic>J</italic> = 8.3 Hz, 2H),
+7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.17 (d, <italic>J</italic> = 7.5 Hz, 1H), 6.07 (s, 1H), 5.13 (brs, 1H), 4.54 (d, <italic>J</italic> = 9.4 Hz, 1H), 4.46–4.39 (m, 2H), 4.38–4.33 (m, 1H),
+4.24–4.15 (m, 3H), 3.70–3.64 (m, 6H), 3.53 (t, <italic>J</italic> = 4.9 Hz, 4H), 3.44–3.38 (m, 2H), 2.44 (s, 3H),
+2.34 (s, 3H), 2.27–2.21 (m, 1H), 2.14–2.02 (m, 4H),
+1.95–1.86 (m, 1H), 1.52–1.42 (m, 4H), 1.24–1.19
+(m, 2H), 0.93 (s, 9H). <sup>13</sup>C NMR (150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 171.72, 171.42, 171.31, 169.10, 163.65, 163.25,
+162.75, 150.81, 147.07, 140.77, 138.86, 137.28, 134.09, 130.53, 129.16,
+128.99, 127.99, 127.96, 126.77, 126.41, 122.94, 75.08, 68.23, 65.28,
+63.96, 58.06, 55.72, 55.66, 43.59, 41.00, 37.49, 37.31, 34.56, 34.18,
+27.73, 25.75, 24.61, 24.40, 20.30, 15.30. HRMS (ESI) calcd for C<sub>47</sub>H<sub>62</sub>N<sub>10</sub>O<sub>7</sub>S [M + Na]<sup>+</sup> 933.4422, found 933.4414. HPLC purity 98.54%.</p></sec><sec id="sec3.2.11" disp-level="3"><label>4.1.11.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>8</sup>-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)octanediamide
+(<bold>7f</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.82 (s, 1H), 8.98 (s, 1H), 8.56
+(t, <italic>J</italic> = 6.1 Hz, 1H), 8.01 (s, 1H), 7.99 (t, <italic>J</italic> = 5.5 Hz, 1H), 7.85 (d, <italic>J</italic> = 9.4 Hz, 1H),
+7.53–7.45 (m, 2H), 7.42 (d, <italic>J</italic> = 8.3 Hz, 2H),
+7.39–7.36 (m, 2H), 7.29 (t, <italic>J</italic> = 7.6 Hz, 1H),
+7.17 (d, <italic>J</italic> = 7.5 Hz, 1H), 6.07 (s, 1H), 5.12 (brs,
+1H), 4.54 (d, <italic>J</italic> = 9.4 Hz, 1H), 4.46–4.39 (m,
+2H), 4.35 (s, 1H), 4.22 (dd, <italic>J</italic> = 15.9, 5.5 Hz, 1H),
+4.18 (t, <italic>J</italic> = 5.7 Hz, 2H), 3.70–3.62 (m, 6H),
+3.56–3.49 (m, 4H), 3.38–3.35 (m, 2H), 2.44 (s, 3H),
+2.34 (s, 3H), 2.27–2.20 (m, 1H), 2.13–2.08 (m, 1H),
+2.08–2.05 (m, 2H), 2.05–2.00 (m, 1H), 1.94–1.86
+(m, 1H), 1.51–1.41 (m, 4H), 1.25–1.20 (m, 4H), 0.93
+(s, 9H). <sup>13</sup>C NMR (150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 171.77, 171.47, 171.33, 169.11, 163.71, 163.33,
+162.82, 150.83, 147.09, 140.71, 138.88, 137.30, 134.13, 130.54, 129.15,
+129.01, 128.01, 127.98, 126.79, 126.42, 122.93, 75.11, 68.24, 65.30,
+64.29, 63.94, 58.07, 55.73, 55.66, 43.59, 41.02, 37.51, 37.32, 34.67,
+34.57, 34.23, 27.86, 27.84, 25.76, 24.71, 24.57, 20.31, 15.32. HRMS
+(ESI) calcd for C<sub>48</sub>H<sub>64</sub>N<sub>10</sub>O<sub>7</sub>S [M + Na]<sup>+</sup> 947.4578, found 947.4577. HPLC purity 95.55%.</p></sec><sec id="sec3.2.12" disp-level="3"><label>4.1.12.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>9</sup>-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)nonanediamide
+(<bold>7g</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.82 (s, 1H), 8.98 (s, 1H), 8.56
+(t, <italic>J</italic> = 6.1 Hz, 1H), 8.01 (s, 1H), 8.00 (t, <italic>J</italic> = 5.7 Hz, 1H), 7.83 (d, <italic>J</italic> = 9.4 Hz, 1H),
+7.50 (d, <italic>J</italic> = 7.7 Hz, 1H), 7.48 (s, 1H), 7.42 (d, <italic>J</italic> = 8.3 Hz, 2H), 7.38 (d, <italic>J</italic> = 8.3 Hz, 2H),
+7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.17 (d, <italic>J</italic> = 7.6 Hz, 1H), 6.07 (s, 1H), 5.12 (brs, 1H), 4.54 (d, <italic>J</italic> = 9.4 Hz, 1H), 4.46–4.40 (m, 2H), 4.37–4.33 (m, 1H),
+4.22 (dd, <italic>J</italic> = 15.8, 5.5 Hz, 1H), 4.18 (t, <italic>J</italic> = 5.7 Hz, 2H), 3.70–3.63 (m, 6H), 3.53 (t, <italic>J</italic> = 4.9 Hz, 4H), 3.38–3.35 (m, 2H), 2.44 (s, 3H),
+2.34 (s, 3H), 2.28–2.21 (m, 1H), 2.13–2.01 (m, 4H),
+1.94–1.87 (m, 1H), 1.53–1.41 (m, 4H), 1.25–1.18
+(m, 6H), 0.93 (s, 9H). <sup>13</sup>C NMR (150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 170.57, 170.25, 170.10, 167.87, 162.49, 162.11,
+161.59, 149.61, 145.87, 139.48, 137.66, 136.08, 132.91, 129.32, 127.93,
+127.79, 126.79, 126.76, 125.57, 125.20, 121.71, 73.89, 67.01, 64.08,
+63.07, 62.73, 56.84, 54.50, 54.42, 42.38, 39.80, 36.29, 36.11, 33.46,
+33.35, 33.01, 26.76, 26.70, 24.53, 23.58, 23.40, 19.09, 14.10. HRMS
+(ESI) calcd for C<sub>49</sub>H<sub>66</sub>N<sub>10</sub>O<sub>7</sub>S [M + Na]<sup>+</sup> 961.4735, found 961.4713. HPLC purity 97.86%.</p></sec><sec id="sec3.2.13" disp-level="3"><label>4.1.13.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>10</sup>-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)decanediamide
+(<bold>7h</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.82 (s, 1H), 8.98 (s, 1H), 8.56
+(t, <italic>J</italic> = 6.1 Hz, 1H), 8.01 (s, 1H), 8.00 (t, <italic>J</italic> = 5.6 Hz, 1H), 7.83 (d, <italic>J</italic> = 9.4 Hz, 1H),
+7.50 (d, <italic>J</italic> = 7.7 Hz, 1H), 7.48 (s, 1H), 7.42 (d, <italic>J</italic> = 8.2 Hz, 2H), 7.38 (d, <italic>J</italic> = 8.3 Hz, 2H),
+7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.17 (d, <italic>J</italic> = 7.5 Hz, 1H), 6.07 (s, 1H), 5.12 (brs, 1H), 4.54 (d, <italic>J</italic> = 9.4 Hz, 1H), 4.46–4.40 (m, 2H), 4.35 (s, 1H), 4.21 (dd, <italic>J</italic> = 15.9, 5.5 Hz, 1H), 4.18 (t, <italic>J</italic> = 5.7
+Hz, 2H), 3.69–3.62 (m, 6H), 3.56–3.50 (m, 4H), 3.37–3.34
+(m, 2H), 2.44 (s, 3H), 2.34 (s, 3H), 2.28–2.20 (m, 1H), 2.13–2.00
+(m, 4H), 1.93–1.86 (m, 1H), 1.52–1.40 (m, 4H), 1.27–1.17
+(m, 8H), 0.93 (s, 9H). <sup>13</sup>C NMR (150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 171.77, 171.45, 171.32, 169.08, 163.70, 163.34,
+162.80, 150.82, 147.08, 140.69, 138.88, 137.29, 134.12, 130.53, 129.15,
+129.00, 128.00, 127.98, 126.79, 126.41, 122.92, 75.10, 68.23, 65.29,
+64.29, 63.93, 58.05, 55.71, 55.63, 43.59, 41.01, 37.52, 37.32, 34.68,
+34.57, 34.23, 28.13, 28.04, 25.74, 24.79, 24.64, 20.31, 15.31. HRMS
+(ESI) calcd for C<sub>50</sub>H<sub>68</sub>N<sub>10</sub>O<sub>7</sub>S [M + Na]<sup>+</sup> 975.4891, found 975.4878. HPLC purity 98.82%.</p></sec><sec id="sec3.2.14" disp-level="3"><label>4.1.14.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>11</sup>-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)undecanediamide
+(<bold>7i</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.82 (s, 1H), 8.98 (s, 1H), 8.56
+(t, <italic>J</italic> = 6.1 Hz, 1H), 8.01 (s, 1H), 8.00 (t, <italic>J</italic> = 5.6 Hz, 1H), 7.83 (d, <italic>J</italic> = 9.3 Hz, 1H),
+7.50 (d, <italic>J</italic> = 7.8 Hz, 1H), 7.48 (s, 1H), 7.42 (d, <italic>J</italic> = 8.3 Hz, 2H), 7.38 (d, <italic>J</italic> = 8.3 Hz, 2H),
+7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.17 (d, <italic>J</italic> = 7.5 Hz, 1H), 6.07 (s, 1H), 5.12 (brs, 1H), 4.54 (d, <italic>J</italic> = 9.4 Hz, 1H), 4.46–4.40 (m, 2H), 4.37–4.33 (m, 1H),
+4.22 (dd, <italic>J</italic> = 15.8, 5.5 Hz, 1H), 4.18 (t, <italic>J</italic> = 5.7 Hz, 2H), 3.71–3.63 (m, 6H), 3.53 (t, <italic>J</italic> = 4.9 Hz, 4H), 3.38–3.35 (m, 2H), 2.44 (s, 3H),
+2.34 (s, 3H), 2.28–2.22 (m, 1H), 2.12–2.01 (m, 4H),
+1.93–1.88 (m, 1H), 1.52–1.40 (m, 4H), 1.24–1.18
+(m, 10H), 0.93 (s, 9H). <sup>13</sup>C NMR (150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 171.79, 171.47, 171.32, 169.09, 163.71,
+163.35, 162.81, 150.83, 147.09, 140.70, 138.89, 137.30, 134.13, 130.54,
+129.15, 129.01, 128.01, 127.98, 126.79, 126.41, 122.93, 75.11, 68.24,
+65.30, 63.95, 58.06, 55.72, 55.64, 43.60, 41.02, 37.53, 37.33, 34.69,
+34.59, 34.25, 28.25, 28.18, 28.14, 28.06, 28.04, 25.75, 24.82, 24.66,
+20.31, 15.32. HRMS (ESI) calcd for C<sub>51</sub>H<sub>70</sub>N<sub>10</sub>O<sub>7</sub>S [M + Na]<sup>+</sup> 989.5048, found 989.5040.
+HPLC purity 98.36%.</p></sec><sec id="sec3.2.15" disp-level="3"><label>4.1.15.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>12</sup>-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)dodecanediamide
+(<bold>7j</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.82 (s, 1H), 8.98 (s, 1H), 8.56
+(t, <italic>J</italic> = 6.1 Hz, 1H), 8.01 (s, 1H), 7.99 (t, <italic>J</italic> = 5.7 Hz, 1H), 7.83 (d, <italic>J</italic> = 9.4 Hz, 1H),
+7.50 (d, <italic>J</italic> = 7.7 Hz, 1H), 7.47 (s, 1H), 7.42 (d, <italic>J</italic> = 8.3 Hz, 2H), 7.38 (d, <italic>J</italic> = 8.3 Hz, 2H),
+7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.17 (d, <italic>J</italic> = 7.4 Hz, 1H), 6.07 (s, 1H), 5.12 (brs, 1H), 4.54 (d, <italic>J</italic> = 9.4 Hz, 1H), 4.47–4.40 (m, 2H), 4.35 (s, 1H), 4.22 (dd, <italic>J</italic> = 15.8, 5.5 Hz, 1H), 4.18 (t, <italic>J</italic> = 5.7
+Hz, 2H), 3.70–3.63 (m, 6H), 3.53 (t, <italic>J</italic> = 4.9
+Hz, 4H), 3.38–3.35 (m, 2H), 2.44 (s, 3H), 2.34 (s, 3H), 2.27–2.21
+(m, 1H), 2.12–2.00 (m, 4H), 1.94–1.87 (m, 1H), 1.52–1.40
+(m, 4H), 1.25–1.18 (m, 12H), 0.93 (s, 9H). <sup>13</sup>C NMR
+(150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 171.78, 171.46,
+171.32, 169.09, 163.71, 163.35, 162.81, 150.83, 147.09, 140.69, 138.89,
+137.29, 134.13, 130.54, 129.15, 129.01, 128.01, 127.98, 126.80, 126.41,
+122.92, 75.11, 68.23, 65.30, 63.94, 58.06, 55.72, 55.63, 43.60, 41.02,
+37.53, 37.33, 34.69, 34.59, 34.24, 28.35, 28.30, 28.20, 28.14, 28.06,
+25.75, 24.82, 24.66, 20.31, 15.32. HRMS (ESI) calcd for C<sub>52</sub>H<sub>72</sub>N<sub>10</sub>O<sub>7</sub>S [M + H]<sup>+</sup> 981.5384,
+found 981.5383. HPLC purity 99.64%.</p></sec><sec id="sec3.2.16" disp-level="3"><label>4.1.16.</label><title><italic>tert</italic>-Butyl (4-(2-((4-Chloro-6-morpholinopyrimidin-2-yl)oxy)ethyl)phenyl)carbamate
+(<bold>8</bold>)</title><p>Intermediate <bold>8</bold> was obtained
+according to the procedure of <bold>3</bold>. <sup>1</sup>H NMR (500
+MHz, CDCl<sub>3</sub>) δ 7.28 (d, <italic>J</italic> = 8.2 Hz,
+2H), 7.19 (d, <italic>J</italic> = 8.2 Hz, 2H), 6.43 (s, 1H), 6.15
+(s, 1H), 4.42 (t, <italic>J</italic> = 7.4 Hz, 2H), 3.86–3.68
+(m, 4H), 3.59 (brs, 4H), 3.03 (t, <italic>J</italic> = 7.4 Hz, 2H),
+1.51 (s, 9H).</p></sec><sec id="sec3.2.17" disp-level="3"><label>4.1.17.</label><title><italic>tert</italic>-Butyl (4-(2-((4-Hydrazineyl-6-morpholinopyrimidin-2-yl)oxy)ethyl)phenyl)carbamate
+(<bold>9</bold>)</title><p>Intermediate <bold>9</bold> was obtained
+according to the procedure of <bold>4</bold>.<sup>1</sup>H NMR (400
+MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 9.27 (s, 1H), 7.67
+(s, 1H), 7.37 (d, <italic>J</italic> = 8.2 Hz, 2H), 7.14 (d, <italic>J</italic> = 8.2 Hz, 2H), 5.61 (s, 1H), 4.63 (brs, 3H), 4.25 (t, <italic>J</italic> = 7.1 Hz, 2H), 3.68–3.59 (m, 4H), 3.43–3.36
+(m, 4H), 2.86 (t, <italic>J</italic> = 7.1 Hz, 2H), 1.46 (s, 9H).</p></sec><sec id="sec3.2.18" disp-level="3"><label>4.1.18.</label><title><italic>tert</italic>-Butyl (E)-(4-(2-((4-(2-(3-Methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)phenyl)carbamate
+(<bold>10</bold>)</title><p>Intermediate <bold>10</bold> was obtained
+according to the procedure of <bold>5</bold>.<sup>1</sup>H NMR (400
+MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.87 (s, 1H), 9.26
+(s, 1H), 7.99 (s, 1H), 7.50 (d, <italic>J</italic> = 8.1 Hz, 2H),
+7.37 (d, <italic>J</italic> = 8.1 Hz, 2H), 7.29 (t, <italic>J</italic> = 7.5 Hz, 1H), 7.20–7.10 (m, 3H), 6.06 (s, 1H), 4.32 (t, <italic>J</italic> = 7.0 Hz, 2H), 3.74–3.62 (m, 4H), 3.57–3.50
+(m, 4H), 2.90 (t, <italic>J</italic> = 7.0 Hz, 2H), 2.34 (s, 3H),
+1.47 (s, 9H).</p></sec><sec id="sec3.2.19" disp-level="3"><label>4.1.19.</label><title>General Procedures for the Synthesis of
+Intermediates <bold>11a</bold>–<bold>11j</bold></title><p>Intermediates <bold>11a</bold>–<bold>11j</bold> were obtained according to the
+procedure of <bold>6a–6j</bold>. (<italic>E</italic>)-3-((4-(2-((4-(2-(3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)phenyl)amino)-3-oxopropanoic
+acid (<bold>11a</bold>) <sup>1</sup>H NMR (500 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.99 (brs, 1H), 10.07 (s, 1H), 8.00 (s, 1H),
+7.55–7.46 (m, 4H), 7.28 (t, <italic>J</italic> = 7.6 Hz, 1H),
+7.22 (d, <italic>J</italic> = 8.4 Hz, 2H), 7.16 (s, 1H), 6.01 (s,
+1H), 4.38 (s, 2H), 3.66 (t, <italic>J</italic> = 4.8 Hz, 4H), 3.54
+(s, 4H), 2.95 (t, <italic>J</italic> = 7.0 Hz, 2H), 2.33 (s, 3H).</p></sec><sec id="sec3.2.20" disp-level="3"><label>4.1.20.</label><title>General Procedures for the Synthesis of
+Intermediates <bold>12a</bold>–<bold>12j</bold>, <bold>13a</bold>, and <bold>12dN</bold></title><p>Compounds <bold>12a</bold>–<bold>12j</bold>, <bold>13a</bold>, and <bold>12dN</bold> were obtained
+according to the procedure of <bold>7a</bold>–<bold>7j</bold>.</p></sec><sec id="sec3.2.21" disp-level="3"><label>4.1.21.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>3</sup>-(4-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)phenyl)malonamide
+(<bold>12a</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.87 (s, 1H), 10.05 (s, 1H), 8.98
+(s, 1H), 8.60 (t, <italic>J</italic> = 6.1 Hz, 1H), 8.23 (d, <italic>J</italic> = 9.3 Hz, 1H), 7.99 (s, 1H), 7.53–7.47 (m, 4H),
+7.43 (d, <italic>J</italic> = 8.4 Hz, 2H), 7.39 (d, <italic>J</italic> = 8.3 Hz, 2H), 7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.23 (d, <italic>J</italic> = 8.5 Hz, 2H), 7.17 (d, <italic>J</italic> = 7.4 Hz, 1H),
+6.07 (s, 1H), 5.15 (brs, 1H), 4.57 (d, <italic>J</italic> = 9.4 Hz,
+1H), 4.49–4.41 (m, 2H), 4.38–4.32 (m, 3H), 4.23 (dd, <italic>J</italic> = 15.8, 5.5 Hz, 1H), 3.70–3.62 (m, 6H), 3.53 (t, <italic>J</italic> = 4.9 Hz, 4H), 3.43 (d, <italic>J</italic> = 14.9 Hz,
+1H), 3.35–3.31 (m, 2H), 2.94 (t, <italic>J</italic> = 7.0 Hz,
+2H), 2.45 (s, 3H), 2.34 (s, 3H), 2.09–2.02 (m, 1H), 1.98–1.87
+(m, 1H), 0.96 (s, 9H). <sup>13</sup>C NMR (150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 169.87, 167.29, 164.17, 163.75, 162.34, 161.91,
+161.48, 149.44, 145.72, 139.22, 137.48, 135.90, 135.15, 132.74, 131.43,
+129.15, 127.75, 127.65, 127.18, 126.64, 126.59, 125.42, 125.01, 121.54,
+117.15, 73.64, 66.88, 64.49, 63.89, 56.73, 54.54, 54.47, 42.21, 42.12,
+39.65, 35.93, 33.57, 32.25, 24.32, 24.27, 18.92, 13.93. HRMS (ESI)
+calcd for C<sub>49</sub>H<sub>58</sub>N<sub>10</sub>O<sub>7</sub>S
+[M + H]<sup>+</sup> 931.4289, found 931.4286. HPLC purity 98.68%.</p></sec><sec id="sec3.2.22" disp-level="3"><label>4.1.22.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>4</sup>-(4-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)phenyl)succinimide
+(<bold>12b</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.86 (s, 1H), 9.88 (s, 1H), 8.98
+(s, 1H), 8.57 (t, <italic>J</italic> = 6.0 Hz, 1H), 7.99 (s, 1H),
+7.96 (d, <italic>J</italic> = 9.3 Hz, 1H), 7.53–7.46 (m, 4H),
+7.42 (d, <italic>J</italic> = 8.3 Hz, 2H), 7.39 (d, <italic>J</italic> = 8.3 Hz, 2H), 7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.20 (d, <italic>J</italic> = 8.5 Hz, 2H), 7.17 (d, <italic>J</italic> = 7.5 Hz, 1H),
+6.06 (s, 1H), 5.12 (d, <italic>J</italic> = 3.5 Hz, 1H), 4.55 (d, <italic>J</italic> = 9.4 Hz, 1H), 4.47–4.40 (m, 2H), 4.33 (t, <italic>J</italic> = 7.1 Hz, 3H), 4.22 (dd, <italic>J</italic> = 15.8, 5.4
+Hz, 1H), 3.72–3.60 (m, 6H), 3.55–3.49 (m, 4H), 2.92
+(t, <italic>J</italic> = 7.0 Hz, 2H), 2.63–2.56 (m, 1H), 2.56–2.52
+(m, 2H), 2.49–2.42 (m, 4H), 2.34 (s, 3H), 2.06–2.01
+(m, 1H), 1.93–1.87 (m, 1H), 0.94 (s, 9H). <sup>13</sup>C NMR
+(150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 172.41, 171.65,
+170.78, 170.05, 164.85, 164.43, 163.99, 151.93, 148.19, 141.67, 139.98,
+138.40, 138.07, 135.23, 133.37, 131.64, 130.23, 130.11, 129.56, 129.12,
+129.08, 127.90, 127.49, 124.01, 119.48, 76.13, 69.36, 67.01, 66.38,
+59.19, 56.93, 56.82, 44.69, 42.12, 38.40, 35.86, 34.73, 32.32, 30.59,
+26.84, 21.41, 16.42. HRMS (ESI) calcd for C<sub>50</sub>H<sub>60</sub>N<sub>10</sub>O<sub>7</sub>S [M + H]<sup>+</sup> 945.4445, found
+945.4438. HPLC purity 99.67%.</p></sec><sec id="sec3.2.23" disp-level="3"><label>4.1.23.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>5</sup>-(4-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)phenyl)glutaramide
+(<bold>12c</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.85 (s, 1H), 9.81 (s, 1H), 8.98
+(s, 1H), 8.56 (t, <italic>J</italic> = 6.0 Hz, 1H), 7.99 (s, 1H),
+7.92 (d, <italic>J</italic> = 9.2 Hz, 1H), 7.54–7.45 (m, 4H),
+7.42 (d, <italic>J</italic> = 8.3 Hz, 2H), 7.40–7.36 (m, 2H),
+7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.20 (d, <italic>J</italic> = 8.5 Hz, 2H), 7.17 (d, <italic>J</italic> = 7.5 Hz, 1H), 6.06 (s,
+1H), 5.14 (d, <italic>J</italic> = 3.3 Hz, 1H), 4.55 (d, <italic>J</italic> = 9.3 Hz, 1H), 4.46–4.40 (m, 2H), 4.38–4.32 (m, 3H),
+4.22 (dd, <italic>J</italic> = 15.8, 5.4 Hz, 1H), 3.70–3.62
+(m, 6H), 3.55–3.50 (m, 4H), 2.92 (t, <italic>J</italic> = 6.9
+Hz, 2H), 2.44 (s, 3H), 2.34 (s, 3H), 2.32–2.25 (m, 3H), 2.24–2.18
+(m, 1H), 2.07–2.00 (m, 1H), 1.95–1.87 (m, 1H), 1.84–1.75
+(m, 2H), 0.95 (s, 9H). <sup>13</sup>C NMR (150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 172.41, 172.18, 171.20, 170.20, 164.84, 164.43,
+163.99, 151.92, 148.19, 141.68, 139.98, 138.39, 138.05, 135.23, 133.45,
+131.64, 130.23, 130.11, 129.53, 129.11, 129.08, 127.89, 127.49, 124.02,
+119.63, 76.13, 69.37, 67.01, 66.38, 59.18, 56.91, 56.84, 44.68, 42.12,
+38.42, 36.32, 35.66, 34.74, 34.68, 26.88, 21.99, 21.41, 16.42. HRMS
+(ESI) calcd for C<sub>51</sub>H<sub>62</sub>N<sub>10</sub>O<sub>7</sub>S [M + H]<sup>+</sup> 959.4602, found 959.4584. HPLC purity 99.28%.</p></sec><sec id="sec3.2.24" disp-level="3"><label>4.1.24.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>6</sup>-(4-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)phenyl)adipamide
+(<bold>12d</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.86 (s, 1H), 9.81 (s, 1H), 8.98
+(s, 1H), 8.57 (t, <italic>J</italic> = 6.1 Hz, 1H), 7.99 (s, 1H),
+7.88 (d, <italic>J</italic> = 9.3 Hz, 1H), 7.53–7.47 (m, 4H),
+7.42 (d, <italic>J</italic> = 8.3 Hz, 2H), 7.40–7.36 (m, 2H),
+7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.20 (d, <italic>J</italic> = 8.5 Hz, 2H), 7.17 (d, <italic>J</italic> = 7.5 Hz, 1H), 6.07 (s,
+1H), 5.13 (d, <italic>J</italic> = 3.6 Hz, 1H), 4.55 (d, <italic>J</italic> = 9.4 Hz, 1H), 4.47–4.41 (m, 2H), 4.33 (t, <italic>J</italic> = 7.1 Hz, 3H), 4.22 (dd, <italic>J</italic> = 15.9, 5.5 Hz, 1H),
+3.71–3.62 (m, 6H), 3.56–3.50 (m, 4H), 2.92 (t, <italic>J</italic> = 7.0 Hz, 2H), 2.45 (s, 3H), 2.34 (s, 3H), 2.32–2.24
+(m, 3H), 2.20–2.13 (m, 1H), 2.06–2.00 (m, 1H), 1.94–1.87
+(m, 1H), 1.61–1.48 (m, 4H), 0.94 (s, 9H). <sup>13</sup>C NMR
+(150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 172.42, 172.41,
+171.45, 170.19, 164.85, 164.44, 163.99, 151.92, 148.19, 141.68, 139.98,
+138.39, 138.04, 135.24, 133.46, 131.64, 130.23, 130.11, 129.55, 129.11,
+129.08, 127.89, 127.49, 124.02, 119.60, 76.14, 69.35, 67.01, 66.38,
+59.17, 56.85, 56.81, 44.69, 42.12, 38.42, 36.69, 35.69, 35.21, 34.74,
+26.93, 26.87, 25.67, 25.44, 21.41, 16.42. HRMS (ESI) calcd for C<sub>52</sub>H<sub>64</sub>N<sub>10</sub>O<sub>7</sub>S [M + H]<sup>+</sup> 973.4758, found 973.4757. HPLC purity 99.00%.</p></sec><sec id="sec3.2.25" disp-level="3"><label>4.1.25.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>7</sup>-(4-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)phenyl)heptanediamide
+(<bold>12e</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.85 (s, 1H), 9.79 (s, 1H), 8.98
+(d, <italic>J</italic> = 5.4 Hz, 1H), 8.56 (t, <italic>J</italic> =
+6.1 Hz, 1H), 7.99 (s, 1H), 7.86 (d, <italic>J</italic> = 9.3 Hz, 1H),
+7.53–7.46 (m, 4H), 7.42 (d, <italic>J</italic> = 8.3 Hz, 2H),
+7.38 (d, <italic>J</italic> = 8.3 Hz, 2H), 7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.20 (d, <italic>J</italic> = 8.5 Hz, 2H), 7.17 (d, <italic>J</italic> = 7.5 Hz, 1H), 6.06 (s, 1H), 5.13 (d, <italic>J</italic> = 3.6 Hz, 1H), 4.54 (d, <italic>J</italic> = 9.4 Hz, 1H), 4.45–4.40
+(m, 2H), 4.37–4.30 (m, 3H), 4.22 (dd, <italic>J</italic> =
+15.8, 5.5 Hz, 1H), 3.70–3.62 (m, 6H), 3.55–3.50 (m,
+4H), 2.92 (t, <italic>J</italic> = 7.0 Hz, 2H), 2.44 (s, 3H), 2.34
+(s, 3H), 2.30–2.22 (m, 3H), 2.16–2.10 (m, 1H), 2.07–2.00
+(m, 1H), 1.95–1.86 (m, 1H), 1.62–1.43 (m, 4H), 1.32–1.23
+(m, 2H), 0.93 (s, 9H). <sup>13</sup>C NMR (150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 172.51, 172.42, 171.51, 170.19, 164.84, 164.43,
+163.99, 151.93, 148.19, 141.68, 139.98, 138.39, 138.08, 135.23, 133.41,
+131.64, 130.23, 130.11, 129.54, 129.11, 129.08, 127.89, 127.49, 124.01,
+119.58, 76.13, 69.34, 67.01, 66.38, 59.16, 56.84, 56.76, 44.68, 42.12,
+38.43, 36.75, 35.68, 35.26, 34.74, 28.84, 26.86, 25.73, 25.41, 21.41,
+16.42. HRMS (ESI) calcd for C<sub>53</sub>H<sub>66</sub>N<sub>10</sub>O<sub>7</sub>S [M + H]<sup>+</sup> 987.4915, found 987.4912. HPLC
+purity 99.85%.</p></sec><sec id="sec3.2.26" disp-level="3"><label>4.1.26.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>8</sup>-(4-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)phenyl)octanediamide
+(<bold>12f</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.85 (s, 1H), 9.80 (s, 1H), 8.98
+(s, 1H), 8.56 (t, <italic>J</italic> = 6.1 Hz, 1H), 7.99 (s, 1H),
+7.85 (d, <italic>J</italic> = 9.4 Hz, 1H), 7.53–7.46 (m, 4H),
+7.42 (d, <italic>J</italic> = 8.2 Hz, 2H), 7.40–7.36 (m, 2H),
+7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.20 (d, <italic>J</italic> = 8.5 Hz, 2H), 7.17 (d, <italic>J</italic> = 7.5 Hz, 1H), 6.06 (s,
+1H), 5.13 (d, <italic>J</italic> = 3.6 Hz, 1H), 4.55 (d, <italic>J</italic> = 9.4 Hz, 1H), 4.46–4.40 (m, 2H), 4.37–4.31 (m, 3H),
+4.22 (dd, <italic>J</italic> = 15.9, 5.5 Hz, 1H), 3.70–3.63
+(m, 6H), 3.55–3.50 (m, 4H), 2.92 (t, <italic>J</italic> = 7.0
+Hz, 2H), 2.44 (s, 3H), 2.34 (s, 3H), 2.29–2.22 (m, 3H), 2.15–2.10
+(m, 1H), 2.06–2.01 (m, 1H), 1.93–1.88 (m, 1H), 1.60–1.42
+(m, 4H), 1.32–1.24 (m, 4H), 0.94 (s, 9H). <sup>13</sup>C NMR
+(150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 172.56, 172.43,
+171.55, 170.20, 164.84, 164.43, 163.99, 151.92, 148.19, 141.68, 139.98,
+138.39, 138.07, 135.23, 133.43, 131.64, 130.23, 130.11, 129.54, 129.11,
+129.08, 127.89, 127.49, 124.02, 119.59, 76.13, 69.34, 67.01, 66.38,
+59.16, 56.84, 56.76, 44.68, 42.12, 38.42, 36.84, 35.68, 35.34, 34.74,
+28.98, 28.94, 26.86, 25.83, 25.56, 21.41, 16.42. HRMS (ESI) calcd
+for C<sub>54</sub>H<sub>68</sub>N<sub>10</sub>O<sub>7</sub>S [M +
+H]<sup>+</sup> 1001.5071, found 1001.5063. HPLC purity 99.74%.</p></sec><sec id="sec3.2.27" disp-level="3"><label>4.1.27.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>9</sup>-(4-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)phenyl)nonanediamide
+(<bold>12g</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.85 (s, 1H), 9.79 (s, 1H), 8.98
+(s, 1H), 8.56 (t, <italic>J</italic> = 6.1 Hz, 1H), 7.99 (s, 1H),
+7.84 (d, <italic>J</italic> = 9.4 Hz, 1H), 7.53–7.46 (m, 4H),
+7.42 (d, <italic>J</italic> = 8.3 Hz, 2H), 7.40–7.36 (m, 2H),
+7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.20 (d, <italic>J</italic> = 8.5 Hz, 2H), 7.17 (d, <italic>J</italic> = 7.5 Hz, 1H), 6.06 (s,
+1H), 5.12 (d, <italic>J</italic> = 3.6 Hz, 1H), 4.54 (d, <italic>J</italic> = 9.4 Hz, 1H), 4.46–4.39 (m, 2H), 4.33 (t, <italic>J</italic> = 7.1 Hz, 3H), 4.21 (dd, <italic>J</italic> = 15.8, 5.5 Hz, 1H),
+3.72–3.61 (m, 6H), 3.56–3.48 (m, 4H), 2.92 (t, <italic>J</italic> = 7.0 Hz, 2H), 2.44 (s, 3H), 2.34 (s, 3H), 2.30–2.20
+(m, 3H), 2.15–2.08 (m, 1H), 2.05–1.98 (m, 1H), 1.95–1.85
+(m, 1H), 1.62–1.40 (m, 4H), 1.30–1.20 (m, 6H), 0.93
+(s, 9H). <sup>13</sup>C NMR (150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 170.70, 170.56, 169.71, 168.32, 162.98, 162.57,
+162.13, 150.06, 146.33, 139.81, 138.12, 136.53, 136.21, 133.37, 131.56,
+129.77, 128.37, 128.24, 127.68, 127.25, 127.22, 126.03, 125.63, 122.15,
+117.72, 74.27, 67.47, 65.14, 64.52, 57.29, 54.96, 54.87, 42.82, 38.67,
+36.56, 34.99, 33.81, 33.46, 32.87, 27.21, 27.16, 24.98, 24.03, 23.76,
+19.55, 14.56. HRMS (ESI) calcd for C<sub>55</sub>H<sub>70</sub>N<sub>10</sub>O<sub>7</sub>S [M + H]<sup>+</sup> 1015.5228, found 1015.5218.
+HPLC purity 98.87%.</p></sec><sec id="sec3.2.28" disp-level="3"><label>4.1.28.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>10</sup>-(4-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)phenyl)decanediamide
+(<bold>12h</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.85 (s, 1H), 9.79 (s, 1H), 8.98
+(s, 1H), 8.56 (t, <italic>J</italic> = 6.0 Hz, 1H), 7.99 (s, 1H),
+7.84 (d, <italic>J</italic> = 9.4 Hz, 1H), 7.54–7.46 (m, 4H),
+7.42 (d, <italic>J</italic> = 8.3 Hz, 2H), 7.38 (d, <italic>J</italic> = 8.3 Hz, 2H), 7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.20 (d, <italic>J</italic> = 8.5 Hz, 2H), 7.17 (d, <italic>J</italic> = 7.5 Hz, 1H),
+6.06 (s, 1H), 5.12 (d, <italic>J</italic> = 3.6 Hz, 1H), 4.54 (d, <italic>J</italic> = 9.4 Hz, 1H), 4.46–4.40 (m, 2H), 4.37–4.31
+(m, 3H), 4.22 (dd, <italic>J</italic> = 15.8, 5.4 Hz, 1H), 3.70–3.62
+(m, 6H), 3.56–3.50 (m, 4H), 2.92 (t, <italic>J</italic> = 7.0
+Hz, 2H), 2.44 (s, 3H), 2.34 (s, 3H), 2.29–2.23 (m, 3H), 2.14–2.08
+(m, 1H), 2.05–1.99 (m, 1H), 1.94–1.87 (m, 1H), 1.60–1.42
+(m, 4H), 1.32–1.17 (m, 8H), 0.93 (s, 9H). <sup>13</sup>C NMR
+(150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 172.56, 172.42,
+171.56, 170.19, 164.84, 164.43, 163.99, 151.92, 148.19, 141.67, 139.98,
+138.39, 138.08, 135.24, 133.41, 131.64, 130.23, 130.11, 129.54, 129.11,
+129.08, 127.89, 127.49, 124.01, 119.57, 76.13, 69.33, 67.01, 66.38,
+59.16, 56.82, 56.74, 44.68, 42.11, 38.43, 36.86, 35.68, 35.32, 34.74,
+29.24, 29.15, 29.13, 26.85, 25.89, 25.63, 21.41, 16.42. HRMS (ESI)
+calcd for C<sub>56</sub>H<sub>72</sub>N<sub>10</sub>O<sub>7</sub>S
+[M + H]<sup>+</sup> 1029.5384, found 1029.5378. HPLC purity 99.35%.</p></sec><sec id="sec3.2.29" disp-level="3"><label>4.1.29.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>11</sup>-(4-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)phenyl)undecanediamide
+(<bold>12i</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.85 (s, 1H), 9.79 (s, 1H), 8.98
+(s, 1H), 8.55 (t, <italic>J</italic> = 6.1 Hz, 1H), 7.99 (s, 1H),
+7.84 (d, <italic>J</italic> = 9.4 Hz, 1H), 7.52–7.47 (m, 4H),
+7.42 (d, <italic>J</italic> = 8.3 Hz, 2H), 7.39–7.37 (m, 2H),
+7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.20 (d, <italic>J</italic> = 8.5 Hz, 2H), 7.17 (d, <italic>J</italic> = 7.5 Hz, 1H), 6.06 (s,
+1H), 5.11 (d, <italic>J</italic> = 3.2 Hz, 1H), 4.54 (d, <italic>J</italic> = 9.4 Hz, 1H), 4.45–4.40 (m, 2H), 4.33 (t, <italic>J</italic> = 7.1 Hz, 3H), 4.21 (dd, <italic>J</italic> = 15.9, 5.4 Hz, 1H),
+3.68–3.62 (m, 6H), 3.54–3.50 (m, 4H), 2.92 (t, <italic>J</italic> = 7.0 Hz, 2H), 2.44 (s, 3H), 2.34 (s, 3H), 2.29–2.22
+(m, 3H), 2.14–2.07 (m, 1H), 2.05–1.97 (m, 1H), 1.93–1.86
+(m, 1H), 1.62–1.52 (m, 2H), 1.53–1.42 (m, 2H), 1.30–1.20
+(m, 12H), 0.93 (s, 9H). <sup>13</sup>C NMR (150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 172.56, 172.42, 171.56, 170.18, 164.84,
+164.43, 163.99, 151.93, 148.19, 141.67, 139.98, 138.39, 138.08, 135.23,
+133.42, 131.64, 130.23, 130.11, 129.54, 129.11, 129.08, 127.89, 127.49,
+124.01, 119.58, 76.13, 69.33, 67.01, 66.38, 59.15, 56.82, 56.73, 44.68,
+42.11, 38.43, 36.86, 35.68, 35.33, 34.74, 29.34, 29.27, 29.22, 29.16,
+29.13, 26.85, 25.91, 25.64, 21.41, 16.42. HRMS (ESI) calcd for C<sub>57</sub>H<sub>74</sub>N<sub>10</sub>O<sub>7</sub>S [M + H]<sup>+</sup> 1043.5541, found 1043.5527. HPLC purity 96.81%.</p></sec><sec id="sec3.2.30" disp-level="3"><label>4.1.30.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>12</sup>-(4-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)phenyl)dodecanediamide
+(<bold>12j</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.86 (s, 1H), 9.79 (s, 1H), 8.98
+(s, 1H), 8.56 (t, <italic>J</italic> = 6.1 Hz, 1H), 7.99 (d, <italic>J</italic> = 1.0 Hz, 1H), 7.84 (d, <italic>J</italic> = 9.4 Hz, 1H),
+7.52–7.47 (m, 4H), 7.42 (d, <italic>J</italic> = 8.3 Hz, 2H),
+7.38 (d, <italic>J</italic> = 8.3 Hz, 2H), 7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.20 (d, <italic>J</italic> = 8.5 Hz, 2H), 7.17 (d, <italic>J</italic> = 7.6 Hz, 1H), 6.06 (s, 1H), 5.12 (brs, 1H), 4.54 (d, <italic>J</italic> = 9.4 Hz, 1H), 4.46–4.40 (m, 2H), 4.38–4.30
+(m, 3H), 4.22 (dd, <italic>J</italic> = 15.8, 5.5 Hz, 1H), 3.68–3.63
+(m, 6H), 3.53 (t, <italic>J</italic> = 4.9 Hz, 4H), 2.92 (t, <italic>J</italic> = 7.1 Hz, 2H), 2.44 (s, 3H), 2.34 (s, 3H), 2.29–2.22
+(m, 3H), 2.13–2.07 (m, 1H), 2.06–2.00 (m, 1H), 1.94–1.87
+(m, 1H), 1.57 (t, <italic>J</italic> = 7.2 Hz, 2H), 1.53–1.40
+(m, 2H), 1.30–1.22 (m, 12H), 0.93 (s, 9H). <sup>13</sup>C NMR
+(150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 171.47, 171.32,
+170.47, 169.09, 163.73, 163.31, 162.87, 150.82, 147.09, 140.60, 138.89,
+137.29, 136.98, 134.13, 132.31, 130.54, 129.14, 129.01, 128.44, 128.01,
+127.98, 126.79, 126.40, 122.92, 118.48, 75.03, 68.24, 65.93, 65.28,
+58.06, 55.72, 55.64, 43.59, 41.02, 37.33, 35.75, 34.59, 34.24, 33.64,
+28.33, 28.29, 28.18, 28.12, 28.08, 28.04, 25.75, 24.82, 24.53, 20.31,
+15.32. HRMS (ESI) calcd for C<sub>58</sub>H<sub>76</sub>N<sub>10</sub>O<sub>7</sub>S [M + H]<sup>+</sup> 1057.5697, found 1057.5696. HPLC
+purity 98.53%.</p></sec><sec id="sec3.2.31" disp-level="3"><label>4.1.31.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>R</italic>)-4-Hydroxy-2-(((<italic>S</italic>)-1-(4-(4-methylthiazol-5-yl)phenyl)ethyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>6</sup>-(4-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)phenyl)adipamide
+(<bold>13a</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.86 (s, 1H), 9.81 (s, 1H), 8.98
+(s, 1H), 8.37 (d, <italic>J</italic> = 7.8 Hz, 1H), 7.99 (s, 1H),
+7.81 (d, <italic>J</italic> = 9.2 Hz, 1H), 7.53–7.46 (m, 4H),
+7.43 (d, <italic>J</italic> = 8.2 Hz, 2H), 7.37 (d, <italic>J</italic> = 8.2 Hz, 2H), 7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.20 (d, <italic>J</italic> = 8.5 Hz, 2H), 7.17 (d, <italic>J</italic> = 8.0 Hz, 1H),
+6.06 (s, 1H), 5.10 (s, 1H), 4.96–4.88 (m, 1H), 4.51 (d, <italic>J</italic> = 9.3 Hz, 1H), 4.43 (t, <italic>J</italic> = 8.0 Hz, 1H),
+4.33 (t, <italic>J</italic> = 7.0 Hz, 2H), 4.28 (s, 1H), 3.69–3.64
+(m, 4H), 3.64–3.58 (m, 2H), 3.56–3.49 (m, 4H), 2.93
+(t, <italic>J</italic> = 7.0 Hz, 2H), 2.45 (s, 3H), 2.34 (s, 3H),
+2.31–2.25 (m, 3H), 2.19–2.12 (m, 1H), 2.04–1.97
+(m, 1H), 1.83–1.75 (m, 1H), 1.60–1.48 (m, 4H), 1.37
+(d, <italic>J</italic> = 7.0 Hz, 3H), 0.94 (s, 9H). <sup>13</sup>C
+NMR (150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 171.26,
+170.35, 169.99, 168.98, 163.73, 163.31, 162.87, 150.85, 147.12, 144.03,
+140.59, 137.29, 136.94, 134.13, 132.35, 130.48, 129.13, 129.06, 128.46,
+128.19, 127.98, 126.40, 125.74, 125.61, 122.92, 118.50, 75.02, 68.14,
+65.92, 65.28, 57.92, 55.78, 55.64, 47.06, 43.59, 37.08, 35.59, 34.56,
+34.13, 33.64, 25.83, 24.55, 24.32, 21.81, 20.31, 15.36. HRMS (ESI)
+calcd for C<sub>53</sub>H<sub>66</sub>N<sub>10</sub>O<sub>7</sub>S
+[M + Na]<sup>+</sup> 1009.4735, found 1009.4711. HPLC purity 97.91%.</p></sec><sec id="sec3.2.32" disp-level="3"><label>4.1.32.</label><title>N<sup>1</sup>-((<italic>S</italic>)-1-((2<italic>S</italic>,4<italic>S</italic>)-4-Hydroxy-2-((4-(4-methylthiazol-5-yl)benzyl)carbamoyl)pyrrolidin-1-yl)-3,3-dimethyl-1-oxobutan-2-yl)-N<sup>6</sup>-(4-(2-((4-(2-((E)-3-methylbenzylidene)hydrazineyl)-6-morpholinopyrimidin-2-yl)oxy)ethyl)phenyl)adipamide
+(<bold>12dN</bold>)</title><p><sup>1</sup>H NMR (600 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 10.85 (s, 1H), 9.80 (s, 1H), 8.98
+(s, 1H), 8.63 (t, <italic>J</italic> = 6.1 Hz, 1H), 7.99 (s, 1H),
+7.87 (d, <italic>J</italic> = 8.8 Hz, 1H), 7.50 (t, <italic>J</italic> = 8.2 Hz, 3H), 7.47 (s, 1H), 7.42–7.37 (m, 4H), 7.29 (t, <italic>J</italic> = 7.6 Hz, 1H), 7.20 (d, <italic>J</italic> = 8.5 Hz, 2H),
+7.17 (d, <italic>J</italic> = 7.4 Hz, 1H), 6.06 (s, 1H), 5.43 (d, <italic>J</italic> = 7.3 Hz, 1H), 4.49–4.41 (m, 2H), 4.39–4.31
+(m, 3H), 4.26 (dd, <italic>J</italic> = 15.8, 5.5 Hz, 1H), 4.23–4.18
+(m, 1H), 3.94 (dd, <italic>J</italic> = 10.0, 5.7 Hz, 1H), 3.69–3.64
+(m, 4H), 3.55–3.51 (m, 4H), 3.44 (dd, <italic>J</italic> =
+10.0, 5.3 Hz, 1H), 2.92 (t, <italic>J</italic> = 7.0 Hz, 2H), 2.44
+(s, 3H), 2.34 (s, 4H), 2.33–2.22 (m, 4H), 2.19–2.11
+(m, 1H), 1.77–1.71 (m, 1H), 1.58–1.47 (m, 4H), 0.95
+(s, 9H). <sup>13</sup>C NMR (150 MHz, DMSO-<italic>d</italic><sub>6</sub>) δ 172.96, 172.74, 171.44, 170.46, 164.85, 164.44,
+164.00, 148.22, 141.73, 139.68, 138.40, 138.04, 135.24, 133.47, 131.61,
+130.20, 129.64, 129.49, 129.24, 129.16, 129.04, 128.02, 127.92, 127.82,
+119.64, 76.14, 69.57, 67.01, 66.39, 65.40, 58.99, 57.16, 56.09, 44.69,
+42.26, 37.40, 36.70, 35.13, 35.10, 34.74, 26.86, 25.64, 25.40, 21.42,
+16.42. HRMS (ESI) calcd for C<sub>52</sub>H<sub>64</sub>N<sub>10</sub>O<sub>7</sub>S [M + Na]<sup>+</sup> 995.4578, found 995.4571. HPLC
+purity 95.44%.</p></sec></sec><sec id="sec3.3" disp-level="2"><label>4.2.</label><title>Molecular Docking</title><p>The only available
+protein structure of PIKfyve was the crystal complex of PIKfyve, <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>, and Vac14 (PDB:7K2V)
+to date. <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref> and
+Vac14 were removed before protein preparation, which was operated
+by assigning bond orders and adding hydrogens in the Protein Preparation
+Wizard section of Maestro Version 11.9 (Schrodinger, LLC, New York,
+2019). The chemical structure of apilimod was constructed and prepared
+by using the LigPrep section with the default settings and the OPLS3e
+force field. The grid box of the receptor was generated as the center
+of residue Leu119. Molecular docking was operated in extra precision
+by using the Glide section of Maestro. The final images were prepared
+by Pymol (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://pymol.org" ext-link-type="uri">http://pymol.org</ext-link>).</p></sec><sec id="sec3.4" disp-level="2"><label>4.3.</label><title>Cell Line</title><p>Human prostate cancer cell
+lines VCaP, PC3, 22RV1, and LNCaP were purchased from American Type
+Culture Collection (ATCC) and maintained under 5% CO<sub>2</sub> at
+37 °C in a medium according to ATCC’s instruction. All
+cell lines were tested negative for mycoplasma and authenticated by
+genotyping.</p></sec><sec id="sec3.5" disp-level="2"><label>4.4.</label><title>Western Blot Analysis</title><p>The whole cell
+lysate was harvested in Pierce radioimmunoprecipitation assay (RIPA)
+buffer (ThermoScientific) containing protease and phosphatase inhibitor
+cocktails. Protein concentration was measured using the detergent
+compatible (DC) protein assay (Bio-Rad). Denatured lysates were separated
+on NuPage 4–12% Bis-Tris Midi Protein gels (Novex) and transferred
+to 0.45 μm polyvinylidene difluoride membrane (Immobilon) using
+a TransBlot Turbo dry transfer machine (Bio-Rad). The membrane was
+incubated in blocking buffer (5% non-fat dry milk, Tris-buffered saline
+with 0.1% Tween-20) for 1 h at room temperature. The membrane was
+then incubated with primary antibody for 1 h at room temperature,
+followed by overnight incubation at 4 °C. Chemiluminescent detection
+using ECL Prime (Amersham) and signal were visualized by an Odyssey
+imaging system (Li-Cor). Primary antibodies were PIKfyve (R&amp;D,
+AF7885), LC3A/B (CST, 12741S), GAPDH (CST, 3683S), and vinculin (CST,
+18799S). All antibodies were used at dilutions suggested by the manufacturers.</p></sec><sec id="sec3.6" disp-level="2"><label>4.5.</label><title>TMT-Labeled Quantitative Proteomic Analysis</title><p>VCaP cells were plated at 3 × 10<sup>6</sup> cells per well
+in a 6-well plate overnight prior to treatment with DMSO or 300 nM <bold>PIK5-12d</bold> for 4 h. Whole cell lysates were collected in RIPA
+buffer (Thermo Fisher Scientific) without protease inhibitor. Total
+protein (75 μg) per condition was labeled with TMT isobaric
+Label Reagent (Thermo Fisher Scientific) according to the manufacturer’s
+protocol and subjected to 12 fractions of liquid chromatography–mass
+spectrometry (LC–MS)/MS analysis.</p></sec><sec id="sec3.7" disp-level="2"><label>4.6.</label><title>In Vivo Experiment</title><p>All in vivo experiments
+were approved by the University of Michigan Institutional Animal Care
+and Use Committee. LTL-331R tumor was kindly provided by Dr. Yuzhuo
+Wang’s group in Vancouver Prostate Centre and maintained subcutaneously
+on both sides of dorsal flanks of male CB17 severe combined immunodeficiency
+mice. <bold>PIK5-12d</bold> was freshly dissolved in the vehicle (5%
+DMSO and 95% of 40% hydroxypropyl-β-cyclodextrin) for once-daily
+IP injection. Pharmacodynamic assessment was performed by once-daily
+administration of either vehicle, 4 or 10 mg/kg <bold>PIK5-12d</bold> for 3 days, and tumor samples were collected 24 h post last dose
+on day 4 for protein and TUNEL in situ cell death assay assessment.
+Long-term tumor efficacy of the LTL-331R model was determined by once-daily
+administration of <bold>PIK5-12d</bold> at 5 days on and 2 days off
+regimen for 17 days. Tumors were measured at least twice per week
+using digital calipers following the formula (<italic>p</italic>/6)
+(<italic>L</italic> × <italic>W</italic><sup>2</sup>), where <italic>L</italic> and <italic>W</italic> are the length and width of the
+tumors, respectively.</p></sec><sec id="sec3.8" disp-level="2"><label>4.7.</label><title>TUNEL Assay</title><p>Tumor tissue was fixed
+in formalin and embedded into paraffin. Formalin-fixed, paraffin-embedded
+tissue was sectioned into 5 μm thickness and then deparaffined
+and rehydrated by xylene and ethanol gradients. TUNEL signal was stained
+using In Situ Cell Death Detection Kit TMR (Roche) according to manufacturer’s
+instruction. TUNEL signal was visualized by a Zeiss fluorescence microscope.</p></sec></sec><sec id="ack1" sec-type="ack" disp-level="1"><title>Acknowledgments</title><p>We acknowledge the financial support
+from the National
+Natural Science Foundation of China (81820108029 and 22037003), the
+Open Project of Shenzhen Bay Laboratory (SZBL2021080601004), State
+Key Laboratory of Chemical Biology, and Livzon Pharmaceutical Group
+Inc. This work was also supported by National Cancer Institute Outstanding
+Investigator Award R35 CA231996. A.M.C. is a Howard Hughes Medical
+Institute Investigator, A. Alfred Taubman Scholar, and American Cancer
+Society Professor.</p></sec><sec id="dl1" sec-type="glossary" disp-level="1"><title>Glossary</title><def-list><title>Abbreviations</title><def-item><term>AcOH</term><def><p>acetic
+acid</p></def></def-item><def-item><term>ATCC</term><def><p>American
+type culture collection</p></def></def-item><def-item><term>CH<sub>2</sub>Cl<sub>2</sub></term><def><p>dichloromethane</p></def></def-item><def-item><term>DC<sub>50</sub></term><def><p>the half-maximal
+degradation concentration</p></def></def-item><def-item><term><italic>D</italic><sub>max</sub></term><def><p>the maximal degradation rate</p></def></def-item><def-item><term>DMF</term><def><p><italic>N</italic>,<italic>N</italic>-dimethylformamide</p></def></def-item><def-item><term>DMSO</term><def><p>dimethyl sulfoxide</p></def></def-item><def-item><term>EtOH</term><def><p>ethyl alcohol</p></def></def-item><def-item><term>Et<sub>3</sub>N</term><def><p>triethylamine</p></def></def-item><def-item><term>HATU</term><def><p>2-(7-azabenzotriazol-1-yl)-<italic>N</italic>,<italic>N</italic>,<italic>N′</italic>,<italic>N′</italic>-tetramethyluronium hexafluorophosphate</p></def></def-item><def-item><term>HRMS</term><def><p>high-resolution mass</p></def></def-item><def-item><term>IP</term><def><p>intraperitoneal</p></def></def-item><def-item><term>NaH</term><def><p>sodium hydride</p></def></def-item><def-item><term>PDX</term><def><p>patient-derived
+xenograft</p></def></def-item><def-item><term>PI(3)P</term><def><p>phosphatidylinositol-3-phosphate</p></def></def-item><def-item><term>PI(3,5)P<sub>2</sub></term><def><p>phosphatidylinositol-3,5-bisphosphate</p></def></def-item><def-item><term>POI</term><def><p>protein-of-interest</p></def></def-item><def-item><term>PROTAC</term><def><p>proteolysis-targeting
+chimera</p></def></def-item><def-item><term>SAR</term><def><p>structure–activity
+relationship</p></def></def-item><def-item><term>SDR</term><def><p>structure–degradation relationship</p></def></def-item><def-item><term>TFA</term><def><p>trifluoroacetic acid</p></def></def-item><def-item><term>TLC</term><def><p>thin-layer chromatography</p></def></def-item><def-item><term>TMT</term><def><p>tandem mass tags</p></def></def-item><def-item><term>UPS</term><def><p>ubiquitin-proteasome
+system</p></def></def-item><def-item><term>VHL</term><def><p>von Hippel–Lindau</p></def></def-item></def-list></sec><sec id="notes2" disp-level="1"><title>Supporting Information Available</title><p>The Supporting Information is
+available free of charge at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/10.1021/acs.jmedchem.3c00912?goto=supporting-info" ext-link-type="uri">https://pubs.acs.org/doi/10.1021/acs.jmedchem.3c00912</ext-link>.</p><list list-type="simple" id="silist"><list-item><p><sup>1</sup>H NMR and <sup>13</sup>C NMR spectra, and
+HPLC traces for all degraders (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.jmedchem.3c00912/suppl_file/jm3c00912_si_001.pdf" ext-link-type="uri">PDF</ext-link>)</p></list-item><list-item><p>Molecular formula strings (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.jmedchem.3c00912/suppl_file/jm3c00912_si_002.csv" ext-link-type="uri">CSV</ext-link>)</p></list-item><list-item><p>Docking pose of compound <bold>1</bold> in PIKfyve (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.jmedchem.3c00912/suppl_file/jm3c00912_si_003.pdb" ext-link-type="uri">PDB</ext-link>)</p></list-item><list-item><p>The data set of TMT proteomics (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.jmedchem.3c00912/suppl_file/jm3c00912_si_004.xlsx" ext-link-type="uri">XLSX</ext-link>)</p></list-item></list></sec><sec id="notes1" disp-level="1"><title>Author Contributions</title><p><sup>◆</sup> C.L. and Y.Q. contributed equally to this work.</p></sec><sec id="notes3" disp-level="1"><p>The authors
+declare the following competing financial interest(s): A patent application
+was filed on the PIKfyve degraders described in this study in which
+A.M.C., K.D., L.C., Y.Q., and Z.W. are named as inventors. This work
+received partially financial support from Livzon Pharmaceutical Group
+Inc.</p></sec><sec id="sec51" disp-level="1"><title>Supplementary Material</title><supplementary-material id="sifile1" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jm3c00912_si_001.pdf" mimetype="application" mime-subtype="pdf"><?cloudpmc-path c559/10510382/f834834b7625/jm3c00912_si_001.pdf?><?cloudpmc-bucket app?><?size 5241779?><caption><p>jm3c00912_si_001.pdf</p></caption></media></supplementary-material><supplementary-material id="sifile2" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jm3c00912_si_002.csv" mimetype="text" mime-subtype="plain"><?cloudpmc-path c559/10510382/fa92740a4f4d/jm3c00912_si_002.csv?><?cloudpmc-bucket app?><?size 3659?><caption><p>jm3c00912_si_002.csv</p></caption></media></supplementary-material><supplementary-material id="sifile3" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jm3c00912_si_003.pdb" mimetype="text" mime-subtype="plain"><?cloudpmc-path c559/10510382/5e750be8fe26/jm3c00912_si_003.pdb?><?cloudpmc-bucket app?><?size 354215?><caption><p>jm3c00912_si_003.pdb</p></caption></media></supplementary-material><supplementary-material id="sifile4" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jm3c00912_si_004.xlsx" mimetype="application" mime-subtype="vnd.openxmlformats-officedocument.spreadsheetml.sheet"><?cloudpmc-path c559/10510382/b0e468a39532/jm3c00912_si_004.xlsx?><?cloudpmc-bucket app?><?size 222041?><caption><p>jm3c00912_si_004.xlsx</p></caption></media></supplementary-material></sec><sec id="ref-list1" sec-type="ref-list" disp-level="1"><title>References</title><sec id="ref-list1_sec2" disp-level="2"><ref-list><ref id="ref1"><mixed-citation id="cit1"><named-content content-type="citation-string">Ikonomov O. C.; Sbrissa D.; Shisheva A.
+Small molecule PIKfyve inhibitors
+as cancer therapeutics: translational promises and limitations. Toxicol. Appl. Pharmacol.
+2019, 383, 114771 10.1016/j.taap.2019.114771.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.taap.2019.114771"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31628917"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Toxicol. Appl. Pharmacol.&amp;title=Small molecule PIKfyve inhibitors as cancer therapeutics: translational promises and limitations&amp;author=O. C. Ikonomov&amp;author=D. Sbrissa&amp;author=A. Shisheva&amp;volume=383&amp;publication_year=2019&amp;pages=114771&amp;pmid=31628917&amp;doi=10.1016/j.taap.2019.114771&amp;"/></mixed-citation></ref><ref id="ref2"><mixed-citation id="cit2"><named-content content-type="citation-string">Shisheva A.
+PIKfyve: partners,
+significance, debates and paradoxes. Cell. Biol.
+Int.
+2008, 32, 591–604. 10.1016/j.cellbi.2008.01.006.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.cellbi.2008.01.006"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2491398"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18304842"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell. Biol. Int.&amp;title=PIKfyve: partners, significance, debates and paradoxes&amp;author=A. Shisheva&amp;volume=32&amp;publication_year=2008&amp;pages=591-604&amp;pmid=18304842&amp;doi=10.1016/j.cellbi.2008.01.006&amp;"/></mixed-citation></ref><ref id="ref3"><mixed-citation id="cit3"><named-content content-type="citation-string">Bissig C.; Croise P.; Heiligenstein X.; Hurbain I.; Lenk G. M.; Kaufman E.; Sannerud R.; Annaert W.; Meisler M. H.; Weisman L. S.
+The PIKfyve complex
+regulates the early melanosome
+homeostasis required for physiological amyloid formation. J. Cell Sci.
+2019, 132, jcs229500 10.1242/jcs.229500.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1242/jcs.229500"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6432708"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30709920"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Cell Sci.&amp;title=The PIKfyve complex regulates the early melanosome homeostasis required for physiological amyloid formation&amp;author=C. Bissig&amp;author=P. Croise&amp;author=X. Heiligenstein&amp;author=I. Hurbain&amp;author=G. M. Lenk&amp;volume=132&amp;publication_year=2019&amp;pages=jcs229500&amp;pmid=30709920&amp;doi=10.1242/jcs.229500&amp;"/></mixed-citation></ref><ref id="ref4"><mixed-citation id="cit4"><named-content content-type="citation-string">Bissig C.; Hurbain I.; Raposo G.; van Niel G.
+PIKfyve activity regulates
+reformation of terminal storage lysosomes from endolysosomes. Traffic
+2017, 18, 747–757. 10.1111/tra.12525.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1111/tra.12525"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28857423"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Traffic&amp;title=PIKfyve activity regulates reformation of terminal storage lysosomes from endolysosomes&amp;author=C. Bissig&amp;author=I. Hurbain&amp;author=G. Raposo&amp;author=G. van Niel&amp;volume=18&amp;publication_year=2017&amp;pages=747-757&amp;pmid=28857423&amp;doi=10.1111/tra.12525&amp;"/></mixed-citation></ref><ref id="ref5"><mixed-citation id="cit5"><named-content content-type="citation-string">Hessvik N. P.; Øverbye A.; Brech A.; Torgersen M. L.; Jakobsen I. S.; Sandvig K.; Llorente A.
+PIKfyve inhibition
+increases exosome release and induces secretory autophagy. Cell. Mol. Life Sci.
+2016, 73, 4717–4737. 10.1007/s00018-016-2309-8.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s00018-016-2309-8"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC11108566"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27438886"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell. Mol. Life Sci.&amp;title=PIKfyve inhibition increases exosome release and induces secretory autophagy&amp;author=N. P. Hessvik&amp;author=A. Øverbye&amp;author=A. Brech&amp;author=M. L. Torgersen&amp;author=I. S. Jakobsen&amp;volume=73&amp;publication_year=2016&amp;pages=4717-4737&amp;pmid=27438886&amp;doi=10.1007/s00018-016-2309-8&amp;"/></mixed-citation></ref><ref id="ref6"><mixed-citation id="cit6"><named-content content-type="citation-string">Lartigue J. D.; Polson H.; Feldman M.; Shokat K.; Tooze S. A.; Urbé S.; Clague M. J.
+PIKfyve regulation of endosome-linked
+pathways. Traffic
+2009, 10, 883–893. 10.1111/j.1600-0854.2009.00915.x.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1111/j.1600-0854.2009.00915.x"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2723830"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19582903"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Traffic&amp;title=PIKfyve regulation of endosome-linked pathways&amp;author=J. D. Lartigue&amp;author=H. Polson&amp;author=M. Feldman&amp;author=K. Shokat&amp;author=S. A. Tooze&amp;volume=10&amp;publication_year=2009&amp;pages=883-893&amp;pmid=19582903&amp;doi=10.1111/j.1600-0854.2009.00915.x&amp;"/></mixed-citation></ref><ref id="ref7"><mixed-citation id="cit7"><named-content content-type="citation-string">O’Connell C. E.; Vassilev A.
+Combined inhibition
+of p38MAPK and PIKfyve synergistically
+disrupts autophagy to selectively target cancer cells. Cancer Res.
+2021, 81, 2903–2917. 10.1158/0008-5472.CAN-20-3371.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1158/0008-5472.CAN-20-3371"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8178204"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33685990"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cancer Res.&amp;title=Combined inhibition of p38MAPK and PIKfyve synergistically disrupts autophagy to selectively target cancer cells&amp;author=C. E. O’Connell&amp;author=A. Vassilev&amp;volume=81&amp;publication_year=2021&amp;pages=2903-2917&amp;pmid=33685990&amp;doi=10.1158/0008-5472.CAN-20-3371&amp;"/></mixed-citation></ref><ref id="ref8"><mixed-citation id="cit8"><named-content content-type="citation-string">Rivero-Rios P.; Weisman L. S.
+Roles of PIKfyve
+in multiple cellular pathways. Curr. Opin. Cell
+Biol.
+2022, 76, 102086 10.1016/j.ceb.2022.102086.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.ceb.2022.102086"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC9108489"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="35584589"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Curr. Opin. Cell Biol.&amp;title=Roles of PIKfyve in multiple cellular pathways&amp;author=P. Rivero-Rios&amp;author=L. S. Weisman&amp;volume=76&amp;publication_year=2022&amp;pages=102086&amp;pmid=35584589&amp;doi=10.1016/j.ceb.2022.102086&amp;"/></mixed-citation></ref><ref id="ref9"><mixed-citation id="cit9"><named-content content-type="citation-string">Oppelt A.; Haugsten E. M.; Zech T.; Håvard E. D.; Jørgen W.
+PIKfyve, MTMR3 and their product
+PtdIns5P regulate
+cancer cell migration and invasion through activation of Rac1. Biochem. J.
+2014, 461, 383–390. 10.1042/BJ20140132.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1042/BJ20140132"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24840251"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biochem. J.&amp;title=PIKfyve, MTMR3 and their product PtdIns5P regulate cancer cell migration and invasion through activation of Rac1&amp;author=A. Oppelt&amp;author=E. M. Haugsten&amp;author=T. Zech&amp;author=E. D. Håvard&amp;author=W. Jørgen&amp;volume=461&amp;publication_year=2014&amp;pages=383-390&amp;pmid=24840251&amp;doi=10.1042/BJ20140132&amp;"/></mixed-citation></ref><ref id="ref10"><mixed-citation id="cit10"><named-content content-type="citation-string">Ikonomov O. C.; Filios C.; Sbrissa D.; Chen X.; Shisheva A.
+The PIKfyve–ArPIKfyve–Sac3
+triad in human breast cancer: functional link between elevated Sac3
+phosphatase and enhanced proliferation of triple negative cell lines. Biochem. Biophys. Res. Commun.
+2013, 440, 342–347. 10.1016/j.bbrc.2013.09.080.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.bbrc.2013.09.080"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3910533"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24070605"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biochem. Biophys. Res. Commun.&amp;title=The PIKfyve–ArPIKfyve–Sac3 triad in human breast cancer: functional link between elevated Sac3 phosphatase and enhanced proliferation of triple negative cell lines&amp;author=O. C. Ikonomov&amp;author=C. Filios&amp;author=D. Sbrissa&amp;author=X. Chen&amp;author=A. Shisheva&amp;volume=440&amp;publication_year=2013&amp;pages=342-347&amp;pmid=24070605&amp;doi=10.1016/j.bbrc.2013.09.080&amp;"/></mixed-citation></ref><ref id="ref11"><mixed-citation id="cit11"><named-content content-type="citation-string">Gayle S.; Landrette S.; Beeharry N.; Conrad C.; Hernandez M.; Beckett P.; Ferguson S. M.; Mandelkern T.; Zheng M.; Xu T.; Rothberg J.; Lichenstein H.
+Identification
+of apilimod as a first-in-class PIKfyve kinase inhibitor for treatment
+of B-cell non-hodgkin lymphoma. Blood
+2017, 129, 1768–1778. 10.1182/blood-2016-09-736892.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1182/blood-2016-09-736892"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5766845"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28104689"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Blood&amp;title=Identification of apilimod as a first-in-class PIKfyve kinase inhibitor for treatment of B-cell non-hodgkin lymphoma&amp;author=S. Gayle&amp;author=S. Landrette&amp;author=N. Beeharry&amp;author=C. Conrad&amp;author=M. Hernandez&amp;volume=129&amp;publication_year=2017&amp;pages=1768-1778&amp;pmid=28104689&amp;doi=10.1182/blood-2016-09-736892&amp;"/></mixed-citation></ref><ref id="ref12"><mixed-citation id="cit12"><named-content content-type="citation-string">Qiao Y.; Choi J. E.; Tien J. C.; Simko S. A.; Rajendiran T.; Vo J. N.; Delekta A. D.; Wang L.; Xiao L.; Hodge N. B.; Desai P.; Mendoza S.; Juckette K.; Xu A.; Soni T.; Su F.; Wang R.; Cao X.; Yu J.; Kryczek I.; Wang X.-M.; Wang X.; Siddiqui J.; Wang Z.; Bernard A.; Fernandez-Salas E.; Navone N. M.; Ellison S. J.; Ding K.; Eskelinen E.-L.; Heath E. I.; Klionsky D. J.; Zou W.; Chinnaiyan A. M.
+Autophagy
+inhibition by targeting PIKfyve potentiates response to immune checkpoint
+blockade in prostate cancer. Nat. Cancer
+2021, 2, 978–993. 10.1038/s43018-021-00237-1.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s43018-021-00237-1"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8562569"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34738088"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Cancer&amp;title=Autophagy inhibition by targeting PIKfyve potentiates response to immune checkpoint blockade in prostate cancer&amp;author=Y. Qiao&amp;author=J. E. Choi&amp;author=J. C. Tien&amp;author=S. A. Simko&amp;author=T. Rajendiran&amp;volume=2&amp;publication_year=2021&amp;pages=978-993&amp;pmid=34738088&amp;doi=10.1038/s43018-021-00237-1&amp;"/></mixed-citation></ref><ref id="ref13"><mixed-citation id="cit13"><named-content content-type="citation-string">Jefferies H. B. J.; Cooke F. T.; Jat P.; Boucheron C.; Koizumi T.; Hayakawa M.; Kaizawa H.; Ohishi T.; Workman P.; Waterfield M. D.; Parker P. J.
+A selective PIKfyve
+inhibitor blocks PtdIns(3,5)P2 production and disrupts endomembrane
+transport and retroviral budding. EMBO Rep.
+2008, 9, 164–170. 10.1038/sj.embor.7401155.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/sj.embor.7401155"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC2246419"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18188180"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=EMBO Rep.&amp;title=A selective PIKfyve inhibitor blocks PtdIns(3,5)P2 production and disrupts endomembrane transport and retroviral budding&amp;author=H. B. J. Jefferies&amp;author=F. T. Cooke&amp;author=P. Jat&amp;author=C. Boucheron&amp;author=T. Koizumi&amp;volume=9&amp;publication_year=2008&amp;pages=164-170&amp;pmid=18188180&amp;doi=10.1038/sj.embor.7401155&amp;"/></mixed-citation></ref><ref id="ref14"><mixed-citation id="cit14"><named-content content-type="citation-string">Ikonomov O. C.; Sbrissa D.; Shisheva A.
+YM201636, an inhibitor
+of retroviral
+budding and PIKfyve-catalyzed PtdIns(3,5)P2 synthesis, halts glucose
+entry by insulin in adipocytes. Biochem. Biophys.
+Res. Commun.
+2009, 382, 566–570. 10.1016/j.bbrc.2009.03.063.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.bbrc.2009.03.063"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3910513"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19289105"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Biochem. Biophys. Res. Commun.&amp;title=YM201636, an inhibitor of retroviral budding and PIKfyve-catalyzed PtdIns(3,5)P2 synthesis, halts glucose entry by insulin in adipocytes&amp;author=O. C. Ikonomov&amp;author=D. Sbrissa&amp;author=A. Shisheva&amp;volume=382&amp;publication_year=2009&amp;pages=566-570&amp;pmid=19289105&amp;doi=10.1016/j.bbrc.2009.03.063&amp;"/></mixed-citation></ref><ref id="ref15"><mixed-citation id="cit15"><named-content content-type="citation-string">Martin S.; Harper C. B.; May L. M.; Coulson E. J.; Osborne S. L.
+Inhibition
+of PIKfyve by YM-201636 dysregulates autophagy and leads to apoptosis-independent
+neuronal cell death. PLoS One
+2013, 8, e60152 10.1371/journal.pone.0060152.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1371/journal.pone.0060152"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC3609765"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23544129"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=PLoS One&amp;title=Inhibition of PIKfyve by YM-201636 dysregulates autophagy and leads to apoptosis-independent neuronal cell death&amp;author=S. Martin&amp;author=C. B. Harper&amp;author=L. M. May&amp;author=E. J. Coulson&amp;author=S. L. Osborne&amp;volume=8&amp;publication_year=2013&amp;pages=e60152&amp;pmid=23544129&amp;doi=10.1371/journal.pone.0060152&amp;"/></mixed-citation></ref><ref id="ref16"><mixed-citation id="cit16"><named-content content-type="citation-string">Krausz S.; Boumans M. J. H.; Gerlag D. M.; Lufkin J.; Kuijk A. W. R.; Bakker A.; Boer M.; Lodde B. M.; Reedquist K. A.; Jacobson E. W.; Mera M. O.; Tak P. P.
+A phase
+IIa, randomized,
+double-blind, placebo-controlled trial of apilimod mesylate, an interleukin-12/interleukin-23
+inhibitor, in patients with rheumatoid arthritis. Arthritis Rheum.
+2012, 64, 1750–1755. 10.1002/art.34339.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/art.34339"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="22170479"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Arthritis Rheum.&amp;title=A phase IIa, randomized, double-blind, placebo-controlled trial of apilimod mesylate, an interleukin-12/interleukin-23 inhibitor, in patients with rheumatoid arthritis&amp;author=S. Krausz&amp;author=M. J. H. Boumans&amp;author=D. M. Gerlag&amp;author=J. Lufkin&amp;author=A. W. R. Kuijk&amp;volume=64&amp;publication_year=2012&amp;pages=1750-1755&amp;pmid=22170479&amp;doi=10.1002/art.34339&amp;"/></mixed-citation></ref><ref id="ref17"><mixed-citation id="cit17"><named-content content-type="citation-string">Sbrissa D.; Naisan G.; Ikonomov O.; Shisheva A.
+Apilimod, a candidate
+anticancer therapeutic, arrests not only PtdIns(3,5)P2 but also PtdIns5P
+synthesis by PIKfyve and induces bafilomycin A1-reversible aberrant
+endomembrane dilation. PLoS One
+2018, 13, e0204532 10.1371/journal.pone.0204532.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1371/journal.pone.0204532"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6150535"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30240452"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=PLoS One&amp;title=Apilimod, a candidate anticancer therapeutic, arrests not only PtdIns(3,5)P2 but also PtdIns5P synthesis by PIKfyve and induces bafilomycin A1-reversible aberrant endomembrane dilation&amp;author=D. Sbrissa&amp;author=G. Naisan&amp;author=O. Ikonomov&amp;author=A. Shisheva&amp;volume=13&amp;publication_year=2018&amp;pages=e0204532&amp;pmid=30240452&amp;doi=10.1371/journal.pone.0204532&amp;"/></mixed-citation></ref><ref id="ref18"><mixed-citation id="cit18"><named-content content-type="citation-string">Wada Y.; Lu R.; Zhou D.; Chu J.; Przewloka T.; Zhang S.; Li L.; Wu Y.; Qin J.; Balasubramanyam V.; Barsoum J.; Ono M.
+Selective
+abrogation
+of Th1 response by STA-5326, a potent IL-12/IL-23 inhibitor. Blood
+2007, 109, 1156–1164. 10.1182/blood-2006-04-019398.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1182/blood-2006-04-019398"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17053051"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Blood&amp;title=Selective abrogation of Th1 response by STA-5326, a potent IL-12/IL-23 inhibitor&amp;author=Y. Wada&amp;author=R. Lu&amp;author=D. Zhou&amp;author=J. Chu&amp;author=T. Przewloka&amp;volume=109&amp;publication_year=2007&amp;pages=1156-1164&amp;pmid=17053051&amp;doi=10.1182/blood-2006-04-019398&amp;"/></mixed-citation></ref><ref id="ref19"><mixed-citation id="cit19"><named-content content-type="citation-string">Baranov M. V.; Bianchi F.; Bogaart G. V. D.
+The
+PIKfyve inhibitor apilimod: a
+double-edged sword against COVID-19. Cell
+2021, 10, 30. 10.3390/cells10010030.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3390/cells10010030"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7824419"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="33375410"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell&amp;title=The PIKfyve inhibitor apilimod: a double-edged sword against COVID-19&amp;author=M. V. Baranov&amp;author=F. Bianchi&amp;author=G. V. D. Bogaart&amp;volume=10&amp;publication_year=2021&amp;pages=30&amp;pmid=33375410&amp;doi=10.3390/cells10010030&amp;"/></mixed-citation></ref><ref id="ref20"><mixed-citation id="cit20"><named-content content-type="citation-string">Cromm P. M.; Crews C. M.
+Targeted protein degradation: from chemical biology
+to drug discovery. Cell Chem. Biol.
+2017, 24, 1181–1190. 10.1016/j.chembiol.2017.05.024.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.chembiol.2017.05.024"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5610075"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28648379"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell Chem. Biol.&amp;title=Targeted protein degradation: from chemical biology to drug discovery&amp;author=P. M. Cromm&amp;author=C. M. Crews&amp;volume=24&amp;publication_year=2017&amp;pages=1181-1190&amp;pmid=28648379&amp;doi=10.1016/j.chembiol.2017.05.024&amp;"/></mixed-citation></ref><ref id="ref21"><mixed-citation id="cit21"><named-content content-type="citation-string">Wang Z.; Huang W.; Zhou K.; Ren X.; Ding K.
+Targeting
+the non-catalytic functions: a new paradigm for kinase drug discovery?. J. Med. Chem.
+2022, 65, 1735–1748. 10.1021/acs.jmedchem.1c01978.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.jmedchem.1c01978"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="35000385"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Med. Chem.&amp;title=Targeting the non-catalytic functions: a new paradigm for kinase drug discovery?&amp;author=Z. Wang&amp;author=W. Huang&amp;author=K. Zhou&amp;author=X. Ren&amp;author=K. Ding&amp;volume=65&amp;publication_year=2022&amp;pages=1735-1748&amp;pmid=35000385&amp;doi=10.1021/acs.jmedchem.1c01978&amp;"/></mixed-citation></ref><ref id="ref22"><mixed-citation id="cit22"><named-content content-type="citation-string">Cai X.; Xu Y.; Cheung A. K.; Tomlinson R. C.; Alcázar-Román A.; Murphy L.; Billich A.; Zhang B.; Feng Y.; Klumpp M.; Rondeau J. M.; Fazal A. N.; Wilson C. J.; Myer V.; Joberty G.; Bouwmeester T.; Labow M. A.; Finan P. M.; Porter J. A.; Ploegh H. L.; Baird D.; De Camilli P.; Tallarico J. A.; Huang Q.
+PIKfyve, a class III PI kinase, is the target of the small molecular
+IL-12/IL-23 inhibitor apilimod and a player in Toll-like receptor
+signaling. Chem. Biol.
+2013, 20, 912–921. 10.1016/j.chembiol.2013.05.010.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.chembiol.2013.05.010"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4878021"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23890009"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Biol.&amp;title=PIKfyve, a class III PI kinase, is the target of the small molecular IL-12/IL-23 inhibitor apilimod and a player in Toll-like receptor signaling&amp;author=X. Cai&amp;author=Y. Xu&amp;author=A. K. Cheung&amp;author=R. C. Tomlinson&amp;author=A. Alcázar-Román&amp;volume=20&amp;publication_year=2013&amp;pages=912-921&amp;pmid=23890009&amp;doi=10.1016/j.chembiol.2013.05.010&amp;"/></mixed-citation></ref><ref id="ref23"><mixed-citation id="cit23"><named-content content-type="citation-string">Casement R.; Bond A.; Craigon C.; Ciulli A.. Mechanistic
+and structural
+features of PROTAC ternary complexes. In Targeted
+protein degradation: methods and protocols; Springer US, 2021; pp 79–113.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/978-1-0716-1665-9_5"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34432240"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="title=Targeted protein degradation: methods and protocols&amp;publication_year=2021&amp;"/></mixed-citation></ref><ref id="ref24"><mixed-citation id="cit24"><named-content content-type="citation-string">Zhou Z.; Zhou G.; Zhou C.; Fan Z.; Cui R.; Li Y.; Li R.; Gu Y.; Li H.; Ge Z.; Cai X.; Jiang B.; Wang D.; Zheng M.; Xu T.; Zhang S.
+Discovery of a potent, cooperative, and selective SOS1 PROTAC ZZ151
+with in vivo antitumor efficacy in KRAS-mutant cancers. J. Med. Chem.
+2023, 66, 4197–4214. 10.1021/acs.jmedchem.3c00075.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.jmedchem.3c00075"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36897932"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Med. Chem.&amp;title=Discovery of a potent, cooperative, and selective SOS1 PROTAC ZZ151 with in vivo antitumor efficacy in KRAS-mutant cancers&amp;author=Z. Zhou&amp;author=G. Zhou&amp;author=C. Zhou&amp;author=Z. Fan&amp;author=R. Cui&amp;volume=66&amp;publication_year=2023&amp;pages=4197-4214&amp;pmid=36897932&amp;doi=10.1021/acs.jmedchem.3c00075&amp;"/></mixed-citation></ref><ref id="ref25"><mixed-citation id="cit25"><named-content content-type="citation-string">Soares P.; Gadd M. S.; Frost J.; Galdeano C.; Ellis L.; Epemolu O.; Rocha S.; Read K. D.; Ciulli A.
+Group-based
+optimization of potent and cell-active inhibitors of the von Hippel–Lindau
+(VHL) E3 ubiquitin ligase: structure–activity relationships
+leading to the chemical probe (2S,4R)-1-((S)-2-(1-cyanocyclopropanecarboxamido)-3,3-dimethylbutanoyl)-4-hydroxy-N-(4-(4-methylthiazol-5-yl)benzyl)pyrrolidine-2-carboxamide
+(VH298). J. Med. Chem.
+2018, 61, 599–618. 10.1021/acs.jmedchem.7b00675.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.jmedchem.7b00675"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5788404"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="28853884"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Med. Chem.&amp;title=Group-based optimization of potent and cell-active inhibitors of the von Hippel–Lindau (VHL) E3 ubiquitin ligase: structure–activity relationships leading to the chemical probe (2S,4R)-1-((S)-2-(1-cyanocyclopropanecarboxamido)-3,3-dimethylbutanoyl)-4-hydroxy-N-(4-(4-methylthiazol-5-yl)benzyl)pyrrolidine-2-carboxamide (VH298)&amp;author=P. Soares&amp;author=M. S. Gadd&amp;author=J. Frost&amp;author=C. Galdeano&amp;author=L. Ellis&amp;volume=61&amp;publication_year=2018&amp;pages=599-618&amp;pmid=28853884&amp;doi=10.1021/acs.jmedchem.7b00675&amp;"/></mixed-citation></ref><ref id="ref26"><mixed-citation id="cit26"><named-content content-type="citation-string">Xiao L.; Parolia A.; Qiao Y.; Bawa P.; Eyunni S.; Mannan R.; Carson S. E.; Chang Y.; Wang X.; Zhang Y.; Vo J. N.; Kregel S.; Simko S. A.; Delekta A. D.; Jaber M.; Zheng H.; Apel I. J.; McMurry L.; Su F.; Wang R.; Zelenka-Wang S.; Sasmal S.; Khare L.; Mukherjee S.; Abbineni C.; Aithal K.; Bhakta M. S.; Ghurye J.; Cao X.; Navone N. M.; Nesvizhskii A. I.; Mehra R.; Vaishampayan U.; Blanchette M.; Wang Y.; Samajdar S.; Ramachandra M.; Chinnaiyan A. M.
+Targeting SWI/SNF ATPases in enhancer-addicted prostate
+cancer. Nature
+2022, 601, 434–439. 10.1038/s41586-021-04246-z.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41586-021-04246-z"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC8770127"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34937944"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Targeting SWI/SNF ATPases in enhancer-addicted prostate cancer&amp;author=L. Xiao&amp;author=A. Parolia&amp;author=Y. Qiao&amp;author=P. Bawa&amp;author=S. Eyunni&amp;volume=601&amp;publication_year=2022&amp;pages=434-439&amp;pmid=34937944&amp;doi=10.1038/s41586-021-04246-z&amp;"/></mixed-citation></ref><ref id="ref27"><mixed-citation id="cit27"><named-content content-type="citation-string">Burslem G. M.; Crews C. M.
+Proteolysis-targeting chimeras as
+therapeutics and
+tools for biological discovery. Cell
+2020, 181, 102–114. 10.1016/j.cell.2019.11.031.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.cell.2019.11.031"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7319047"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31955850"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Cell&amp;title=Proteolysis-targeting chimeras as therapeutics and tools for biological discovery&amp;author=G. M. Burslem&amp;author=C. M. Crews&amp;volume=181&amp;publication_year=2020&amp;pages=102-114&amp;pmid=31955850&amp;doi=10.1016/j.cell.2019.11.031&amp;"/></mixed-citation></ref></ref-list></sec></sec><sec id="_ad93_" xml:lang="en" sec-type="associated-data" disp-level="1"><title>Associated Data</title><sec id="_adsm93_" xml:lang="en" sec-type="supplementary-materials" disp-level="2"><title>Supplementary Materials</title><supplementary-material id="db_ds_supplementary-material1_reqid_" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jm3c00912_si_001.pdf" mimetype="application" mime-subtype="pdf"><?cloudpmc-path c559/10510382/f834834b7625/jm3c00912_si_001.pdf?><?cloudpmc-bucket app?><?size 5241779?><caption><p>jm3c00912_si_001.pdf</p></caption></media></supplementary-material><supplementary-material id="db_ds_supplementary-material2_reqid_" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jm3c00912_si_002.csv" mimetype="text" mime-subtype="plain"><?cloudpmc-path c559/10510382/fa92740a4f4d/jm3c00912_si_002.csv?><?cloudpmc-bucket app?><?size 3659?><caption><p>jm3c00912_si_002.csv</p></caption></media></supplementary-material><supplementary-material id="db_ds_supplementary-material3_reqid_" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jm3c00912_si_003.pdb" mimetype="text" mime-subtype="plain"><?cloudpmc-path c559/10510382/5e750be8fe26/jm3c00912_si_003.pdb?><?cloudpmc-bucket app?><?size 354215?><caption><p>jm3c00912_si_003.pdb</p></caption></media></supplementary-material><supplementary-material id="db_ds_supplementary-material4_reqid_" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="jm3c00912_si_004.xlsx" mimetype="application" mime-subtype="vnd.openxmlformats-officedocument.spreadsheetml.sheet"><?cloudpmc-path c559/10510382/b0e468a39532/jm3c00912_si_004.xlsx?><?cloudpmc-bucket app?><?size 222041?><caption><p>jm3c00912_si_004.xlsx</p></caption></media></supplementary-material></sec></sec></body></article>

@@ -1,0 +1,45 @@
+{
+  "description": "EGFR-e19d target sequence correction for the 26 internally annotated deletion records. Molecular inputs, labels, target categories and splits unchanged.",
+  "deletion": "UniProt P00533 residues 746-750 (E746_A750del)",
+  "sources": [
+    {
+      "name": "HCC827",
+      "url": "https://www.cellosaurus.org/CVCL_2063.txt"
+    },
+    {
+      "name": "PC9",
+      "url": "https://www.cellosaurus.org/CVCL_B260.txt"
+    }
+  ],
+  "affected_recovered_indices": [
+    "760",
+    "761",
+    "762",
+    "763",
+    "764",
+    "765",
+    "767",
+    "768",
+    "769",
+    "770",
+    "2220",
+    "2223",
+    "2226",
+    "2229",
+    "2232",
+    "2235",
+    "2238",
+    "2240",
+    "2242",
+    "2244",
+    "2426",
+    "2428",
+    "2430",
+    "2432",
+    "2434",
+    "2436"
+  ],
+  "input_patch_file": "data/provenance/input_changes.json",
+  "embedding_check": "independently regenerated ESM2 representation matches existing external Del19 cached vector exactly",
+  "training_scope": "30 DL fits; common375 and ML inputs unchanged"
+}

@@ -1,0 +1,20 @@
+sample_id,compound,saved_label,primary_target,primary_e3,primary_cell,saved_cell,time_hours,shared_screen_doses_uM,primary_panel,source_activity_description,saved_label_agrees_with_qualitative_description,saved_dc50,saved_dmax,primary_binary_threshold_certified
+rp_union_853,13,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,no obvious degradation,True,,,False
+rp_union_857,14,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,no obvious degradation,True,,,False
+rp_union_863,15,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,no obvious degradation,True,,,False
+rp_union_866,16,1,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,degradation described at10uM,True,,,False
+rp_union_870,17,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,degradation described at10uM,False,,,False
+rp_union_873,18,1,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,degradation described at10uM,True,,,False
+rp_union_880,19,1,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,degradation described at10uM,True,,,False
+rp_union_885,20,1,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,degradation described at10uM,True,,,False
+rp_union_888,21,1,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,degradation described at10uM,True,,,False
+rp_union_893,23,1,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,degradation described at10uM,True,,,False
+rp_union_967,25,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,not among the effective PEG compounds described,True,,,False
+rp_union_973,27,1,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,not among the effective PEG compounds described,False,,,False
+rp_union_980,29,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,not among the effective PEG compounds described,True,,,False
+rp_union_989,30,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,not among the effective PEG compounds described,True,,,False
+rp_union_995,32,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,not among the effective PEG compounds described,True,,,False
+rp_union_1014,24,1,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,degradation described at10uM,True,,,False
+rp_union_1033,26,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,not among the effective PEG compounds described,True,,,False
+rp_union_1045,28,1,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,not among the effective PEG compounds described,False,,,False
+rp_union_1060,31,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,not among the effective PEG compounds described,True,,,False

@@ -1,0 +1,13 @@
+{
+  "author_external_rows": 3318,
+  "historical_exclusion_pool_rows": 3363,
+  "union_rows": 1393,
+  "all_cells_match_archived_union": true,
+  "source_counts": {
+    "unseen_protac": 609,
+    "unseen_poi": 412,
+    "unseen_pair": 309,
+    "unseen_both": 63
+  },
+  "algorithm": "Largest fragment, uncharge, non-isomeric canonical parent; exclude historical pool; sort parent/unseen_type; retain first per parent."
+}

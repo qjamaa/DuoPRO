@@ -1,0 +1,107 @@
+{
+  "common_records": 1797,
+  "fixed_test_records": 375,
+  "component_repairs_per_partition": [
+    {
+      "seed": 2025,
+      "train": 64,
+      "validation": 13,
+      "test": 20
+    },
+    {
+      "seed": 2026,
+      "train": 74,
+      "validation": 3,
+      "test": 20
+    },
+    {
+      "seed": 2027,
+      "train": 69,
+      "validation": 8,
+      "test": 20
+    }
+  ],
+  "methods": [
+    {
+      "method": "DeepPROTACs",
+      "repository": "https://github.com/Fenglei104/DeepPROTACs",
+      "inputs": [
+        "Original ligand MOL2 atom and bond types",
+        "PROTAC-8K mapped target and E3 pocket graphs",
+        "Linker canonical SMILES tokens"
+      ],
+      "local_changes": [
+        "Fixed common partitions and real study labels",
+        "Batch size 1",
+        "Validation AUROC checkpoint selection",
+        "Missing linker encoded as [0]",
+        "Cached pocket atoms mapped to author element vocabulary"
+      ],
+      "component_repair": "Ligand graph inputs come from original MOL2 files, not the component SMILES corrected in DuoPRO."
+    },
+    {
+      "method": "PROTAC-STAN",
+      "repository": "https://github.com/PROTACs/PROTAC-STAN",
+      "inputs": [
+        "Complete molecule graph",
+        "Author cached ESM-S protein vectors selected by identifier",
+        "Nine molecular descriptors"
+      ],
+      "local_changes": [
+        "Fixed common partitions",
+        "Training-only descriptor standardization",
+        "RDKit MolLogP replaces PubChem XLogP3",
+        "Validation-loss early stopping"
+      ],
+      "component_repair": "Does not read the corrected component SMILES."
+    },
+    {
+      "method": "RP-PROTAC",
+      "repository": "https://github.com/GIST-CSBL/RP-PROTAC",
+      "inputs": [
+        "Corrected ligand and linker SMILES through LEMON",
+        "Target and E3 sequences through ESM2-650M"
+      ],
+      "local_changes": [
+        "Four attention heads",
+        "Microbatch 8, gradient accumulation 8",
+        "Training-only positive weight",
+        "fair-esm backend and author 1022-token limit",
+        "30 stochastic inference passes, mean probability"
+      ],
+      "component_repair": "Corrected components used for training and reported predictions."
+    },
+    {
+      "method": "SE3-PROTACs",
+      "repository": "https://github.com/drugparadigm/SE3-protacs",
+      "inputs": [
+        "Corrected ligand and linker conformers",
+        "Full target and E3 residue embeddings from ESM2-8M"
+      ],
+      "local_changes": [
+        "RDKit ETKDGv3 with seed 20260920 and UFF replaces OpenBabel conformers",
+        "Microbatch 1, gradient accumulation 16",
+        "Algebraically equivalent memory-bounded attention evaluation",
+        "Fixed common partitions and validation-AUROC checkpoint selection"
+      ],
+      "component_repair": "Retrained all three seeds using corrected components.",
+      "source_file": "baselines/upstream/se3/model.py"
+    },
+    {
+      "method": "DegradeMaster (supervised)",
+      "repository": "https://github.com/ABILiLab/DegradeMaster",
+      "inputs": [
+        "Mapped complete-molecule graph",
+        "Mapped target and E3 pocket graphs",
+        "Zero-filled inactive auxiliary features"
+      ],
+      "local_changes": [
+        "Supervised loss on study labels",
+        "Fixed common partitions",
+        "Validation-AUROC checkpoint selection"
+      ],
+      "component_repair": "Does not read the corrected component SMILES.",
+      "source_file": "baselines/upstream/degrademaster/model.py"
+    }
+  ]
+}

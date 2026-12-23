@@ -1,22 +1,8 @@
 from __future__ import annotations
 
-
-
-import hashlib
-
-
-
-
-
 import numpy as np
-
-
 import torch
-
 import torch.nn.functional as F
-
-
-
 from sklearn.metrics import (
     accuracy_score,
     f1_score,
@@ -25,23 +11,10 @@ from sklearn.metrics import (
     roc_auc_score,
     roc_curve,
 )
-
-
-
 from torch.utils.data import DataLoader
 
-from graph_model import ComponentDMPNNESM2Classifier, move_component_batch
+from graph_model import DuoPROModel, move_batch
 
-
-def state_dict_sha256(state_dict: dict[str, torch.Tensor]) -> str:
-    digest = hashlib.sha256()
-    for name in sorted(state_dict):
-        tensor = state_dict[name].detach().cpu().contiguous()
-        digest.update(name.encode("utf-8"))
-        digest.update(str(tensor.dtype).encode("ascii"))
-        digest.update(np.asarray(tensor.shape, dtype=np.int64).tobytes())
-        digest.update(tensor.numpy().tobytes())
-    return digest.hexdigest()
 
 def metric_values(labels: list[int], probabilities: list[float]) -> dict[str, object]:
     predictions = [int(value >= 0.5) for value in probabilities]
@@ -56,8 +29,9 @@ def metric_values(labels: list[int], probabilities: list[float]) -> dict[str, ob
         "tpr": tpr.tolist(),
     }
 
+
 def evaluate(
-    model: ComponentDMPNNESM2Classifier,
+    model: DuoPROModel,
     loader: DataLoader,
     device: torch.device,
 ) -> tuple[dict[str, object], list[dict[str, object]]]:
@@ -66,7 +40,7 @@ def evaluate(
     labels: list[int] = []
     probabilities: list[float] = []
     for raw_batch in loader:
-        batch = move_component_batch(raw_batch, device)
+        batch = move_batch(raw_batch, device)
         logits = model(batch)
         batch_probabilities = torch.sigmoid(logits).detach().cpu().tolist()
         indexes.extend(raw_batch["recovered_index"].tolist())
@@ -87,23 +61,24 @@ def evaluate(
     ]
     return metrics, rows
 
+
 def train_epoch(
-    model: ComponentDMPNNESM2Classifier,
+    model: DuoPROModel,
     loader: DataLoader,
     optimizer: torch.optim.Optimizer,
     device: torch.device,
-    positive_class_weight: torch.Tensor | None,
+    pos_weight: torch.Tensor | None,
 ) -> float:
     model.train()
     total_loss = 0.0
     for raw_batch in loader:
-        batch = move_component_batch(raw_batch, device)
+        batch = move_batch(raw_batch, device)
         optimizer.zero_grad(set_to_none=True)
         logits = model(batch)
         loss = F.binary_cross_entropy_with_logits(
             logits,
             batch["label"],
-            pos_weight=positive_class_weight,
+            pos_weight=pos_weight,
         )
         loss.backward()
         torch.nn.utils.clip_grad_norm_(model.parameters(), max_norm=5.0)

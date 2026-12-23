@@ -1,0 +1,8 @@
+{
+  "lemon_100_a1.0_b1.0.pt": {
+    "url": "https://raw.githubusercontent.com/GIST-CSBL/RP-PROTAC/main/weights/pretrained_modules/lemon_100_a1.0_b1.0.pt"
+  },
+  "esm2_t33_650M_UR50D.pt": {
+    "url": "https://dl.fbaipublicfiles.com/fair-esm/models/esm2_t33_650M_UR50D.pt"
+  }
+}

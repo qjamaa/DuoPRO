@@ -1,0 +1,25 @@
+{
+  "run_name": "lgbm_no_tfidf_2025",
+  "algorithm": "lgbm",
+  "feature_set": "no_tfidf",
+  "seed": 2025,
+  "split": "paper",
+  "features": {
+    "tfidf": false,
+    "descriptors": true,
+    "categories": true,
+    "tfidf_vocabulary_size": 0
+  },
+  "test_metrics": {
+    "accuracy": 0.8042328042328042,
+    "log_loss": 0.46018457184534917,
+    "precision": 0.7514450867052023,
+    "recall": 0.6565656565656566,
+    "f1": 0.7008086253369272,
+    "auc": 0.8458295694068052
+  },
+  "artifacts": {
+    "model": "model.joblib",
+    "predictions": "test_predictions.csv"
+  }
+}

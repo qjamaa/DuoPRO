@@ -1,0 +1,7 @@
+{
+  "cohort": "main",
+  "mode": "full_graph_only",
+  "balance": "normal",
+  "seed": 2026,
+  "training_seed": 2026
+}

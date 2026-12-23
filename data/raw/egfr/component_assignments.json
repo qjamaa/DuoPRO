@@ -1,0 +1,642 @@
+[
+  {
+    "recovered_index": 21,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_557",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 22,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CC=O",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC(N)=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_557",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 23,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCC=O",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC(N)=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_545",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 24,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCCC=O",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC(N)=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_543",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 25,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCCCC=O",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC(N)=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_541",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 26,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCCCCC=O",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC(N)=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_539",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 27,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCCCCCC=O",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC(N)=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_537",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 28,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCCCCCCC=O",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC(N)=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_534",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 29,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCCCCCCCC=O",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC(N)=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_532",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 30,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCCCCCCCCC=O",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC(N)=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_530",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 31,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCCCCCCCCCC=O",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC(N)=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_528",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 32,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "O=CC1CCN(C2CCNCC2)CC1",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_526",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 33,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_556",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 34,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CC=O",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_556",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 35,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCC=O",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_544",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 36,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCCC=O",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_542",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 37,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCCCC=O",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_540",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 38,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCCCCC=O",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_538",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 39,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCCCCCC=O",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_536",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 40,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCCCCCCC=O",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_533",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 41,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCCCCCCCC=O",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_531",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 42,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCCCCCCCCC=O",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_529",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 43,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCCCCCCCCCC=O",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_527",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 44,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "O=CC1CCN(C2CCNCC2)CC1",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_525",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 45,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCOCC=O",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC(N)=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_559",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 46,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCOCCC=O",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC(N)=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_547",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 47,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCOCCOCC=O",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC(N)=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_561",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 48,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCOCCOCCC=O",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC(N)=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_549",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 49,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCOCCOCCOCC=O",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC(N)=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_563",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 50,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCOCCOCCOCCC=O",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC(N)=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_551",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 51,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCOCCOCCOCCOCCC=O",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC(N)=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_553",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 52,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCOCCOCCOCCOCCOCCC=O",
+    "e3_ligand": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC(N)=O)c2ccc(-c3scnc3C)cc2)C(C)C)on1",
+    "sample_id": "rp_union_555",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 53,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCOCC=O",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_558",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 54,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCOCCC=O",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_546",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 55,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCOCCOCC=O",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_560",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 56,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCOCCOCCC=O",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_548",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 57,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCOCCOCCOCC=O",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_562",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 58,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCOCCOCCOCCC=O",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_550",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 59,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCOCCOCCOCCOCCC=O",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_552",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 60,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCOCCOCCOCCOCCOCCC=O",
+    "e3_ligand": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1",
+    "sample_id": "rp_union_554",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "VHL",
+    "series": "EGFR–VHL"
+  },
+  {
+    "recovered_index": 61,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "NCC=O",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 62,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "NCCC=O",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 63,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "NCCCC=O",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 64,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "NCCCCC=O",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 65,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "NCCCCCC=O",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 66,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "NCCCCCCC=O",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 67,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "NCCCCCCCC=O",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 68,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "NCCOCCC=O",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 69,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "NCCOCCOCCC=O",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 70,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "NCCOCCOCCOCCC=O",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 71,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "NCCOCCOCCOCCOCCC=O",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 72,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "NCCOCCOCCOCCOCCOCCC=O",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 73,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCC(=O)NCCN",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 74,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCC(=O)NCCCN",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 75,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCC(=O)NCCCCN",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 76,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCC(=O)NCCCCCN",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 77,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCC(=O)NCCCCCCN",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 78,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCC(=O)NCCCCCCCN",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 79,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCC(=O)NCCCCCCCCN",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 80,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCC(=O)NCCOCCN",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 81,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCC(=O)NCCOCCOCCN",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 82,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCC(=O)NCCOCCOCCOCCN",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 83,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCC(=O)NCCOCCOCCOCCOCCN",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  },
+  {
+    "recovered_index": 84,
+    "warhead": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCNCC1",
+    "linker": "CCC(=O)NCCOCCOCCOCCOCCOCCN",
+    "e3_ligand": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "sample_id": "rp_union_535",
+    "target_recovered": "EGFR e19d",
+    "e3_ligase": "CRBN",
+    "series": "EGFR–CRBN"
+  }
+]

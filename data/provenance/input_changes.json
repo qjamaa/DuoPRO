@@ -1,0 +1,3540 @@
+{
+  "ml": [
+    {
+      "recovered_index": "881",
+      "field": "label_text",
+      "before": "Good",
+      "after": "Bad"
+    },
+    {
+      "recovered_index": "881",
+      "field": "label",
+      "before": "1",
+      "after": 0
+    },
+    {
+      "recovered_index": "883",
+      "field": "label_text",
+      "before": "Good",
+      "after": "Bad"
+    },
+    {
+      "recovered_index": "883",
+      "field": "label",
+      "before": "1",
+      "after": 0
+    },
+    {
+      "recovered_index": "884",
+      "field": "label_text",
+      "before": "Good",
+      "after": "Bad"
+    },
+    {
+      "recovered_index": "884",
+      "field": "label",
+      "before": "1",
+      "after": 0
+    }
+  ],
+  "dl": [
+    {
+      "recovered_index": "881",
+      "field": "label_text",
+      "before": "Good",
+      "after": "Bad"
+    },
+    {
+      "recovered_index": "881",
+      "field": "label",
+      "before": "1",
+      "after": 0
+    },
+    {
+      "recovered_index": "883",
+      "field": "label_text",
+      "before": "Good",
+      "after": "Bad"
+    },
+    {
+      "recovered_index": "883",
+      "field": "label",
+      "before": "1",
+      "after": 0
+    },
+    {
+      "recovered_index": "884",
+      "field": "label_text",
+      "before": "Good",
+      "after": "Bad"
+    },
+    {
+      "recovered_index": "884",
+      "field": "label",
+      "before": "1",
+      "after": 0
+    },
+    {
+      "recovered_index": "2461",
+      "field": "warhead",
+      "before": "CN1CCN(C2CCC(C3CCC(C(N)O)CC3)CC2NC(O)C2CNC(O)CC2C(F)(F)F)CC1",
+      "after": "CN1CCN(c2ccc(-c3ccc(C(N)=O)cc3)cc2NC(=O)c2c[nH]c(=O)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2461",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2462",
+      "field": "warhead",
+      "before": "CN1CCN(C2CCC(C3CCC(C(N)O)CC3)CC2NC(O)C2CNC(O)CC2C(F)(F)F)CC1",
+      "after": "CN1CCN(c2ccc(-c3ccc(C(N)=O)cc3)cc2NC(=O)c2c[nH]c(=O)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2462",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2463",
+      "field": "warhead",
+      "before": "CN1CCN(C2CCC(C3CCC(C(N)O)CC3)CC2NC(O)C2CNC(O)CC2C(F)(F)F)CC1",
+      "after": "CN1CCN(c2ccc(-c3ccc(C(N)=O)cc3)cc2NC(=O)c2c[nH]c(=O)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2463",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2464",
+      "field": "warhead",
+      "before": "CN1CCN(C2CCC(C3CCC(C(N)O)CC3)CC2NC(O)C2CNC(O)CC2C(F)(F)F)CC1",
+      "after": "CN1CCN(c2ccc(-c3ccc(C(N)=O)cc3)cc2NC(=O)c2c[nH]c(=O)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2464",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2465",
+      "field": "warhead",
+      "before": "CN1CCN(C2CCC(C3CCC(C(N)O)CC3)CC2NC(O)C2CNC(O)CC2C(F)(F)F)CC1",
+      "after": "CN1CCN(c2ccc(-c3ccc(C(N)=O)cc3)cc2NC(=O)c2c[nH]c(=O)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2465",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2466",
+      "field": "warhead",
+      "before": "CN1CCN(C2CCC(C3CCC(C(N)O)CC3)CC2NC(O)C2CNC(O)CC2C(F)(F)F)CC1",
+      "after": "CN1CCN(c2ccc(-c3ccc(C(N)=O)cc3)cc2NC(=O)c2c[nH]c(=O)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2466",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2467",
+      "field": "warhead",
+      "before": "CN1CCN(C2CCC(C3CCC(C(N)O)CC3)CC2NC(O)C2CNC(O)CC2C(F)(F)F)CC1",
+      "after": "CN1CCN(c2ccc(-c3ccc(C(N)=O)cc3)cc2NC(=O)c2c[nH]c(=O)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2467",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2468",
+      "field": "warhead",
+      "before": "CN1CCN(C2CCC(C3CCC(C(N)O)CC3)CC2NC(O)C2CNC(O)CC2C(F)(F)F)CC1",
+      "after": "CN1CCN(c2ccc(-c3ccc(C(N)=O)cc3)cc2NC(=O)c2c[nH]c(=O)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2468",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2469",
+      "field": "warhead",
+      "before": "CN1CCN(C2CCC(C3CCC(C(N)O)CC3)CC2NC(O)C2CNC(O)CC2C(F)(F)F)CC1",
+      "after": "CN1CCN(c2ccc(-c3ccc(C(N)=O)cc3)cc2NC(=O)c2c[nH]c(=O)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2469",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2470",
+      "field": "warhead",
+      "before": "CN1CCN(C2CCC(C3CCC(C(N)O)CC3)CC2NC(O)C2CNC(O)CC2C(F)(F)F)CC1",
+      "after": "CN1CCN(c2ccc(-c3ccc(C(N)=O)cc3)cc2NC(=O)c2c[nH]c(=O)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2470",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2471",
+      "field": "warhead",
+      "before": "CN1CCN(C2CCC(C3CCC(C(N)O)CC3)CC2NC(O)C2CNC(O)CC2C(F)(F)F)CC1",
+      "after": "CN1CCN(c2ccc(-c3ccc(C(N)=O)cc3)cc2NC(=O)c2c[nH]c(=O)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2471",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2472",
+      "field": "warhead",
+      "before": "CN1CCN(C2CCC(C3CCC(C(N)O)CC3)CC2NC(O)C2CNC(O)CC2C(F)(F)F)CC1",
+      "after": "CN1CCN(c2ccc(-c3ccc(C(N)=O)cc3)cc2NC(=O)c2c[nH]c(=O)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2472",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2473",
+      "field": "warhead",
+      "before": "CN1CCN(C2CCC(C3CCC(C(N)O)CC3)CC2NC(O)C2CNC(O)CC2C(F)(F)F)CC1",
+      "after": "CN1CCN(c2ccc(-c3ccc(C(N)=O)cc3)cc2NC(=O)c2c[nH]c(=O)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2473",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2474",
+      "field": "warhead",
+      "before": "OC(CC1CCC(Cl)C(Cl)C1)NCC1CC(C2CN3CCCC3N2)CCC1O",
+      "after": "O=C(Cc1ccc(Cl)c(Cl)c1)NCc1cc(-c2cn3c(n2)CCC3)ccc1O"
+    },
+    {
+      "recovered_index": "2474",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2475",
+      "field": "warhead",
+      "before": "OC(CC1CCC(Cl)C(Cl)C1)NCC1CC(C2CN3CCCC3N2)CCC1O",
+      "after": "O=C(Cc1ccc(Cl)c(Cl)c1)NCc1cc(-c2cn3c(n2)CCC3)ccc1O"
+    },
+    {
+      "recovered_index": "2475",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2476",
+      "field": "warhead",
+      "before": "OC(CC1CCC(Cl)C(Cl)C1)NCC1CC(C2CN3CCCC3N2)CCC1O",
+      "after": "O=C(Cc1ccc(Cl)c(Cl)c1)NCc1cc(-c2cn3c(n2)CCC3)ccc1O"
+    },
+    {
+      "recovered_index": "2476",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2477",
+      "field": "warhead",
+      "before": "OC(CC1CCC(Cl)C(Cl)C1)NCC1CC(C2CN3CCCC3N2)CCC1O",
+      "after": "O=C(Cc1ccc(Cl)c(Cl)c1)NCc1cc(-c2cn3c(n2)CCC3)ccc1O"
+    },
+    {
+      "recovered_index": "2477",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2478",
+      "field": "warhead",
+      "before": "OC(CC1CCC(Cl)C(Cl)C1)NCC1CC(C2CN3CCCC3N2)CCC1O",
+      "after": "O=C(Cc1ccc(Cl)c(Cl)c1)NCc1cc(-c2cn3c(n2)CCC3)ccc1O"
+    },
+    {
+      "recovered_index": "2478",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2479",
+      "field": "warhead",
+      "before": "OC(CC1CCC(Cl)C(Cl)C1)NCC1CC(C2CN3CCCC3N2)CCC1O",
+      "after": "O=C(Cc1ccc(Cl)c(Cl)c1)NCc1cc(-c2cn3c(n2)CCC3)ccc1O"
+    },
+    {
+      "recovered_index": "2479",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2480",
+      "field": "warhead",
+      "before": "OC(CC1CCC(Cl)C(Cl)C1)NCC1CC(C2CN3CCCC3N2)CCC1O",
+      "after": "O=C(Cc1ccc(Cl)c(Cl)c1)NCc1cc(-c2cn3c(n2)CCC3)ccc1O"
+    },
+    {
+      "recovered_index": "2480",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2481",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2481",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2482",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2482",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2483",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2483",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2484",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2484",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2485",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2485",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2486",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2486",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2487",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2488",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2489",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2490",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2491",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2492",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2493",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2494",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2495",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2496",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2497",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2498",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2499",
+      "field": "warhead",
+      "before": "COC1CC(OCC2CCCC(C3CCCCC3)C2C)CC(OC)C1CN",
+      "after": "COc1cc(OCc2cccc(-c3ccccc3)c2C)cc(OC)c1CN"
+    },
+    {
+      "recovered_index": "2500",
+      "field": "warhead",
+      "before": "OC1CCC(CC(O)NC2CC(C3CCC3)NN2)CC1",
+      "after": "O=C(Cc1ccc(O)cc1)Nc1cc(C2CCC2)[nH]n1"
+    },
+    {
+      "recovered_index": "2500",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2501",
+      "field": "warhead",
+      "before": "OC1CCC(CC(O)NC2CC(C3CCC3)NN2)CC1",
+      "after": "O=C(Cc1ccc(O)cc1)Nc1cc(C2CCC2)[nH]n1"
+    },
+    {
+      "recovered_index": "2501",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2502",
+      "field": "warhead",
+      "before": "OC1CCC(CC(O)NC2CC(C3CCC3)NN2)CC1",
+      "after": "O=C(Cc1ccc(O)cc1)Nc1cc(C2CCC2)[nH]n1"
+    },
+    {
+      "recovered_index": "2502",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2503",
+      "field": "warhead",
+      "before": "OC1CCC(CC(O)NC2CC(C3CCC3)NN2)CC1",
+      "after": "O=C(Cc1ccc(O)cc1)Nc1cc(C2CCC2)[nH]n1"
+    },
+    {
+      "recovered_index": "2503",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2504",
+      "field": "warhead",
+      "before": "OC1CCC(CC(O)NC2CC(C3CCC3)NN2)CC1",
+      "after": "O=C(Cc1ccc(O)cc1)Nc1cc(C2CCC2)[nH]n1"
+    },
+    {
+      "recovered_index": "2504",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2505",
+      "field": "warhead",
+      "before": "OC1CCC(CC(O)NC2CC(C3CCC3)NN2)CC1",
+      "after": "O=C(Cc1ccc(O)cc1)Nc1cc(C2CCC2)[nH]n1"
+    },
+    {
+      "recovered_index": "2505",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2506",
+      "field": "warhead",
+      "before": "OC1CCC(CC(O)NC2CC(C3CCC3)NN2)CC1",
+      "after": "O=C(Cc1ccc(O)cc1)Nc1cc(C2CCC2)[nH]n1"
+    },
+    {
+      "recovered_index": "2506",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2507",
+      "field": "warhead",
+      "before": "OC1CCC(CC(O)NC2CC(C3CCC3)NN2)CC1",
+      "after": "O=C(Cc1ccc(O)cc1)Nc1cc(C2CCC2)[nH]n1"
+    },
+    {
+      "recovered_index": "2507",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2508",
+      "field": "warhead",
+      "before": "OC1CCC(CC(O)NC2CC(C3CCC3)NN2)CC1",
+      "after": "O=C(Cc1ccc(O)cc1)Nc1cc(C2CCC2)[nH]n1"
+    },
+    {
+      "recovered_index": "2508",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2509",
+      "field": "warhead",
+      "before": "OC1CCC(CC(O)NC2CC(C3CCC3)NN2)CC1",
+      "after": "O=C(Cc1ccc(O)cc1)Nc1cc(C2CCC2)[nH]n1"
+    },
+    {
+      "recovered_index": "2509",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2510",
+      "field": "warhead",
+      "before": "COC1CC(F)CCC1C1NCNC(NC2CCCC(S(C)(N)O)C2)N1",
+      "after": "COc1cc(F)ccc1-c1ncnc(Nc2cccc(S(C)(=N)=O)c2)n1"
+    },
+    {
+      "recovered_index": "2510",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2511",
+      "field": "warhead",
+      "before": "COC1CC(F)CCC1C1NCNC(NC2CCCC(S(C)(N)O)C2)N1",
+      "after": "COc1cc(F)ccc1-c1ncnc(Nc2cccc(S(C)(=N)=O)c2)n1"
+    },
+    {
+      "recovered_index": "2511",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2512",
+      "field": "warhead",
+      "before": "COC1CC(F)CCC1C1NCNC(NC2CCCC(S(C)(N)O)C2)N1",
+      "after": "COc1cc(F)ccc1-c1ncnc(Nc2cccc(S(C)(=N)=O)c2)n1"
+    },
+    {
+      "recovered_index": "2512",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2513",
+      "field": "warhead",
+      "before": "COC1CC(F)CCC1C1NCNC(NC2CCCC(S(C)(N)O)C2)N1",
+      "after": "COc1cc(F)ccc1-c1ncnc(Nc2cccc(S(C)(=N)=O)c2)n1"
+    },
+    {
+      "recovered_index": "2513",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2514",
+      "field": "warhead",
+      "before": "COC1CC(F)CCC1C1NCNC(NC2CCCC(S(C)(N)O)C2)N1",
+      "after": "COc1cc(F)ccc1-c1ncnc(Nc2cccc(S(C)(=N)=O)c2)n1"
+    },
+    {
+      "recovered_index": "2514",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2515",
+      "field": "warhead",
+      "before": "COC1CC(F)CCC1C1NCNC(NC2CCCC(S(C)(N)O)C2)N1",
+      "after": "COc1cc(F)ccc1-c1ncnc(Nc2cccc(S(C)(=N)=O)c2)n1"
+    },
+    {
+      "recovered_index": "2515",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2516",
+      "field": "warhead",
+      "before": "COC1CC(F)CCC1C1NCNC(NC2CCCC(S(C)(N)O)C2)N1",
+      "after": "COc1cc(F)ccc1-c1ncnc(Nc2cccc(S(C)(=N)=O)c2)n1"
+    },
+    {
+      "recovered_index": "2516",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2517",
+      "field": "warhead",
+      "before": "COC1CC(F)CCC1C1NCNC(NC2CCCC(S(C)(N)O)C2)N1",
+      "after": "COc1cc(F)ccc1-c1ncnc(Nc2cccc(S(C)(=N)=O)c2)n1"
+    },
+    {
+      "recovered_index": "2517",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2518",
+      "field": "warhead",
+      "before": "COC1CC(F)CCC1C1NCNC(NC2CCCC(S(C)(N)O)C2)N1",
+      "after": "COc1cc(F)ccc1-c1ncnc(Nc2cccc(S(C)(=N)=O)c2)n1"
+    },
+    {
+      "recovered_index": "2518",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2519",
+      "field": "warhead",
+      "before": "COC1CC(F)CCC1C1NCNC(NC2CCCC(S(C)(N)O)C2)N1",
+      "after": "COc1cc(F)ccc1-c1ncnc(Nc2cccc(S(C)(=N)=O)c2)n1"
+    },
+    {
+      "recovered_index": "2519",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2520",
+      "field": "warhead",
+      "before": "COC1CC(F)CCC1C1NCNC(NC2CCCC(S(C)(N)O)C2)N1",
+      "after": "COc1cc(F)ccc1-c1ncnc(Nc2cccc(S(C)(=N)=O)c2)n1"
+    },
+    {
+      "recovered_index": "2520",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2521",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2522",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2523",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2524",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2525",
+      "field": "warhead",
+      "before": "CCOC(O)C1NC2CC(Cl)CCC2C1C(C(O)NC(C)(C)C)N(CO)CC1CCCCC1",
+      "after": "CCOC(=O)c1[nH]c2cc(Cl)ccc2c1[C@@H](C(=O)NC(C)(C)C)N(C=O)Cc1ccccc1"
+    },
+    {
+      "recovered_index": "2526",
+      "field": "warhead",
+      "before": "CCOC(O)C1NC2CC(Cl)CCC2C1C(C(O)NC(C)(C)C)N(CO)CC1CCCCC1",
+      "after": "CCOC(=O)c1[nH]c2cc(Cl)ccc2c1[C@@H](C(=O)NC(C)(C)C)N(C=O)Cc1ccccc1"
+    },
+    {
+      "recovered_index": "2527",
+      "field": "warhead",
+      "before": "CCOC(O)C1NC2CC(Cl)CCC2C1C(C(O)NC(C)(C)C)N(CO)CC1CCCCC1",
+      "after": "CCOC(=O)c1[nH]c2cc(Cl)ccc2c1[C@@H](C(=O)NC(C)(C)C)N(C=O)Cc1ccccc1"
+    },
+    {
+      "recovered_index": "2528",
+      "field": "warhead",
+      "before": "CCOC(O)C1NC2CC(Cl)CCC2C1C(C(O)NC(C)(C)C)N(CO)CC1CCC(Cl)CC1",
+      "after": "CCOC(=O)c1[nH]c2cc(Cl)ccc2c1[C@@H](C(=O)NC(C)(C)C)N(C=O)Cc1ccc(Cl)cc1"
+    },
+    {
+      "recovered_index": "2529",
+      "field": "warhead",
+      "before": "CCOC(O)C1NC2CC(Cl)CCC2C1C(C(O)NC(C)(C)C)N(CO)CC1CCC(Cl)CC1",
+      "after": "CCOC(=O)c1[nH]c2cc(Cl)ccc2c1[C@@H](C(=O)NC(C)(C)C)N(C=O)Cc1ccc(Cl)cc1"
+    },
+    {
+      "recovered_index": "2530",
+      "field": "warhead",
+      "before": "CCOC(O)C1NC2CC(Cl)CCC2C1C(C(O)NC(C)(C)C)N(CO)CC1CCC(Cl)CC1",
+      "after": "CCOC(=O)c1[nH]c2cc(Cl)ccc2c1[C@@H](C(=O)NC(C)(C)C)N(C=O)Cc1ccc(Cl)cc1"
+    },
+    {
+      "recovered_index": "2531",
+      "field": "warhead",
+      "before": "CCOC(O)C1NC2CC(Cl)CCC2C1C(C(O)NC(C)(C)C)N(CO)CC1CC(F)C(F)C(F)C1",
+      "after": "CCOC(=O)c1[nH]c2cc(Cl)ccc2c1[C@@H](C(=O)NC(C)(C)C)N(C=O)Cc1cc(F)c(F)c(F)c1"
+    },
+    {
+      "recovered_index": "2532",
+      "field": "warhead",
+      "before": "CCOC(O)C1NC2CC(Cl)CCC2C1C(C(O)NC(C)(C)C)N(CO)CC1CC(F)C(F)C(F)C1",
+      "after": "CCOC(=O)c1[nH]c2cc(Cl)ccc2c1[C@@H](C(=O)NC(C)(C)C)N(C=O)Cc1cc(F)c(F)c(F)c1"
+    },
+    {
+      "recovered_index": "2533",
+      "field": "warhead",
+      "before": "CCOC(O)C1NC2CC(Cl)CCC2C1C(C(O)NC(C)(C)C)N(CO)CC1CC(F)C(F)C(F)C1",
+      "after": "CCOC(=O)c1[nH]c2cc(Cl)ccc2c1[C@@H](C(=O)NC(C)(C)C)N(C=O)Cc1cc(F)c(F)c(F)c1"
+    },
+    {
+      "recovered_index": "2534",
+      "field": "warhead",
+      "before": "CCOC(O)C1NC2CC(Cl)CCC2C1C(C(O)NC(C)(C)C)N(CO)CC1CC(F)C(F)C(F)C1",
+      "after": "CCOC(=O)c1[nH]c2cc(Cl)ccc2c1[C@@H](C(=O)NC(C)(C)C)N(C=O)Cc1cc(F)c(F)c(F)c1"
+    },
+    {
+      "recovered_index": "2535",
+      "field": "warhead",
+      "before": "CCOC(O)C1NC2CC(Cl)CCC2C1C(C(O)NC(C)(C)C)N(CO)CC1CC(F)C(F)C(F)C1",
+      "after": "CCOC(=O)c1[nH]c2cc(Cl)ccc2c1[C@@H](C(=O)NC(C)(C)C)N(C=O)Cc1cc(F)c(F)c(F)c1"
+    },
+    {
+      "recovered_index": "2536",
+      "field": "warhead",
+      "before": "CCOC(O)C1NC2CC(Cl)CCC2C1C(C(O)NC(C)(C)C)N(CO)CC1CC(F)C(F)C(F)C1",
+      "after": "CCOC(=O)c1[nH]c2cc(Cl)ccc2c1[C@@H](C(=O)NC(C)(C)C)N(C=O)Cc1cc(F)c(F)c(F)c1"
+    },
+    {
+      "recovered_index": "2537",
+      "field": "warhead",
+      "before": "CCOC(O)C1NC2CC(Cl)CCC2C1C(C(O)NC(C)(C)C)N(CO)CC1CC(F)C(F)C(F)C1",
+      "after": "CCOC(=O)c1[nH]c2cc(Cl)ccc2c1[C@@H](C(=O)NC(C)(C)C)N(C=O)Cc1cc(F)c(F)c(F)c1"
+    },
+    {
+      "recovered_index": "2538",
+      "field": "warhead",
+      "before": "CC(C)(C)NC(O)C(C1C2CCC(Cl)CC2NC1C(N)O)N(CO)CC1CC(F)C(F)C(F)C1",
+      "after": "CC(C)(C)NC(=O)[C@H](c1c(C(N)=O)[nH]c2cc(Cl)ccc12)N(C=O)Cc1cc(F)c(F)c(F)c1"
+    },
+    {
+      "recovered_index": "2539",
+      "field": "warhead",
+      "before": "CC(C)(C)NC(O)C(C1C2CCC(Cl)CC2NC1C(N)O)N(CO)CC1CC(F)C(F)C(F)C1",
+      "after": "CC(C)(C)NC(=O)[C@H](c1c(C(N)=O)[nH]c2cc(Cl)ccc12)N(C=O)Cc1cc(F)c(F)c(F)c1"
+    },
+    {
+      "recovered_index": "2540",
+      "field": "warhead",
+      "before": "CC(C)(C)NC(O)C(C1C2CCC(Cl)CC2NC1C(N)O)N(CO)CC1CC(F)C(F)C(F)C1",
+      "after": "CC(C)(C)NC(=O)[C@H](c1c(C(N)=O)[nH]c2cc(Cl)ccc12)N(C=O)Cc1cc(F)c(F)c(F)c1"
+    },
+    {
+      "recovered_index": "2541",
+      "field": "warhead",
+      "before": "CC(C)(C)NC(O)C(C1C2CCC(Cl)CC2NC1C(N)O)N(CO)CC1CC(F)C(F)C(F)C1",
+      "after": "CC(C)(C)NC(=O)[C@H](c1c(C(N)=O)[nH]c2cc(Cl)ccc12)N(C=O)Cc1cc(F)c(F)c(F)c1"
+    },
+    {
+      "recovered_index": "2543",
+      "field": "warhead",
+      "before": "CC(NNC1NC(C2CCC(C3CCCCC3)CC2)CS1)C(N)O",
+      "after": "C/C(=N\\Nc1nc(-c2ccc(-c3ccccc3)cc2)cs1)C(N)=O"
+    },
+    {
+      "recovered_index": "2543",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2544",
+      "field": "warhead",
+      "before": "NC(O)C(CC1CCCCC1[NH+]([O-])O)NNC1NC(C2CCC(C3CCCCC3)CC2)CS1",
+      "after": "NC(=O)/C(Cc1ccccc1[N+](=O)[O-])=N/Nc1nc(-c2ccc(-c3ccccc3)cc2)cs1"
+    },
+    {
+      "recovered_index": "2544",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2545",
+      "field": "warhead",
+      "before": "CC(NNC1NC(C2CCC(C3CCCCC3)CC2)CS1)C(N)O",
+      "after": "C/C(=N\\Nc1nc(-c2ccc(-c3ccccc3)cc2)cs1)C(N)=O"
+    },
+    {
+      "recovered_index": "2545",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2546",
+      "field": "warhead",
+      "before": "CC(NNC1NC(C2CCC(C3CCCCC3)CC2)CS1)C(N)O",
+      "after": "C/C(=N\\Nc1nc(-c2ccc(-c3ccccc3)cc2)cs1)C(N)=O"
+    },
+    {
+      "recovered_index": "2546",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2547",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N([C@H]1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2548",
+      "field": "warhead",
+      "before": "CC1C2CC(O)CCC2N(CC2CCC(O)CC2)C1C1CCC(O)CC1",
+      "after": "Cc1c(-c2ccc(O)cc2)n(Cc2ccc(O)cc2)c2ccc(O)cc12"
+    },
+    {
+      "recovered_index": "2549",
+      "field": "warhead",
+      "before": "CC1C2CC(O)CCC2N(CC2CCC(O)CC2)C1C1CCC(O)CC1",
+      "after": "Cc1c(-c2ccc(O)cc2)n(Cc2ccc(O)cc2)c2ccc(O)cc12"
+    },
+    {
+      "recovered_index": "2549",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(NCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2550",
+      "field": "warhead",
+      "before": "CC1C2CC(O)CCC2N(CC2CCC(O)CC2)C1C1CCC(O)CC1",
+      "after": "Cc1c(-c2ccc(O)cc2)n(Cc2ccc(O)cc2)c2ccc(O)cc12"
+    },
+    {
+      "recovered_index": "2550",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(NCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2551",
+      "field": "warhead",
+      "before": "CC1C2CC(O)CCC2N(CC2CCC(O)CC2)C1C1CCC(O)CC1",
+      "after": "Cc1c(-c2ccc(O)cc2)n(Cc2ccc(O)cc2)c2ccc(O)cc12"
+    },
+    {
+      "recovered_index": "2551",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(NCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2552",
+      "field": "warhead",
+      "before": "CC1C2CC(O)CCC2N(CC2CCC(O)CC2)C1C1CCC(O)CC1",
+      "after": "Cc1c(-c2ccc(O)cc2)n(Cc2ccc(O)cc2)c2ccc(O)cc12"
+    },
+    {
+      "recovered_index": "2552",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NC(O)C2(F)CC2)C(C)(C)C)C(O)C1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)c(O)c1"
+    },
+    {
+      "recovered_index": "2553",
+      "field": "warhead",
+      "before": "CC1C2CC(O)CCC2N(CC2CCC(O)CC2)C1C1CCC(O)CC1",
+      "after": "Cc1c(-c2ccc(O)cc2)n(Cc2ccc(O)cc2)c2ccc(O)cc12"
+    },
+    {
+      "recovered_index": "2553",
+      "field": "e3_ligand",
+      "before": "CNC(C)C(O)NC(C1CCCCC1)C(O)N1CCCC1C1NC(C(O)C2CCCC(O)C2)CS1",
+      "after": "CN[C@@H](C)C(=O)N[C@H](C(=O)N1CCC[C@H]1c1nc(C(=O)c2cccc(O)c2)cs1)C1CCCCC1"
+    },
+    {
+      "recovered_index": "2554",
+      "field": "warhead",
+      "before": "CC1C2CC(O)CCC2N(CC2CCC(O)CC2)C1C1CCC(O)CC1",
+      "after": "Cc1c(-c2ccc(O)cc2)n(Cc2ccc(O)cc2)c2ccc(O)cc12"
+    },
+    {
+      "recovered_index": "2554",
+      "field": "e3_ligand",
+      "before": "CNC(C)C(O)NC(C1CCN(CO)CC1)C(O)N1CCCC1C1NC(C(O)C2CCC(F)CC2)CS1",
+      "after": "CN[C@@H](C)C(=O)N[C@H](C(=O)N1CCC[C@H]1c1nc(C(=O)c2ccc(F)cc2)cs1)C1CCN(C=O)CC1"
+    },
+    {
+      "recovered_index": "2555",
+      "field": "warhead",
+      "before": "OC1CCC(N(CC2CCCC(O)C2Cl)CC2(C3CCCCC3F)CCCC2)CC1",
+      "after": "Oc1ccc(N(Cc2cccc(O)c2Cl)CC2(c3ccccc3F)CCCC2)cc1"
+    },
+    {
+      "recovered_index": "2555",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(NCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2556",
+      "field": "warhead",
+      "before": "OC1CCC(N(CC2CCCC(O)C2Cl)CC2(C3CCCCC3F)CCCC2)CC1",
+      "after": "Oc1ccc(N(Cc2cccc(O)c2Cl)CC2(c3ccccc3F)CCCC2)cc1"
+    },
+    {
+      "recovered_index": "2556",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(NCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2557",
+      "field": "warhead",
+      "before": "OC1CCC(N(CC2CCCC(O)C2Cl)CC2(C3CCCCC3F)CCCC2)CC1",
+      "after": "Oc1ccc(N(Cc2cccc(O)c2Cl)CC2(c3ccccc3F)CCCC2)cc1"
+    },
+    {
+      "recovered_index": "2557",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(NCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2558",
+      "field": "warhead",
+      "before": "OC1CCC(N(CC2CCCC(O)C2Cl)CC2(C3CCCCC3F)CCCC2)CC1",
+      "after": "Oc1ccc(N(Cc2cccc(O)c2Cl)CC2(c3ccccc3F)CCCC2)cc1"
+    },
+    {
+      "recovered_index": "2558",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NC(O)C2(F)CC2)C(C)(C)C)C(O)C1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)c(O)c1"
+    },
+    {
+      "recovered_index": "2559",
+      "field": "warhead",
+      "before": "OC1CCC(N(CC2CCCC(O)C2Cl)CC2(C3CCCCC3F)CCCC2)CC1",
+      "after": "Oc1ccc(N(Cc2cccc(O)c2Cl)CC2(c3ccccc3F)CCCC2)cc1"
+    },
+    {
+      "recovered_index": "2559",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NC(O)C2(F)CC2)C(C)(C)C)C(O)C1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)c(O)c1"
+    },
+    {
+      "recovered_index": "2560",
+      "field": "warhead",
+      "before": "OC1CCC(N(CC2CCCC(O)C2Cl)CC2(C3CCCCC3F)CCCC2)CC1",
+      "after": "Oc1ccc(N(Cc2cccc(O)c2Cl)CC2(c3ccccc3F)CCCC2)cc1"
+    },
+    {
+      "recovered_index": "2560",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NC(O)C2(F)CC2)C(C)(C)C)C(O)C1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)c(O)c1"
+    },
+    {
+      "recovered_index": "2561",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2562",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2563",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2564",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2565",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2566",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(CCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](CC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2567",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2568",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2569",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2570",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2571",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2572",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2573",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2574",
+      "field": "warhead",
+      "before": "CC(O)(COC1CCC(O)CC1)C(O)CC1CCC(CN)C(I)C1",
+      "after": "CC(O)(COc1ccc(O)cc1)C(=O)Cc1ccc(C#N)c(I)c1"
+    },
+    {
+      "recovered_index": "2574",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2575",
+      "field": "warhead",
+      "before": "CC(O)(COC1CCC(O)CC1)C(O)CC1CCC(CN)C(I)C1",
+      "after": "CC(O)(COc1ccc(O)cc1)C(=O)Cc1ccc(C#N)c(I)c1"
+    },
+    {
+      "recovered_index": "2575",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2576",
+      "field": "warhead",
+      "before": "CC(O)(COC1CCC(O)CC1)C(O)CC1CCC(CN)C(I)C1",
+      "after": "CC(O)(COc1ccc(O)cc1)C(=O)Cc1ccc(C#N)c(I)c1"
+    },
+    {
+      "recovered_index": "2576",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2577",
+      "field": "warhead",
+      "before": "CC(O)(COC1CCC(O)CC1)C(O)CC1CCC(CN)C(I)C1",
+      "after": "CC(O)(COc1ccc(O)cc1)C(=O)Cc1ccc(C#N)c(I)c1"
+    },
+    {
+      "recovered_index": "2577",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2578",
+      "field": "warhead",
+      "before": "CC(O)(COC1CCC(O)CC1)C(O)CC1CCC(CN)C(I)C1",
+      "after": "CC(O)(COc1ccc(O)cc1)C(=O)Cc1ccc(C#N)c(I)c1"
+    },
+    {
+      "recovered_index": "2579",
+      "field": "warhead",
+      "before": "CC(O)(COC1CCC(O)CC1)C(O)CC1CCC(CN)C(I)C1",
+      "after": "CC(O)(COc1ccc(O)cc1)C(=O)Cc1ccc(C#N)c(I)c1"
+    },
+    {
+      "recovered_index": "2580",
+      "field": "warhead",
+      "before": "CC(O)(COC1CCC(O)CC1)C(O)CC1CCC(CN)C(I)C1",
+      "after": "CC(O)(COc1ccc(O)cc1)C(=O)Cc1ccc(C#N)c(I)c1"
+    },
+    {
+      "recovered_index": "2581",
+      "field": "warhead",
+      "before": "CC(O)(COC1CCC(O)CC1)C(O)CC1CCC(CN)C(I)C1",
+      "after": "CC(O)(COc1ccc(O)cc1)C(=O)Cc1ccc(C#N)c(I)c1"
+    },
+    {
+      "recovered_index": "2582",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2583",
+      "field": "e3_ligand",
+      "before": "CC1CC(C(C(C)C)C(O)N2CC(O)CC2C(O)NC(CCO)C2CCCCC2)ON1",
+      "after": "Cc1cc([C@H](C(=O)N2C[C@H](O)C[C@H]2C(=O)N[C@@H](CC=O)c2ccccc2)C(C)C)on1"
+    },
+    {
+      "recovered_index": "2584",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2585",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2585",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2588",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2589",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2590",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2591",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2591",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2592",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2592",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2593",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2596",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2596",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(NCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2597",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2597",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(NCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2598",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2598",
+      "field": "e3_ligand",
+      "before": "COC1CC(COC2CC(C(O)NC(C)C3CCC(C4SCNC4C)CC3)N(C(O)C(NCO)C(C)(C)C)C2)C(N(O)O)CC1OC",
+      "after": "COc1cc(CO[C@@H]2C[C@@H](C(=O)N[C@@H](C)c3ccc(-c4scnc4C)cc3)N(C(=O)[C@@H](NC=O)C(C)(C)C)C2)c([N+](=O)[O-])cc1OC"
+    },
+    {
+      "recovered_index": "2599",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2599",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(NCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2603",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2603",
+      "field": "e3_ligand",
+      "before": "COC1CC(C(N)O)CCC1NC(O)C1NC(CC(C)(C)C)C(CN)(C2CCC(Cl)CC2F)C1C1CCCC(Cl)C1F",
+      "after": "COc1cc(C(N)=O)ccc1NC(=O)[C@@H]1N[C@@H](CC(C)(C)C)[C@](C#N)(c2ccc(Cl)cc2F)[C@H]1c1cccc(Cl)c1F"
+    },
+    {
+      "recovered_index": "2604",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2604",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(NCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2605",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2605",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2606",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2606",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2607",
+      "field": "e3_ligand",
+      "before": "CC(C)CC(NC(O)C(O)C(N)CC1CCCCC1)C(O)O",
+      "after": "CC(C)C[C@H](NC(=O)[C@@H](O)[C@H](N)Cc1ccccc1)C(=O)O"
+    },
+    {
+      "recovered_index": "2608",
+      "field": "e3_ligand",
+      "before": "CC(C)CC(NC(O)C(O)C(N)CC1CCCCC1)C(N)O",
+      "after": "CC(C)C[C@H](NC(=O)[C@@H](O)[C@H](N)Cc1ccccc1)C(N)=O"
+    },
+    {
+      "recovered_index": "2609",
+      "field": "warhead",
+      "before": "CC1CCC(NC(O)C2CCC(CN)CC2)CC1NC1NCCC(C2CCCNC2)N1",
+      "after": "Cc1ccc(NC(=O)c2ccc(CN)cc2)cc1Nc1nccc(-c2cccnc2)n1"
+    },
+    {
+      "recovered_index": "2609",
+      "field": "e3_ligand",
+      "before": "CC(C)CC(NC(O)C(O)C(N)CC1CCCCC1)C(N)O",
+      "after": "CC(C)C[C@H](NC(=O)[C@@H](O)[C@H](N)Cc1ccccc1)C(N)=O"
+    },
+    {
+      "recovered_index": "2610",
+      "field": "warhead",
+      "before": "OCC1CCCC(C2CC(NC3CCC(OC(F)(F)F)CC3)NCN2)C1",
+      "after": "O=Cc1cccc(-c2cc(Nc3ccc(OC(F)(F)F)cc3)ncn2)c1"
+    },
+    {
+      "recovered_index": "2610",
+      "field": "e3_ligand",
+      "before": "CC(C)CC(NC(O)C(O)C(N)CC1CCCCC1)C(N)O",
+      "after": "CC(C)C[C@H](NC(=O)[C@@H](O)[C@H](N)Cc1ccccc1)C(N)=O"
+    },
+    {
+      "recovered_index": "2611",
+      "field": "warhead",
+      "before": "OCC1CCCC(C2CC(NC3CCC(OC(F)(F)F)CC3)NCN2)C1",
+      "after": "O=Cc1cccc(-c2cc(Nc3ccc(OC(F)(F)F)cc3)ncn2)c1"
+    },
+    {
+      "recovered_index": "2611",
+      "field": "e3_ligand",
+      "before": "CNC(C)C(O)NC(C1CCCCC1)C(O)N1CCCC1C(O)NC(C(N)O)C(C1CCCCC1)C1CCCCC1",
+      "after": "CN[C@@H](C)C(=O)N[C@H](C(=O)N1CCC[C@H]1C(=O)N[C@H](C(N)=O)C(c1ccccc1)c1ccccc1)C1CCCCC1"
+    },
+    {
+      "recovered_index": "2612",
+      "field": "e3_ligand",
+      "before": "CNC(C)C(O)NC(C1CCCCC1)C(O)N1CCCC1C(O)NC(C(N)O)C(C1CCCCC1)C1CCCCC1",
+      "after": "CN[C@@H](C)C(=O)N[C@H](C(=O)N1CCC[C@H]1C(=O)N[C@H](C(N)=O)C(c1ccccc1)c1ccccc1)C1CCCCC1"
+    },
+    {
+      "recovered_index": "2613",
+      "field": "warhead",
+      "before": "OCC1CCCC(C2CC(NC3CCC(OC(F)(F)F)CC3)NCN2)C1",
+      "after": "O=Cc1cccc(-c2cc(Nc3ccc(OC(F)(F)F)cc3)ncn2)c1"
+    },
+    {
+      "recovered_index": "2614",
+      "field": "warhead",
+      "before": "CCN1CCN(CC2CCC(NC(O)C3CCCC(C4CCC5NC(NCO)SC5N4)C3)CC2C(F)(F)F)CC1",
+      "after": "CCN1CCN(Cc2ccc(NC(=O)c3cccc(-c4ccc5nc(NC=O)sc5n4)c3)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2616",
+      "field": "warhead",
+      "before": "CCN1CCN(CC2CCC(NC(O)C3CCCC(C4CCC5NC(NCO)SC5N4)C3)CC2C(F)(F)F)CC1",
+      "after": "CCN1CCN(Cc2ccc(NC(=O)c3cccc(-c4ccc5nc(NC=O)sc5n4)c3)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2616",
+      "field": "e3_ligand",
+      "before": "CC(C)CC(NC(O)C(O)C(N)CC1CCCCC1)C(N)O",
+      "after": "CC(C)C[C@H](NC(=O)[C@@H](O)[C@H](N)Cc1ccccc1)C(N)=O"
+    },
+    {
+      "recovered_index": "2617",
+      "field": "warhead",
+      "before": "CCN1CCN(CC2CCC(NC(O)C3CCCC(C4CCC5NC(NCO)SC5N4)C3)CC2C(F)(F)F)CC1",
+      "after": "CCN1CCN(Cc2ccc(NC(=O)c3cccc(-c4ccc5nc(NC=O)sc5n4)c3)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2617",
+      "field": "e3_ligand",
+      "before": "CNC(C)C(O)NC(C1CCCCC1)C(O)N1CCCC1C(O)NC(C(N)O)C(C1CCCCC1)C1CCCCC1",
+      "after": "CN[C@@H](C)C(=O)N[C@H](C(=O)N1CCC[C@H]1C(=O)N[C@H](C(N)=O)C(c1ccccc1)c1ccccc1)C1CCCCC1"
+    },
+    {
+      "recovered_index": "2618",
+      "field": "e3_ligand",
+      "before": "CC(C)CC(NC(O)C(O)C(N)CC1CCCCC1)C(N)O",
+      "after": "CC(C)C[C@H](NC(=O)[C@@H](O)[C@H](N)Cc1ccccc1)C(N)=O"
+    },
+    {
+      "recovered_index": "2620",
+      "field": "warhead",
+      "before": "OCC1CCN(C2NCC(C(O)NC3CCC(OC(F)(F)Cl)CC3)CC2C2CCNN2)C1",
+      "after": "O=CC1CCN(c2ncc(C(=O)Nc3ccc(OC(F)(F)Cl)cc3)cc2-c2ccn[nH]2)C1"
+    },
+    {
+      "recovered_index": "2621",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2622",
+      "field": "warhead",
+      "before": "CCN1CCN(CC2CCC(NC(O)C3CCCC(C4CCC5NC(NCO)SC5N4)C3)CC2C(F)(F)F)CC1",
+      "after": "CCN1CCN(Cc2ccc(NC(=O)c3cccc(-c4ccc5nc(NC=O)sc5n4)c3)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2622",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2623",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2624",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2625",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2630",
+      "field": "warhead",
+      "before": "CC(CN)C(O)N1CCCC(N2NC(C3CCC(OC4CCCCC4)CC3)C3C(N)NCNC32)C1",
+      "after": "C=C(C#N)C(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1"
+    },
+    {
+      "recovered_index": "2630",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2631",
+      "field": "warhead",
+      "before": "NC1NCNC2C1C(C1CCC(OC3CCCCC3)CC1)NN2C1CCCN(CO)C1",
+      "after": "Nc1ncnc2c1c(-c1ccc(Oc3ccccc3)cc1)nn2[C@@H]1CCCN(C=O)C1"
+    },
+    {
+      "recovered_index": "2631",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2632",
+      "field": "warhead",
+      "before": "CCC(O)N1CCCC(N2NC(C3CCC(OC4CCCCC4)CC3)C3C(N)NCNC32)C1",
+      "after": "C=CC(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1"
+    },
+    {
+      "recovered_index": "2632",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2633",
+      "field": "warhead",
+      "before": "CC(CN)C(O)N1CCCC(N2NC(C3CCC(OC4CCCCC4)CC3)C3C(N)NCNC32)C1",
+      "after": "C=C(C#N)C(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1"
+    },
+    {
+      "recovered_index": "2633",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2634",
+      "field": "warhead",
+      "before": "CC(CN)C(O)N1CCCC(N2NC(C3CCC(OC4CCCCC4)CC3)C3C(N)NCNC32)C1",
+      "after": "C=C(C#N)C(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1"
+    },
+    {
+      "recovered_index": "2634",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2635",
+      "field": "warhead",
+      "before": "CC(CN)C(O)N1CCCC(N2NC(C3CCC(OC4CCCCC4)CC3)C3C(N)NCNC32)C1",
+      "after": "C=C(C#N)C(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1"
+    },
+    {
+      "recovered_index": "2635",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2636",
+      "field": "warhead",
+      "before": "CC(CN)C(O)N1CCCC(N2NC(C3CCC(OC4CCCCC4)CC3)C3C(N)NCNC32)C1",
+      "after": "C=C(C#N)C(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1"
+    },
+    {
+      "recovered_index": "2636",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2637",
+      "field": "warhead",
+      "before": "CC(CN)C(O)N1CCCC(N2NC(C3CCC(OC4CCCCC4)CC3)C3C(N)NCNC32)C1",
+      "after": "C=C(C#N)C(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1"
+    },
+    {
+      "recovered_index": "2637",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2638",
+      "field": "warhead",
+      "before": "CC(CN)C(O)N1CCCC(N2NC(C3CCC(OC4CCCCC4)CC3)C3C(N)NCNC32)C1",
+      "after": "C=C(C#N)C(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1"
+    },
+    {
+      "recovered_index": "2638",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2639",
+      "field": "warhead",
+      "before": "CC(CN)C(O)N1CCCC(N2NC(C3CCC(OC4CCCCC4)CC3)C3C(N)NCNC32)C1",
+      "after": "C=C(C#N)C(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1"
+    },
+    {
+      "recovered_index": "2640",
+      "field": "warhead",
+      "before": "CCC(O)CCCCCC1NC(O)C2CCCN2C(O)C(C)NC(O)C(CC2CCCCC2)NC1O",
+      "after": "CCC(=O)CCCCC[C@@H]1NC(=O)[C@H]2CCCN2C(=O)[C@H](C)NC(=O)[C@H](Cc2ccccc2)NC1=O"
+    },
+    {
+      "recovered_index": "2641",
+      "field": "warhead",
+      "before": "CCC(O)CCCCCC1NC(O)C2CCCN2C(O)C(CC2CCC(O)CC2)NC(O)C(CC2CCCCC2)NC1O",
+      "after": "CCC(=O)CCCCC[C@@H]1NC(=O)[C@H]2CCCN2C(=O)[C@H](Cc2ccc(O)cc2)NC(=O)[C@H](Cc2ccccc2)NC1=O"
+    },
+    {
+      "recovered_index": "2642",
+      "field": "warhead",
+      "before": "CCC(O)CCCCCC1NC(O)C2CCCN2C(O)C(CC2CCC(O)CC2)NC(O)C(CC2CCCCC2)NC1O",
+      "after": "CCC(=O)CCCCC[C@@H]1NC(=O)[C@H]2CCCN2C(=O)[C@H](Cc2ccc(O)cc2)NC(=O)[C@H](Cc2ccccc2)NC1=O"
+    },
+    {
+      "recovered_index": "2643",
+      "field": "warhead",
+      "before": "CCC(O)CCCCCC1NC(O)C2CCCN2C(O)C(CC2CCC(O)CC2)NC(O)C(CC2CCCCC2)NC1O",
+      "after": "CCC(=O)CCCCC[C@@H]1NC(=O)[C@H]2CCCN2C(=O)[C@H](Cc2ccc(O)cc2)NC(=O)[C@H](Cc2ccccc2)NC1=O"
+    },
+    {
+      "recovered_index": "2644",
+      "field": "warhead",
+      "before": "CC1NC(O)C(CC2CCCCC2)NC(O)C(CCCCCC(O)NO)NC(O)C2CCCN2C1O",
+      "after": "C[C@@H]1NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@H](CCCCCC(=O)NO)NC(=O)[C@H]2CCCN2C1=O"
+    },
+    {
+      "recovered_index": "2645",
+      "field": "warhead",
+      "before": "ONC(O)CCCCCC1NC(O)C2CCCN2C(O)C(CC2CCC(O)CC2)NC(O)C(CC2CCCCC2)NC1O",
+      "after": "O=C(CCCCC[C@@H]1NC(=O)[C@H]2CCCN2C(=O)[C@H](Cc2ccc(O)cc2)NC(=O)[C@H](Cc2ccccc2)NC1=O)NO"
+    },
+    {
+      "recovered_index": "2646",
+      "field": "warhead",
+      "before": "CC12CCC3C4CCC(O)CC4CC(CCCN)C3C1CCC2O",
+      "after": "C[C@]12CCC3c4ccc(O)cc4C[C@@H](CCCN)C3C1CC[C@@H]2O"
+    },
+    {
+      "recovered_index": "2646",
+      "field": "e3_ligand",
+      "before": "CCC(C)C(NC(O)C(CC1CCC(O)CC1)NC(O)C1CC(O)CN1C(O)C(C)NC(O)C(N)CC(C)C)C(O)OCC1CCCCC1",
+      "after": "CC[C@H](C)[C@H](NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H]1C[C@@H](O)CN1C(=O)[C@H](C)NC(=O)[C@@H](N)CC(C)C)C(=O)OCc1ccccc1"
+    },
+    {
+      "recovered_index": "2647",
+      "field": "warhead",
+      "before": "CC12CCC3C4CCC(O)CC4CC(CCCN)C3C1CCC2O",
+      "after": "C[C@]12CCC3c4ccc(O)cc4C[C@@H](CCCN)C3C1CC[C@@H]2O"
+    },
+    {
+      "recovered_index": "2647",
+      "field": "e3_ligand",
+      "before": "CCC(C)C(NC(O)C(CC1CCC(O)CC1)NC(O)C1CC(O)CN1C(O)C(C)NC(O)C(N)CC(C)C)C(O)OCC1CCCCC1",
+      "after": "CC[C@H](C)[C@H](NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H]1C[C@@H](O)CN1C(=O)[C@H](C)NC(=O)[C@@H](N)CC(C)C)C(=O)OCc1ccccc1"
+    },
+    {
+      "recovered_index": "2648",
+      "field": "warhead",
+      "before": "CC12CCC3C4CCC(O)CC4CC(CCCN)C3C1CCC2O",
+      "after": "C[C@]12CCC3c4ccc(O)cc4C[C@@H](CCCN)C3C1CC[C@@H]2O"
+    },
+    {
+      "recovered_index": "2648",
+      "field": "e3_ligand",
+      "before": "CCC(C)C(NC(O)C(CC1CCC(O)CC1)NC(O)C1CC(O)CN1C(O)C(C)NC(O)C(N)CC(C)C)C(O)OCC1CCCCC1",
+      "after": "CC[C@H](C)[C@H](NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H]1C[C@@H](O)CN1C(=O)[C@H](C)NC(=O)[C@@H](N)CC(C)C)C(=O)OCc1ccccc1"
+    },
+    {
+      "recovered_index": "2649",
+      "field": "warhead",
+      "before": "CC12CCC3C4CCC(O)CC4CC(CCCN)C3C1CCC2O",
+      "after": "C[C@]12CCC3c4ccc(O)cc4C[C@@H](CCCN)C3C1CC[C@@H]2O"
+    },
+    {
+      "recovered_index": "2649",
+      "field": "e3_ligand",
+      "before": "CCC(C)C(NC(O)C(CC1CCC(O)CC1)NC(O)C1CC(O)CN1C(O)C(C)NC(O)C(N)CC(C)C)C(O)OCC1CCCCC1",
+      "after": "CC[C@H](C)[C@H](NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H]1C[C@@H](O)CN1C(=O)[C@H](C)NC(=O)[C@@H](N)CC(C)C)C(=O)OCc1ccccc1"
+    },
+    {
+      "recovered_index": "2650",
+      "field": "warhead",
+      "before": "CC12CCC3C4CCC(O)CC4CC(CCCN)C3C1CCC2O",
+      "after": "C[C@]12CCC3c4ccc(O)cc4C[C@@H](CCCN)C3C1CC[C@@H]2O"
+    },
+    {
+      "recovered_index": "2650",
+      "field": "e3_ligand",
+      "before": "CCC(C)C(NC(O)C(CC1CCC(O)CC1)NC(O)C1CC(O)CN1C(O)C(C)NC(O)C(N)CC(C)C)C(O)OCC1CCCCC1",
+      "after": "CC[C@H](C)[C@H](NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H]1C[C@@H](O)CN1C(=O)[C@H](C)NC(=O)[C@@H](N)CC(C)C)C(=O)OCc1ccccc1"
+    },
+    {
+      "recovered_index": "2651",
+      "field": "warhead",
+      "before": "CC12CCC3C4CCC(O)CC4CC(CCCN)C3C1CCC2O",
+      "after": "C[C@]12CCC3c4ccc(O)cc4C[C@@H](CCCN)C3C1CC[C@@H]2O"
+    },
+    {
+      "recovered_index": "2651",
+      "field": "e3_ligand",
+      "before": "CCC(C)C(NC(O)C(CC1CCC(O)CC1)NC(O)C1CC(O)CN1C(O)C(C)NC(O)C(CC(C)C)NC(O)OCC1CCCCC1)C(N)O",
+      "after": "CC[C@H](C)[C@H](NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H]1C[C@@H](O)CN1C(=O)[C@H](C)NC(=O)[C@H](CC(C)C)NC(=O)OCc1ccccc1)C(N)=O"
+    },
+    {
+      "recovered_index": "2652",
+      "field": "warhead",
+      "before": "NC(O)C1CCC(NC(O)C2NC3(CCCCC3)C3(C(O)NC4CC(Cl)CCC43)C2C2CCCC(Cl)C2F)CC1",
+      "after": "NC(=O)c1ccc(NC(=O)[C@@H]2NC3(CCCCC3)[C@@]3(C(=O)Nc4cc(Cl)ccc43)[C@H]2c2cccc(Cl)c2F)cc1"
+    },
+    {
+      "recovered_index": "2653",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2653",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2654",
+      "field": "warhead",
+      "before": "NC(O)C1NC2(CCCCC2)C2(C(O)NC3CC(Cl)CCC32)C1C1CCCC(Cl)C1F",
+      "after": "NC(=O)[C@@H]1NC2(CCCCC2)[C@@]2(C(=O)Nc3cc(Cl)ccc32)[C@H]1c1cccc(Cl)c1F"
+    },
+    {
+      "recovered_index": "2655",
+      "field": "warhead",
+      "before": "NC(O)C1NC2(CCCCC2)C2(C(O)NC3CC(Cl)CCC32)C1C1CCCC(Cl)C1F",
+      "after": "NC(=O)[C@@H]1NC2(CCCCC2)[C@@]2(C(=O)Nc3cc(Cl)ccc32)[C@H]1c1cccc(Cl)c1F"
+    },
+    {
+      "recovered_index": "2656",
+      "field": "warhead",
+      "before": "NC(O)C1NC2(CCCCC2)C2(C(O)NC3CC(Cl)CCC32)C1C1CCCC(Cl)C1F",
+      "after": "NC(=O)[C@@H]1NC2(CCCCC2)[C@@]2(C(=O)Nc3cc(Cl)ccc32)[C@H]1c1cccc(Cl)c1F"
+    },
+    {
+      "recovered_index": "2657",
+      "field": "warhead",
+      "before": "NC(O)C1NC2(CCCCC2)C2(C(O)NC3CC(Cl)CCC32)C1C1CCCC(Cl)C1F",
+      "after": "NC(=O)[C@@H]1NC2(CCCCC2)[C@@]2(C(=O)Nc3cc(Cl)ccc32)[C@H]1c1cccc(Cl)c1F"
+    },
+    {
+      "recovered_index": "2658",
+      "field": "warhead",
+      "before": "NC(O)C1NC2(CCCCC2)C2(C(O)NC3CC(Cl)CCC32)C1C1CCCC(Cl)C1F",
+      "after": "NC(=O)[C@@H]1NC2(CCCCC2)[C@@]2(C(=O)Nc3cc(Cl)ccc32)[C@H]1c1cccc(Cl)c1F"
+    },
+    {
+      "recovered_index": "2659",
+      "field": "warhead",
+      "before": "NC(O)C1NC2(CCCCC2)C2(C(O)NC3CC(Cl)CCC32)C1C1CCCC(Cl)C1F",
+      "after": "NC(=O)[C@@H]1NC2(CCCCC2)[C@@]2(C(=O)Nc3cc(Cl)ccc32)[C@H]1c1cccc(Cl)c1F"
+    },
+    {
+      "recovered_index": "2660",
+      "field": "warhead",
+      "before": "NC(O)C1NC2(CCCCC2)C2(C(O)NC3CC(Cl)CCC32)C1C1CCCC(Cl)C1F",
+      "after": "NC(=O)[C@@H]1NC2(CCCCC2)[C@@]2(C(=O)Nc3cc(Cl)ccc32)[C@H]1c1cccc(Cl)c1F"
+    },
+    {
+      "recovered_index": "2661",
+      "field": "warhead",
+      "before": "CN1C(C(N)O)C(C2CCCC(Cl)C2F)C2(C(O)NC3CC(Cl)CCC32)C12CCCCC2",
+      "after": "CN1[C@@H](C(N)=O)[C@H](c2cccc(Cl)c2F)[C@]2(C(=O)Nc3cc(Cl)ccc32)C12CCCCC2"
+    },
+    {
+      "recovered_index": "2662",
+      "field": "warhead",
+      "before": "CC1(C)NC(C(N)O)C(C2CCCCC2)C12C(O)NC1CCCCC12",
+      "after": "CC1(C)N[C@@H](C(N)=O)[C@H](c2ccccc2)[C@]12C(=O)Nc1ccccc12"
+    },
+    {
+      "recovered_index": "2663",
+      "field": "warhead",
+      "before": "NC(O)C1CC2(CN1)C(O)NC1CCCCC12",
+      "after": "NC(=O)[C@H]1C[C@@]2(CN1)C(=O)Nc1ccccc12"
+    },
+    {
+      "recovered_index": "2689",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2690",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C(O)C(C3CCC(O)NC3O)C(O)C12",
+      "after": "Nc1cccc2c1C(=O)C(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2691",
+      "field": "warhead",
+      "before": "CCN1CCN(CC2CCC(NC(O)C3CCCC(C4CCC5NC(N)SC5N4)C3)CC2C(F)(F)F)CC1",
+      "after": "CCN1CCN(Cc2ccc(NC(=O)c3cccc(-c4ccc5nc(N)sc5n4)c3)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2692",
+      "field": "warhead",
+      "before": "CCN1CCN(CC2CCC(NC(O)C3CCCC(C4CCC5NC(N)SC5N4)C3)CC2C(F)(F)F)CC1",
+      "after": "CCN1CCN(Cc2ccc(NC(=O)c3cccc(-c4ccc5nc(N)sc5n4)c3)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2692",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2693",
+      "field": "warhead",
+      "before": "CCN1CCN(CC2CCC(NC(O)C3CCCC(C4CCC5NC(N)SC5N4)C3)CC2C(F)(F)F)CC1",
+      "after": "CCN1CCN(Cc2ccc(NC(=O)c3cccc(-c4ccc5nc(N)sc5n4)c3)cc2C(F)(F)F)CC1"
+    },
+    {
+      "recovered_index": "2693",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C(O)C(C3CCC(O)NC3O)C(O)C12",
+      "after": "Nc1cccc2c1C(=O)C(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2694",
+      "field": "warhead",
+      "before": "NC1NCNC2C1C(C1CCC(OC3CCCCC3)CC1)NN2C1CCCN(CO)C1",
+      "after": "Nc1ncnc2c1c(-c1ccc(Oc3ccccc3)cc1)nn2[C@@H]1CCCN(C=O)C1"
+    },
+    {
+      "recovered_index": "2695",
+      "field": "warhead",
+      "before": "CCC(O)N1CCCC(N2NC(C3CCC(OC4CCCCC4)CC3)C3C(N)NCNC32)C1",
+      "after": "C=CC(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1"
+    },
+    {
+      "recovered_index": "2696",
+      "field": "warhead",
+      "before": "CCC(O)N1CCCC(N2NC(C3CCC(OC4CCCCC4)CC3)C3C(N)NCNC32)C1",
+      "after": "C=CC(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1"
+    },
+    {
+      "recovered_index": "2697",
+      "field": "warhead",
+      "before": "CC(CN)C(O)N1CCCC(N2NC(C3CCC(OC4CCCCC4)CC3)C3C(N)NCNC32)C1",
+      "after": "C=C(C#N)C(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1"
+    },
+    {
+      "recovered_index": "2698",
+      "field": "warhead",
+      "before": "CC(CN)C(O)N1CCCC(N2NC(C3CCC(OC4CCCCC4)CC3)C3C(N)NCNC32)C1",
+      "after": "C=C(C#N)C(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1"
+    },
+    {
+      "recovered_index": "2699",
+      "field": "warhead",
+      "before": "CC(CN)C(O)N1CCCC(N2NC(C3CCC(OC4CCCCC4)CC3)C3C(N)NCNC32)C1",
+      "after": "C=C(C#N)C(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1"
+    },
+    {
+      "recovered_index": "2700",
+      "field": "warhead",
+      "before": "CCC(C1CCCCC1)C(C1CCC(O)CC1)C1CCC(OCCNC)CC1",
+      "after": "CC/C(=C(\\c1ccc(O)cc1)c1ccc(OCCNC)cc1)c1ccccc1"
+    },
+    {
+      "recovered_index": "2700",
+      "field": "e3_ligand",
+      "before": "CC(C)CC(CO)NC(O)C(O)C(N)CC1CCCCC1",
+      "after": "CC(C)C[C@@H](C=O)NC(=O)[C@@H](O)[C@H](N)Cc1ccccc1"
+    },
+    {
+      "recovered_index": "2701",
+      "field": "warhead",
+      "before": "CCC(C1CCCCC1)C(C1CCC(O)CC1)C1CCC(OCCNC)CC1",
+      "after": "CC/C(=C(\\c1ccc(O)cc1)c1ccc(OCCNC)cc1)c1ccccc1"
+    },
+    {
+      "recovered_index": "2701",
+      "field": "e3_ligand",
+      "before": "CC(C)CC(CO)NC(O)C(O)C(N)CC1CCCCC1",
+      "after": "CC(C)C[C@@H](C=O)NC(=O)[C@@H](O)[C@H](N)Cc1ccccc1"
+    },
+    {
+      "recovered_index": "2702",
+      "field": "warhead",
+      "before": "CCC(C1CCCCC1)C(C1CCC(O)CC1)C1CCC(OCCNC)CC1",
+      "after": "CC/C(=C(\\c1ccc(O)cc1)c1ccc(OCCNC)cc1)c1ccccc1"
+    },
+    {
+      "recovered_index": "2702",
+      "field": "e3_ligand",
+      "before": "CC(C)CC(CO)NC(O)C(O)C(N)CC1CCCCC1",
+      "after": "CC(C)C[C@@H](C=O)NC(=O)[C@@H](O)[C@H](N)Cc1ccccc1"
+    },
+    {
+      "recovered_index": "2703",
+      "field": "warhead",
+      "before": "NC1NCNC2C1C(C1CCC(OC3CCCCC3)CC1)NN2C1CCCN(CO)C1",
+      "after": "Nc1ncnc2c1c(-c1ccc(Oc3ccccc3)cc1)nn2[C@@H]1CCCN(C=O)C1"
+    },
+    {
+      "recovered_index": "2703",
+      "field": "e3_ligand",
+      "before": "CNC(C)C(O)NC(C1CCCCC1)C(O)N1CC(N)CC1C(O)NC1CCCC2CCCCC21",
+      "after": "CN[C@@H](C)C(=O)N[C@H](C(=O)N1C[C@@H](N)C[C@H]1C(=O)N[C@@H]1CCCc2ccccc21)C1CCCCC1"
+    },
+    {
+      "recovered_index": "2704",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(NCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2705",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(NCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2706",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(NCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2707",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(NCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2708",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(NCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2709",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(NCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2710",
+      "field": "warhead",
+      "before": "CC(C)C1CNN2C(NCC3CCCCC3)CC(NCCCCCCN)NC12",
+      "after": "CC(C)c1cnn2c(NCc3ccccc3)cc(NCCCCCCN)nc12"
+    },
+    {
+      "recovered_index": "2714",
+      "field": "warhead",
+      "before": "CC(C)C1CNN2C(NCC3CCCCC3)CC(NCCCCCCN)NC12",
+      "after": "CC(C)c1cnn2c(NCc3ccccc3)cc(NCCCCCCN)nc12"
+    },
+    {
+      "recovered_index": "2715",
+      "field": "warhead",
+      "before": "CC(C)C1CNN2C(NCC3CCCCC3)CC(NCCCCCCN)NC12",
+      "after": "CC(C)c1cnn2c(NCc3ccccc3)cc(NCCCCCCN)nc12"
+    },
+    {
+      "recovered_index": "2754",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2754",
+      "field": "e3_ligand",
+      "before": "CCOC(O)CC(C1CCC(C)C(CN2CC(C)OC3CCCCC3S2(O)O)C1)C1CC(O)C2C(C1)NNN2C",
+      "after": "CCOC(=O)C[C@@H](c1ccc(C)c(CN2C[C@@H](C)Oc3ccccc3S2(=O)=O)c1)c1cc(O)c2c(c1)nnn2C"
+    },
+    {
+      "recovered_index": "2755",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2755",
+      "field": "e3_ligand",
+      "before": "CCOC(O)CC(C1CCC(C)C(CN2CC(C)OC3CCCCC3S2(O)O)C1)C1CC(O)C2C(C1)NNN2C",
+      "after": "CCOC(=O)C[C@@H](c1ccc(C)c(CN2C[C@@H](C)Oc3ccccc3S2(=O)=O)c1)c1cc(O)c2c(c1)nnn2C"
+    },
+    {
+      "recovered_index": "2756",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2756",
+      "field": "e3_ligand",
+      "before": "CCOC(O)CC(C1CCC(C)C(CN2CC(C)OC3CCCCC3S2(O)O)C1)C1CC(O)C2C(C1)NNN2C",
+      "after": "CCOC(=O)C[C@@H](c1ccc(C)c(CN2C[C@@H](C)Oc3ccccc3S2(=O)=O)c1)c1cc(O)c2c(c1)nnn2C"
+    },
+    {
+      "recovered_index": "2757",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2757",
+      "field": "e3_ligand",
+      "before": "CC1CN(CC2CC(C(CC(O)O)C3CC(O)C4C(C3)NNN4C)CCC2C)S(O)(O)C2CCCCC2O1",
+      "after": "Cc1ccc([C@H](CC(=O)O)c2cc(O)c3c(c2)nnn3C)cc1CN1C[C@@H](C)Oc2ccccc2S1(=O)=O"
+    },
+    {
+      "recovered_index": "2758",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2758",
+      "field": "e3_ligand",
+      "before": "CC1CN(CC2CC(C(CC(O)O)C3CC(O)C4C(C3)NNN4C)CCC2C)S(O)(O)C2CCCCC2O1",
+      "after": "Cc1ccc([C@H](CC(=O)O)c2cc(O)c3c(c2)nnn3C)cc1CN1C[C@@H](C)Oc2ccccc2S1(=O)=O"
+    },
+    {
+      "recovered_index": "2759",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2759",
+      "field": "e3_ligand",
+      "before": "CC1CN(CC2CC(C(CC(O)O)C3CC(O)C4C(C3)NNN4C)CCC2C)S(O)(O)C2CCCCC2O1",
+      "after": "Cc1ccc([C@H](CC(=O)O)c2cc(O)c3c(c2)nnn3C)cc1CN1C[C@@H](C)Oc2ccccc2S1(=O)=O"
+    },
+    {
+      "recovered_index": "2760",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2760",
+      "field": "e3_ligand",
+      "before": "CC(O)CC(C1CCC(C)C(CN2CC(C)OC3CCCCC3S2(O)O)C1)C1CC(O)C2NNN(C)C2C1",
+      "after": "CC(=O)C[C@@H](c1ccc(C)c(CN2C[C@@H](C)Oc3ccccc3S2(=O)=O)c1)c1cc(O)c2nnn(C)c2c1"
+    },
+    {
+      "recovered_index": "2761",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2761",
+      "field": "e3_ligand",
+      "before": "CC(O)CC(C1CCC(C)C(CN2CC(C)OC3CCCCC3S2(O)O)C1)C1CC(O)C2NNN(C)C2C1",
+      "after": "CC(=O)C[C@@H](c1ccc(C)c(CN2C[C@@H](C)Oc3ccccc3S2(=O)=O)c1)c1cc(O)c2nnn(C)c2c1"
+    },
+    {
+      "recovered_index": "2762",
+      "field": "warhead",
+      "before": "CC1SC2C(C1C)C(C1CCC(Cl)CC1)NC(CCO)C1NNC(C)N12",
+      "after": "Cc1sc2c(c1C)C(c1ccc(Cl)cc1)=N[C@@H](CC=O)c1nnc(C)n1-2"
+    },
+    {
+      "recovered_index": "2762",
+      "field": "e3_ligand",
+      "before": "CC(O)CC(C1CCC(C)C(CN2CC(C)OC3CCCCC3S2(O)O)C1)C1CC(O)C2NNN(C)C2C1",
+      "after": "CC(=O)C[C@@H](c1ccc(C)c(CN2C[C@@H](C)Oc3ccccc3S2(=O)=O)c1)c1cc(O)c2nnn(C)c2c1"
+    },
+    {
+      "recovered_index": "2763",
+      "field": "warhead",
+      "before": "CC1CC(CNCCCC(N)O)CC(C)C1C1NCN(C)C1C1CCNC2CC(F)CCC21",
+      "after": "Cc1cc(CNCCCC(N)=O)cc(C)c1-c1ncn(C)c1-c1ccnc2cc(F)ccc12"
+    },
+    {
+      "recovered_index": "2763",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2764",
+      "field": "warhead",
+      "before": "CC1CC(CNCCCC(N)O)CC(C)C1C1NCN(C)C1C1CCNC2CC(F)CCC21",
+      "after": "Cc1cc(CNCCCC(N)=O)cc(C)c1-c1ncn(C)c1-c1ccnc2cc(F)ccc12"
+    },
+    {
+      "recovered_index": "2764",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2765",
+      "field": "warhead",
+      "before": "CC1CC(CNCCCC(N)O)CC(C)C1C1NCN(C)C1C1CCNC2CC(F)CCC21",
+      "after": "Cc1cc(CNCCCC(N)=O)cc(C)c1-c1ncn(C)c1-c1ccnc2cc(F)ccc12"
+    },
+    {
+      "recovered_index": "2765",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2766",
+      "field": "warhead",
+      "before": "CC1CC(CNCCCC(N)O)CC(C)C1C1NCN(C)C1C1CCNC2CC(F)CCC21",
+      "after": "Cc1cc(CNCCCC(N)=O)cc(C)c1-c1ncn(C)c1-c1ccnc2cc(F)ccc12"
+    },
+    {
+      "recovered_index": "2766",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2767",
+      "field": "warhead",
+      "before": "CC1CC(CNCCCC(N)O)CC(C)C1C1NCN(C)C1C1CCNC2CC(F)CCC21",
+      "after": "Cc1cc(CNCCCC(N)=O)cc(C)c1-c1ncn(C)c1-c1ccnc2cc(F)ccc12"
+    },
+    {
+      "recovered_index": "2767",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2768",
+      "field": "warhead",
+      "before": "CC1CC(CNCCCC(N)O)CC(C)C1C1NCN(C)C1C1CCNC2CC(F)CCC21",
+      "after": "Cc1cc(CNCCCC(N)=O)cc(C)c1-c1ncn(C)c1-c1ccnc2cc(F)ccc12"
+    },
+    {
+      "recovered_index": "2768",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(C(CC(N)O)NC(O)C2CC(O)CN2C(O)C(NC(O)C2(F)CC2)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](CC(N)=O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC(=O)C2(F)CC2)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2769",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2769",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2770",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2770",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2771",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2771",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2772",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2772",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2773",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2773",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2774",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2774",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2775",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2775",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2776",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2776",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2777",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2777",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2778",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2778",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(NCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2779",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCNCO)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCNC=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2779",
+      "field": "e3_ligand",
+      "before": "CC(NC(O)C1CC(O)CN1C(O)C(NCO)C(C)(C)C)C1CCC(C2SCNC2C)CC1",
+      "after": "Cc1ncsc1-c1ccc([C@H](C)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2780",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2780",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2781",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2781",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2782",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2782",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2783",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2783",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2784",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2784",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2785",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2785",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2786",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2786",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2787",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2787",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2788",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2788",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2789",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2789",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2790",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2790",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2791",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2791",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2792",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCNCO)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCNC=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2792",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2793",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2794",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2794",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1CN(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1CN(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2795",
+      "field": "warhead",
+      "before": "CC1CC(O)C2NCNC(N3CCN(C(O)C(CNCCC(N)O)C4CCC(Cl)CC4)CC3)C12",
+      "after": "C[C@@H]1C[C@@H](O)c2ncnc(N3CCN(C(=O)[C@H](CNCCC(N)=O)c4ccc(Cl)cc4)CC3)c21"
+    },
+    {
+      "recovered_index": "2796",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2796",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2797",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2797",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2798",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2798",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2799",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2799",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2800",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2800",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2801",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2801",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2802",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2802",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2803",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2803",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2804",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2804",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2805",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2805",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2806",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2806",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2807",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2807",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2808",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2808",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2809",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2809",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2810",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2810",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2811",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2811",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2812",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2812",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2813",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2813",
+      "field": "e3_ligand",
+      "before": "CC1NCSC1C1CCC(CNC(O)C2CC(O)CN2C(O)C(NCO)C(C)(C)C)CC1",
+      "after": "Cc1ncsc1-c1ccc(CNC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](NC=O)C(C)(C)C)cc1"
+    },
+    {
+      "recovered_index": "2814",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2814",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2815",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2815",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2816",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2816",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2817",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2817",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2818",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2818",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2819",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2819",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2820",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2820",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2821",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2821",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2822",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2822",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2823",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2823",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2824",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2824",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2825",
+      "field": "warhead",
+      "before": "CCN1C(C2NONC2N)NC2C(CCC(C)(C)O)NCC(OCCCNCCCC(N)O)C21",
+      "after": "CCn1c(-c2nonc2N)nc2c(C#CC(C)(C)O)ncc(OCCCNCCCC(N)=O)c21"
+    },
+    {
+      "recovered_index": "2825",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2826",
+      "field": "warhead",
+      "before": "OCN1CCN(C(O)C2CCN(C3CCC(NC(O)C4CNC(OC5CCCCC5)NC4)CC3)CC2)CC1",
+      "after": "O=CN1CCN(C(=O)C2CCN(c3ccc(NC(=O)c4cnc(Oc5ccccc5)nc4)cc3)CC2)CC1"
+    },
+    {
+      "recovered_index": "2826",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2827",
+      "field": "warhead",
+      "before": "OCN1CCN(C(O)C2CCN(C3CCC(NC(O)C4CNC(OC5CCCCC5)NC4)CC3)CC2)CC1",
+      "after": "O=CN1CCN(C(=O)C2CCN(c3ccc(NC(=O)c4cnc(Oc5ccccc5)nc4)cc3)CC2)CC1"
+    },
+    {
+      "recovered_index": "2827",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2828",
+      "field": "warhead",
+      "before": "OCN1CCN(C(O)C2CCN(C3CCC(NC(O)C4CNC(OC5CCCCC5)NC4)CC3)CC2)CC1",
+      "after": "O=CN1CCN(C(=O)C2CCN(c3ccc(NC(=O)c4cnc(Oc5ccccc5)nc4)cc3)CC2)CC1"
+    },
+    {
+      "recovered_index": "2828",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2829",
+      "field": "warhead",
+      "before": "OCN1CCN(C(O)C2CCN(C3CCC(NC(O)C4CNC(OC5CCCCC5)NC4)CC3)CC2)CC1",
+      "after": "O=CN1CCN(C(=O)C2CCN(c3ccc(NC(=O)c4cnc(Oc5ccccc5)nc4)cc3)CC2)CC1"
+    },
+    {
+      "recovered_index": "2829",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2830",
+      "field": "warhead",
+      "before": "OCN1CCN(C(O)C2CCN(C3CCC(NC(O)C4CNC(OC5CCCCC5)NC4)CC3)CC2)CC1",
+      "after": "O=CN1CCN(C(=O)C2CCN(c3ccc(NC(=O)c4cnc(Oc5ccccc5)nc4)cc3)CC2)CC1"
+    },
+    {
+      "recovered_index": "2830",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "2832",
+      "field": "warhead",
+      "before": "NC(O)C1CCN(C2CCC(NC(O)C3CNC(OC4CCCCC4)NC3)CC2)CC1",
+      "after": "NC(=O)C1CCN(c2ccc(NC(=O)c3cnc(Oc4ccccc4)nc3)cc2)CC1"
+    },
+    {
+      "recovered_index": "2832",
+      "field": "e3_ligand",
+      "before": "NC1CCCC2C1C(O)N(C1CCC(O)NC1O)C2O",
+      "after": "Nc1cccc2c1C(=O)N(C1CCC(=O)NC1=O)C2=O"
+    },
+    {
+      "recovered_index": "760",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "760",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "760",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "760",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "761",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "761",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "761",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "761",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "762",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "762",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "762",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "762",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "763",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "763",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "763",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "763",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "764",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "764",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "764",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "764",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "765",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "765",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "765",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "765",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "767",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "767",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "767",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "767",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "768",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "768",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "768",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "768",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "769",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "769",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "769",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "769",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "770",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "770",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "770",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "770",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "2220",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "2220",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "2220",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "2220",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "2223",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "2223",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "2223",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "2223",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "2226",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "2226",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "2226",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "2226",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "2229",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "2229",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "2229",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "2229",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "2232",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "2232",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "2232",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "2232",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "2235",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "2235",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "2235",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "2235",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "2238",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "2238",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "2238",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "2238",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "2240",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "2240",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "2240",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "2240",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "2242",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "2242",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "2242",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "2242",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "2244",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "2244",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "2244",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "2244",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "2426",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "2426",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "2426",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "2426",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "2428",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "2428",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "2428",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "2428",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "2430",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "2430",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "2430",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "2430",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "2432",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "2432",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "2432",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "2432",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "2434",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "2434",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "2434",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "2434",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    },
+    {
+      "recovered_index": "2436",
+      "field": "target_sequence",
+      "before": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKELREATSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA",
+      "after": "MRPSGTAGAALLALLAALCPASRALEEKKVCQGTSNKLTQLGTFEDHFLSLQRMFNNCEVVLGNLEITYVQRNYDLSFLKTIQEVAGYVLIALNTVERIPLENLQIIRGNMYYENSYALAVLSNYDANKTGLKELPMRNLQEILHGAVRFSNNPALCNVESIQWRDIVSSDFLSNMSMDFQNHLGSCQKCDPSCPNGSCWGAGEENCQKLTKIICAQQCSGRCRGKSPSDCCHNQCAAGCTGPRESDCLVCRKFRDEATCKDTCPPLMLYNPTTYQMDVNPEGKYSFGATCVKKCPRNYVVTDHGSCVRACGADSYEMEEDGVRKCKKCEGPCRKVCNGIGIGEFKDSLSINATNIKHFKNCTSISGDLHILPVAFRGDSFTHTPPLDPQELDILKTVKEITGFLLIQAWPENRTDLHAFENLEIIRGRTKQHGQFSLAVVSLNITSLGLRSLKEISDGDVIISGNKNLCYANTINWKKLFGTSGQKTKIISNRGENSCKATGQVCHALCSPEGCWGPEPRDCVSCRNVSRGRECVDKCNLLEGEPREFVENSECIQCHPECLPQAMNITCTGRGPDNCIQCAHYIDGPHCVKTCPAGVMGENNTLVWKYADAGHVCHLCHPNCTYGCTGPGLEGCPTNGPKIPSIATGMVGALLLLLVVALGIGLFMRRRHIVRKRTLRRLLQERELVEPLTPSGEAPNQALLRILKETEFKKIKVLGSGAFGTVYKGLWIPEGEKVKIPVAIKTSPKANKEILDEAYVMASVDNPHVCRLLGICLTSTVQLITQLMPFGCLLDYVREHKDNIGSQYLLNWCVQIAKGMNYLEDRRLVHRDLAARNVLVKTPQHVKITDFGLAKLLGAEEKEYHAEGGKVPIKWMALESILHRIYTHQSDVWSYGVTVWELMTFGSKPYDGIPASEISSILEKGERLPQPPICTIDVYMIMVKCWMIDADSRPKFRELIIEFSKMARDPQRYLVIQGDERMHLPSPTDSNFYRALMDEEDMDDVVDADEYLIPQQGFFSSPSTSRTPLLSSLSATSNNSTVACIDRNGLQSCPIKEDSFLQRYSSDPTGALTEDSIDDTFLPVPEYINQSVPKRPAGSVQNPVYHNQPLNPAPSRDPHYQDPHSTAVGNPEYLNTVQPTCVNSTFDSPAHWAQKGSHQISLDNPDYQQDFFPKEAKPNGIFKGSTAENAEYLRVAPQSSEFIGA"
+    },
+    {
+      "recovered_index": "2436",
+      "field": "target_sequence_source",
+      "before": "canonical",
+      "after": "canonical+E746_A750del"
+    },
+    {
+      "recovered_index": "2436",
+      "field": "mutations_applied",
+      "before": "",
+      "after": "E746_A750del"
+    },
+    {
+      "recovered_index": "2436",
+      "field": "target_sequence_length",
+      "before": "1210",
+      "after": "1205"
+    }
+  ]
+}

@@ -1,0 +1,2241 @@
+{
+  "method": "DeepPROTACs public architecture with PROTAC-8K mapped pockets/ligands",
+  "seed": 2026,
+  "best_epoch": 29,
+  "best_validation_auc": 0.7750805585392052,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.6476989326552606,
+      "validation_auc": 0.5404940923737916
+    },
+    {
+      "epoch": 2,
+      "loss": 0.6351287721398291,
+      "validation_auc": 0.5682062298603652
+    },
+    {
+      "epoch": 3,
+      "loss": 0.6223804751215779,
+      "validation_auc": 0.5731471535982814
+    },
+    {
+      "epoch": 4,
+      "loss": 0.6099310601319599,
+      "validation_auc": 0.6038668098818475
+    },
+    {
+      "epoch": 5,
+      "loss": 0.5986014708981547,
+      "validation_auc": 0.6219119226638024
+    },
+    {
+      "epoch": 6,
+      "loss": 0.5907766489495694,
+      "validation_auc": 0.6094522019334051
+    },
+    {
+      "epoch": 7,
+      "loss": 0.5835490650810733,
+      "validation_auc": 0.62921589688507
+    },
+    {
+      "epoch": 8,
+      "loss": 0.579111074757688,
+      "validation_auc": 0.641890440386681
+    },
+    {
+      "epoch": 9,
+      "loss": 0.5624462633141563,
+      "validation_auc": 0.6363050483351236
+    },
+    {
+      "epoch": 10,
+      "loss": 0.5522606550498701,
+      "validation_auc": 0.6584317937701397
+    },
+    {
+      "epoch": 11,
+      "loss": 0.540408398789909,
+      "validation_auc": 0.678625134264232
+    },
+    {
+      "epoch": 12,
+      "loss": 0.5264206068249235,
+      "validation_auc": 0.6738990332975295
+    },
+    {
+      "epoch": 13,
+      "loss": 0.5210378794480517,
+      "validation_auc": 0.7048335123523093
+    },
+    {
+      "epoch": 14,
+      "loss": 0.507866246112752,
+      "validation_auc": 0.710204081632653
+    },
+    {
+      "epoch": 15,
+      "loss": 0.5036012821062723,
+      "validation_auc": 0.6973147153598281
+    },
+    {
+      "epoch": 16,
+      "loss": 0.4883518907138043,
+      "validation_auc": 0.6917293233082706
+    },
+    {
+      "epoch": 17,
+      "loss": 0.47739474978939234,
+      "validation_auc": 0.7022556390977444
+    },
+    {
+      "epoch": 18,
+      "loss": 0.47260040511757556,
+      "validation_auc": 0.7342642320085929
+    },
+    {
+      "epoch": 19,
+      "loss": 0.4581821515809319,
+      "validation_auc": 0.7327604726100967
+    },
+    {
+      "epoch": 20,
+      "loss": 0.4499363518228568,
+      "validation_auc": 0.7454350161117079
+    },
+    {
+      "epoch": 21,
+      "loss": 0.44581195276852914,
+      "validation_auc": 0.7422126745435016
+    },
+    {
+      "epoch": 22,
+      "loss": 0.43523225724640274,
+      "validation_auc": 0.7370569280343716
+    },
+    {
+      "epoch": 23,
+      "loss": 0.42966652512007447,
+      "validation_auc": 0.7561761546723953
+    },
+    {
+      "epoch": 24,
+      "loss": 0.42115835127011175,
+      "validation_auc": 0.7493018259935553
+    },
+    {
+      "epoch": 25,
+      "loss": 0.41366648287199004,
+      "validation_auc": 0.7538131041890441
+    },
+    {
+      "epoch": 26,
+      "loss": 0.40406787237050434,
+      "validation_auc": 0.7660580021482277
+    },
+    {
+      "epoch": 27,
+      "loss": 0.3986430234798261,
+      "validation_auc": 0.7617615467239527
+    },
+    {
+      "epoch": 28,
+      "loss": 0.3890939619079621,
+      "validation_auc": 0.7591836734693878
+    },
+    {
+      "epoch": 29,
+      "loss": 0.390011076152779,
+      "validation_auc": 0.7750805585392052
+    },
+    {
+      "epoch": 30,
+      "loss": 0.37676760747155,
+      "validation_auc": 0.7578947368421052
+    }
+  ],
+  "predictions": {
+    "validation": [
+      {
+        "recovered_index": "38",
+        "probability": 0.2784747779369354
+      },
+      {
+        "recovered_index": "1219",
+        "probability": 0.021933818235993385
+      },
+      {
+        "recovered_index": "1342",
+        "probability": 0.1398613452911377
+      },
+      {
+        "recovered_index": "271",
+        "probability": 0.3429655432701111
+      },
+      {
+        "recovered_index": "1689",
+        "probability": 0.583965003490448
+      },
+      {
+        "recovered_index": "32",
+        "probability": 0.32691293954849243
+      },
+      {
+        "recovered_index": "1488",
+        "probability": 0.07941260933876038
+      },
+      {
+        "recovered_index": "2010",
+        "probability": 0.021622585132718086
+      },
+      {
+        "recovered_index": "1347",
+        "probability": 0.07549332082271576
+      },
+      {
+        "recovered_index": "2265",
+        "probability": 0.8622103333473206
+      },
+      {
+        "recovered_index": "2300",
+        "probability": 0.135600283741951
+      },
+      {
+        "recovered_index": "1218",
+        "probability": 0.020979326218366623
+      },
+      {
+        "recovered_index": "1156",
+        "probability": 0.1263609379529953
+      },
+      {
+        "recovered_index": "357",
+        "probability": 0.4319203197956085
+      },
+      {
+        "recovered_index": "1182",
+        "probability": 0.04924028366804123
+      },
+      {
+        "recovered_index": "997",
+        "probability": 0.012157290242612362
+      },
+      {
+        "recovered_index": "2191",
+        "probability": 0.21695177257061005
+      },
+      {
+        "recovered_index": "216",
+        "probability": 0.22239133715629578
+      },
+      {
+        "recovered_index": "261",
+        "probability": 0.018973447382450104
+      },
+      {
+        "recovered_index": "2798",
+        "probability": 0.010985597036778927
+      },
+      {
+        "recovered_index": "1627",
+        "probability": 0.6863572001457214
+      },
+      {
+        "recovered_index": "952",
+        "probability": 0.5003342628479004
+      },
+      {
+        "recovered_index": "299",
+        "probability": 0.5658459663391113
+      },
+      {
+        "recovered_index": "938",
+        "probability": 0.3499549329280853
+      },
+      {
+        "recovered_index": "1371",
+        "probability": 0.019798675552010536
+      },
+      {
+        "recovered_index": "505",
+        "probability": 0.9366875886917114
+      },
+      {
+        "recovered_index": "699",
+        "probability": 0.9483003616333008
+      },
+      {
+        "recovered_index": "287",
+        "probability": 0.5191174149513245
+      },
+      {
+        "recovered_index": "452",
+        "probability": 0.3259071111679077
+      },
+      {
+        "recovered_index": "1597",
+        "probability": 0.5810043215751648
+      },
+      {
+        "recovered_index": "1948",
+        "probability": 0.8556084036827087
+      },
+      {
+        "recovered_index": "1540",
+        "probability": 0.7705581188201904
+      },
+      {
+        "recovered_index": "1755",
+        "probability": 0.9126222133636475
+      },
+      {
+        "recovered_index": "838",
+        "probability": 0.48863986134529114
+      },
+      {
+        "recovered_index": "2726",
+        "probability": 0.13635627925395966
+      },
+      {
+        "recovered_index": "1930",
+        "probability": 0.524808406829834
+      },
+      {
+        "recovered_index": "856",
+        "probability": 0.7571283578872681
+      },
+      {
+        "recovered_index": "504",
+        "probability": 0.7539035081863403
+      },
+      {
+        "recovered_index": "781",
+        "probability": 0.3304070234298706
+      },
+      {
+        "recovered_index": "650",
+        "probability": 0.22437115013599396
+      },
+      {
+        "recovered_index": "1919",
+        "probability": 0.545855700969696
+      },
+      {
+        "recovered_index": "190",
+        "probability": 0.9768779277801514
+      },
+      {
+        "recovered_index": "1866",
+        "probability": 0.5034956932067871
+      },
+      {
+        "recovered_index": "864",
+        "probability": 0.9803469181060791
+      },
+      {
+        "recovered_index": "1696",
+        "probability": 0.31547287106513977
+      },
+      {
+        "recovered_index": "264",
+        "probability": 0.08948411792516708
+      },
+      {
+        "recovered_index": "1938",
+        "probability": 0.9711248874664307
+      },
+      {
+        "recovered_index": "1867",
+        "probability": 0.48572635650634766
+      },
+      {
+        "recovered_index": "695",
+        "probability": 0.9483003616333008
+      },
+      {
+        "recovered_index": "1395",
+        "probability": 0.5614766478538513
+      },
+      {
+        "recovered_index": "1257",
+        "probability": 0.25612711906433105
+      },
+      {
+        "recovered_index": "977",
+        "probability": 0.057908911257982254
+      },
+      {
+        "recovered_index": "1695",
+        "probability": 0.3404618799686432
+      },
+      {
+        "recovered_index": "88",
+        "probability": 0.29385170340538025
+      },
+      {
+        "recovered_index": "822",
+        "probability": 0.4156540632247925
+      },
+      {
+        "recovered_index": "273",
+        "probability": 0.5105860829353333
+      },
+      {
+        "recovered_index": "1670",
+        "probability": 0.7330814599990845
+      },
+      {
+        "recovered_index": "573",
+        "probability": 0.0921400859951973
+      },
+      {
+        "recovered_index": "2068",
+        "probability": 0.08711982518434525
+      },
+      {
+        "recovered_index": "1008",
+        "probability": 0.2145172655582428
+      },
+      {
+        "recovered_index": "910",
+        "probability": 0.1477910876274109
+      },
+      {
+        "recovered_index": "1473",
+        "probability": 0.04728901386260986
+      },
+      {
+        "recovered_index": "474",
+        "probability": 0.00955183058977127
+      },
+      {
+        "recovered_index": "196",
+        "probability": 0.9722070693969727
+      },
+      {
+        "recovered_index": "877",
+        "probability": 0.03794239088892937
+      },
+      {
+        "recovered_index": "841",
+        "probability": 0.8709030747413635
+      },
+      {
+        "recovered_index": "186",
+        "probability": 0.8748411536216736
+      },
+      {
+        "recovered_index": "402",
+        "probability": 0.004194698296487331
+      },
+      {
+        "recovered_index": "2774",
+        "probability": 0.37058380246162415
+      },
+      {
+        "recovered_index": "40",
+        "probability": 0.08014976233243942
+      },
+      {
+        "recovered_index": "2421",
+        "probability": 0.3584528863430023
+      },
+      {
+        "recovered_index": "2099",
+        "probability": 0.993707537651062
+      },
+      {
+        "recovered_index": "816",
+        "probability": 0.2575245797634125
+      },
+      {
+        "recovered_index": "2089",
+        "probability": 0.3151662349700928
+      },
+      {
+        "recovered_index": "81",
+        "probability": 0.7334567308425903
+      },
+      {
+        "recovered_index": "2053",
+        "probability": 0.07406572997570038
+      },
+      {
+        "recovered_index": "1582",
+        "probability": 0.7860063314437866
+      },
+      {
+        "recovered_index": "928",
+        "probability": 0.3822855055332184
+      },
+      {
+        "recovered_index": "2271",
+        "probability": 0.8859999179840088
+      },
+      {
+        "recovered_index": "1341",
+        "probability": 0.12646538019180298
+      },
+      {
+        "recovered_index": "43",
+        "probability": 0.3662049174308777
+      },
+      {
+        "recovered_index": "934",
+        "probability": 0.0699470117688179
+      },
+      {
+        "recovered_index": "54",
+        "probability": 0.2250036746263504
+      },
+      {
+        "recovered_index": "1978",
+        "probability": 0.15385329723358154
+      },
+      {
+        "recovered_index": "1998",
+        "probability": 0.38731494545936584
+      },
+      {
+        "recovered_index": "1452",
+        "probability": 0.45364296436309814
+      },
+      {
+        "recovered_index": "2054",
+        "probability": 0.07131373882293701
+      },
+      {
+        "recovered_index": "1960",
+        "probability": 0.004188910126686096
+      },
+      {
+        "recovered_index": "1541",
+        "probability": 0.7858301997184753
+      },
+      {
+        "recovered_index": "706",
+        "probability": 0.3726283311843872
+      },
+      {
+        "recovered_index": "1979",
+        "probability": 0.18359360098838806
+      },
+      {
+        "recovered_index": "2730",
+        "probability": 0.28931185603141785
+      },
+      {
+        "recovered_index": "472",
+        "probability": 0.2590573728084564
+      },
+      {
+        "recovered_index": "825",
+        "probability": 0.6289440989494324
+      },
+      {
+        "recovered_index": "1567",
+        "probability": 0.014060956425964832
+      },
+      {
+        "recovered_index": "1006",
+        "probability": 0.018024573102593422
+      },
+      {
+        "recovered_index": "22",
+        "probability": 0.10505065321922302
+      },
+      {
+        "recovered_index": "883",
+        "probability": 0.04175027459859848
+      },
+      {
+        "recovered_index": "393",
+        "probability": 0.6818017363548279
+      },
+      {
+        "recovered_index": "936",
+        "probability": 0.06970003247261047
+      },
+      {
+        "recovered_index": "1441",
+        "probability": 0.7140582799911499
+      },
+      {
+        "recovered_index": "1485",
+        "probability": 0.0636708214879036
+      },
+      {
+        "recovered_index": "1517",
+        "probability": 0.6248924136161804
+      },
+      {
+        "recovered_index": "1151",
+        "probability": 0.8526424169540405
+      },
+      {
+        "recovered_index": "932",
+        "probability": 0.05482339859008789
+      },
+      {
+        "recovered_index": "269",
+        "probability": 0.2982679307460785
+      },
+      {
+        "recovered_index": "1925",
+        "probability": 0.6286545395851135
+      },
+      {
+        "recovered_index": "1878",
+        "probability": 0.4786083400249481
+      },
+      {
+        "recovered_index": "407",
+        "probability": 0.15768538415431976
+      },
+      {
+        "recovered_index": "858",
+        "probability": 0.8709030747413635
+      },
+      {
+        "recovered_index": "1225",
+        "probability": 0.3747711479663849
+      },
+      {
+        "recovered_index": "307",
+        "probability": 0.6813494563102722
+      },
+      {
+        "recovered_index": "1662",
+        "probability": 0.09801211208105087
+      },
+      {
+        "recovered_index": "849",
+        "probability": 0.9374175071716309
+      },
+      {
+        "recovered_index": "1945",
+        "probability": 0.9155014753341675
+      },
+      {
+        "recovered_index": "1995",
+        "probability": 0.06739512085914612
+      },
+      {
+        "recovered_index": "657",
+        "probability": 0.1182977631688118
+      },
+      {
+        "recovered_index": "74",
+        "probability": 0.7112555503845215
+      },
+      {
+        "recovered_index": "558",
+        "probability": 0.11692500859498978
+      },
+      {
+        "recovered_index": "25",
+        "probability": 0.0932706743478775
+      },
+      {
+        "recovered_index": "982",
+        "probability": 0.02523658238351345
+      },
+      {
+        "recovered_index": "832",
+        "probability": 0.31610071659088135
+      },
+      {
+        "recovered_index": "1489",
+        "probability": 0.12217330187559128
+      },
+      {
+        "recovered_index": "284",
+        "probability": 0.49147534370422363
+      },
+      {
+        "recovered_index": "615",
+        "probability": 0.14688977599143982
+      },
+      {
+        "recovered_index": "815",
+        "probability": 0.27945926785469055
+      },
+      {
+        "recovered_index": "2446",
+        "probability": 0.6751062273979187
+      },
+      {
+        "recovered_index": "1769",
+        "probability": 0.993064820766449
+      },
+      {
+        "recovered_index": "2190",
+        "probability": 0.2794806659221649
+      },
+      {
+        "recovered_index": "298",
+        "probability": 0.2618885636329651
+      },
+      {
+        "recovered_index": "1813",
+        "probability": 0.9711490869522095
+      },
+      {
+        "recovered_index": "2193",
+        "probability": 0.328285813331604
+      },
+      {
+        "recovered_index": "2396",
+        "probability": 0.17670737206935883
+      },
+      {
+        "recovered_index": "1731",
+        "probability": 0.534199059009552
+      },
+      {
+        "recovered_index": "697",
+        "probability": 0.9227902293205261
+      },
+      {
+        "recovered_index": "1035",
+        "probability": 0.9064146280288696
+      },
+      {
+        "recovered_index": "1827",
+        "probability": 0.0865975096821785
+      },
+      {
+        "recovered_index": "1900",
+        "probability": 0.33177053928375244
+      },
+      {
+        "recovered_index": "2209",
+        "probability": 0.13442249596118927
+      },
+      {
+        "recovered_index": "2800",
+        "probability": 0.011249960400164127
+      },
+      {
+        "recovered_index": "76",
+        "probability": 0.7391650676727295
+      },
+      {
+        "recovered_index": "2287",
+        "probability": 0.5040735602378845
+      },
+      {
+        "recovered_index": "2416",
+        "probability": 0.19365961849689484
+      },
+      {
+        "recovered_index": "2415",
+        "probability": 0.27915284037590027
+      }
+    ],
+    "test": [
+      {
+        "recovered_index": "24",
+        "probability": 0.1638023555278778
+      },
+      {
+        "recovered_index": "29",
+        "probability": 0.057378869503736496
+      },
+      {
+        "recovered_index": "30",
+        "probability": 0.17536306381225586
+      },
+      {
+        "recovered_index": "35",
+        "probability": 0.10082218796014786
+      },
+      {
+        "recovered_index": "45",
+        "probability": 0.2292264848947525
+      },
+      {
+        "recovered_index": "49",
+        "probability": 0.2204122245311737
+      },
+      {
+        "recovered_index": "50",
+        "probability": 0.41700366139411926
+      },
+      {
+        "recovered_index": "51",
+        "probability": 0.22002749145030975
+      },
+      {
+        "recovered_index": "53",
+        "probability": 0.09166209399700165
+      },
+      {
+        "recovered_index": "57",
+        "probability": 0.06697700917720795
+      },
+      {
+        "recovered_index": "65",
+        "probability": 0.20244206488132477
+      },
+      {
+        "recovered_index": "69",
+        "probability": 0.056845057755708694
+      },
+      {
+        "recovered_index": "70",
+        "probability": 0.7381880283355713
+      },
+      {
+        "recovered_index": "78",
+        "probability": 0.7490753531455994
+      },
+      {
+        "recovered_index": "82",
+        "probability": 0.7354758381843567
+      },
+      {
+        "recovered_index": "89",
+        "probability": 0.29968905448913574
+      },
+      {
+        "recovered_index": "161",
+        "probability": 0.6047124266624451
+      },
+      {
+        "recovered_index": "164",
+        "probability": 0.7771487236022949
+      },
+      {
+        "recovered_index": "165",
+        "probability": 0.8709021806716919
+      },
+      {
+        "recovered_index": "167",
+        "probability": 0.7815740704536438
+      },
+      {
+        "recovered_index": "170",
+        "probability": 0.9126436710357666
+      },
+      {
+        "recovered_index": "177",
+        "probability": 0.9046164751052856
+      },
+      {
+        "recovered_index": "180",
+        "probability": 0.8937680125236511
+      },
+      {
+        "recovered_index": "182",
+        "probability": 0.8458345532417297
+      },
+      {
+        "recovered_index": "184",
+        "probability": 0.8728907704353333
+      },
+      {
+        "recovered_index": "189",
+        "probability": 0.9670906066894531
+      },
+      {
+        "recovered_index": "207",
+        "probability": 0.8911235928535461
+      },
+      {
+        "recovered_index": "239",
+        "probability": 0.9259323477745056
+      },
+      {
+        "recovered_index": "244",
+        "probability": 0.8820319175720215
+      },
+      {
+        "recovered_index": "246",
+        "probability": 0.8783742189407349
+      },
+      {
+        "recovered_index": "258",
+        "probability": 0.9806089997291565
+      },
+      {
+        "recovered_index": "279",
+        "probability": 0.489059716463089
+      },
+      {
+        "recovered_index": "281",
+        "probability": 0.5098928213119507
+      },
+      {
+        "recovered_index": "286",
+        "probability": 0.5168222784996033
+      },
+      {
+        "recovered_index": "289",
+        "probability": 0.5189068913459778
+      },
+      {
+        "recovered_index": "291",
+        "probability": 0.9392038583755493
+      },
+      {
+        "recovered_index": "296",
+        "probability": 0.2274164855480194
+      },
+      {
+        "recovered_index": "311",
+        "probability": 0.5342557430267334
+      },
+      {
+        "recovered_index": "313",
+        "probability": 0.4534980356693268
+      },
+      {
+        "recovered_index": "315",
+        "probability": 0.6103469133377075
+      },
+      {
+        "recovered_index": "319",
+        "probability": 0.5404878854751587
+      },
+      {
+        "recovered_index": "358",
+        "probability": 0.10195466130971909
+      },
+      {
+        "recovered_index": "381",
+        "probability": 0.9380693435668945
+      },
+      {
+        "recovered_index": "383",
+        "probability": 0.9933744072914124
+      },
+      {
+        "recovered_index": "392",
+        "probability": 0.630377471446991
+      },
+      {
+        "recovered_index": "399",
+        "probability": 0.7263560891151428
+      },
+      {
+        "recovered_index": "401",
+        "probability": 0.005780281964689493
+      },
+      {
+        "recovered_index": "403",
+        "probability": 0.0033612586557865143
+      },
+      {
+        "recovered_index": "412",
+        "probability": 0.32186928391456604
+      },
+      {
+        "recovered_index": "413",
+        "probability": 0.3706439435482025
+      },
+      {
+        "recovered_index": "416",
+        "probability": 0.2391139417886734
+      },
+      {
+        "recovered_index": "419",
+        "probability": 0.45641258358955383
+      },
+      {
+        "recovered_index": "420",
+        "probability": 0.7307344079017639
+      },
+      {
+        "recovered_index": "428",
+        "probability": 0.29643261432647705
+      },
+      {
+        "recovered_index": "460",
+        "probability": 0.3567620813846588
+      },
+      {
+        "recovered_index": "461",
+        "probability": 0.3375242352485657
+      },
+      {
+        "recovered_index": "471",
+        "probability": 0.21891210973262787
+      },
+      {
+        "recovered_index": "507",
+        "probability": 0.9465788006782532
+      },
+      {
+        "recovered_index": "509",
+        "probability": 0.9397902488708496
+      },
+      {
+        "recovered_index": "511",
+        "probability": 0.698083221912384
+      },
+      {
+        "recovered_index": "514",
+        "probability": 0.9424263834953308
+      },
+      {
+        "recovered_index": "515",
+        "probability": 0.7328928709030151
+      },
+      {
+        "recovered_index": "516",
+        "probability": 0.8295043110847473
+      },
+      {
+        "recovered_index": "523",
+        "probability": 0.8548372983932495
+      },
+      {
+        "recovered_index": "524",
+        "probability": 0.9141397476196289
+      },
+      {
+        "recovered_index": "526",
+        "probability": 0.919729471206665
+      },
+      {
+        "recovered_index": "527",
+        "probability": 0.9049256443977356
+      },
+      {
+        "recovered_index": "535",
+        "probability": 0.09878409653902054
+      },
+      {
+        "recovered_index": "542",
+        "probability": 0.12316859513521194
+      },
+      {
+        "recovered_index": "544",
+        "probability": 0.3535885214805603
+      },
+      {
+        "recovered_index": "560",
+        "probability": 0.10621891915798187
+      },
+      {
+        "recovered_index": "561",
+        "probability": 0.06779295951128006
+      },
+      {
+        "recovered_index": "566",
+        "probability": 0.2207980751991272
+      },
+      {
+        "recovered_index": "567",
+        "probability": 0.19130359590053558
+      },
+      {
+        "recovered_index": "570",
+        "probability": 0.19367393851280212
+      },
+      {
+        "recovered_index": "572",
+        "probability": 0.12166015803813934
+      },
+      {
+        "recovered_index": "582",
+        "probability": 0.1914520263671875
+      },
+      {
+        "recovered_index": "592",
+        "probability": 0.2791047990322113
+      },
+      {
+        "recovered_index": "605",
+        "probability": 0.0811871662735939
+      },
+      {
+        "recovered_index": "606",
+        "probability": 0.08645714074373245
+      },
+      {
+        "recovered_index": "608",
+        "probability": 0.14003132283687592
+      },
+      {
+        "recovered_index": "611",
+        "probability": 0.13703419268131256
+      },
+      {
+        "recovered_index": "616",
+        "probability": 0.14371459186077118
+      },
+      {
+        "recovered_index": "638",
+        "probability": 0.22485174238681793
+      },
+      {
+        "recovered_index": "641",
+        "probability": 0.21623724699020386
+      },
+      {
+        "recovered_index": "647",
+        "probability": 0.5093865990638733
+      },
+      {
+        "recovered_index": "648",
+        "probability": 0.5249170064926147
+      },
+      {
+        "recovered_index": "651",
+        "probability": 0.42136985063552856
+      },
+      {
+        "recovered_index": "653",
+        "probability": 0.22485171258449554
+      },
+      {
+        "recovered_index": "672",
+        "probability": 0.060377586632966995
+      },
+      {
+        "recovered_index": "682",
+        "probability": 0.7081635594367981
+      },
+      {
+        "recovered_index": "683",
+        "probability": 0.6992864608764648
+      },
+      {
+        "recovered_index": "689",
+        "probability": 0.7228330969810486
+      },
+      {
+        "recovered_index": "696",
+        "probability": 0.9099271297454834
+      },
+      {
+        "recovered_index": "707",
+        "probability": 0.3786783218383789
+      },
+      {
+        "recovered_index": "709",
+        "probability": 0.8358056545257568
+      },
+      {
+        "recovered_index": "713",
+        "probability": 0.803686261177063
+      },
+      {
+        "recovered_index": "714",
+        "probability": 0.8358056545257568
+      },
+      {
+        "recovered_index": "773",
+        "probability": 0.1822066456079483
+      },
+      {
+        "recovered_index": "775",
+        "probability": 0.18377216160297394
+      },
+      {
+        "recovered_index": "779",
+        "probability": 0.30135971307754517
+      },
+      {
+        "recovered_index": "786",
+        "probability": 0.16551311314105988
+      },
+      {
+        "recovered_index": "789",
+        "probability": 0.2523491084575653
+      },
+      {
+        "recovered_index": "793",
+        "probability": 0.25539979338645935
+      },
+      {
+        "recovered_index": "796",
+        "probability": 0.2513531744480133
+      },
+      {
+        "recovered_index": "798",
+        "probability": 0.2502191960811615
+      },
+      {
+        "recovered_index": "801",
+        "probability": 0.5222528576850891
+      },
+      {
+        "recovered_index": "805",
+        "probability": 0.2177148461341858
+      },
+      {
+        "recovered_index": "812",
+        "probability": 0.30937352776527405
+      },
+      {
+        "recovered_index": "814",
+        "probability": 0.2955459654331207
+      },
+      {
+        "recovered_index": "821",
+        "probability": 0.34715840220451355
+      },
+      {
+        "recovered_index": "826",
+        "probability": 0.2657501995563507
+      },
+      {
+        "recovered_index": "839",
+        "probability": 0.4454532563686371
+      },
+      {
+        "recovered_index": "848",
+        "probability": 0.9058586359024048
+      },
+      {
+        "recovered_index": "855",
+        "probability": 0.766956090927124
+      },
+      {
+        "recovered_index": "857",
+        "probability": 0.7540563941001892
+      },
+      {
+        "recovered_index": "860",
+        "probability": 0.8596059083938599
+      },
+      {
+        "recovered_index": "862",
+        "probability": 0.8362506031990051
+      },
+      {
+        "recovered_index": "870",
+        "probability": 0.02528473362326622
+      },
+      {
+        "recovered_index": "872",
+        "probability": 0.023494131863117218
+      },
+      {
+        "recovered_index": "874",
+        "probability": 0.05409865081310272
+      },
+      {
+        "recovered_index": "876",
+        "probability": 0.0276816226541996
+      },
+      {
+        "recovered_index": "879",
+        "probability": 0.028538573533296585
+      },
+      {
+        "recovered_index": "880",
+        "probability": 0.061660878360271454
+      },
+      {
+        "recovered_index": "882",
+        "probability": 0.07002142816781998
+      },
+      {
+        "recovered_index": "916",
+        "probability": 0.6892551779747009
+      },
+      {
+        "recovered_index": "922",
+        "probability": 0.9753565788269043
+      },
+      {
+        "recovered_index": "926",
+        "probability": 0.6768462061882019
+      },
+      {
+        "recovered_index": "927",
+        "probability": 0.40928810834884644
+      },
+      {
+        "recovered_index": "929",
+        "probability": 0.36913996934890747
+      },
+      {
+        "recovered_index": "933",
+        "probability": 0.0547776073217392
+      },
+      {
+        "recovered_index": "948",
+        "probability": 0.5037994980812073
+      },
+      {
+        "recovered_index": "953",
+        "probability": 0.5101547241210938
+      },
+      {
+        "recovered_index": "958",
+        "probability": 0.8382157683372498
+      },
+      {
+        "recovered_index": "959",
+        "probability": 0.851256787776947
+      },
+      {
+        "recovered_index": "962",
+        "probability": 0.7806836366653442
+      },
+      {
+        "recovered_index": "967",
+        "probability": 0.9599161148071289
+      },
+      {
+        "recovered_index": "980",
+        "probability": 0.06749068945646286
+      },
+      {
+        "recovered_index": "984",
+        "probability": 0.022248119115829468
+      },
+      {
+        "recovered_index": "994",
+        "probability": 0.023496286943554878
+      },
+      {
+        "recovered_index": "1007",
+        "probability": 0.018024573102593422
+      },
+      {
+        "recovered_index": "1016",
+        "probability": 0.13278771936893463
+      },
+      {
+        "recovered_index": "1017",
+        "probability": 0.13278771936893463
+      },
+      {
+        "recovered_index": "1023",
+        "probability": 0.14050063490867615
+      },
+      {
+        "recovered_index": "1027",
+        "probability": 0.9917689561843872
+      },
+      {
+        "recovered_index": "1033",
+        "probability": 0.6065108776092529
+      },
+      {
+        "recovered_index": "1036",
+        "probability": 0.7546398043632507
+      },
+      {
+        "recovered_index": "1037",
+        "probability": 0.4996691346168518
+      },
+      {
+        "recovered_index": "1040",
+        "probability": 0.28934627771377563
+      },
+      {
+        "recovered_index": "1041",
+        "probability": 0.0569382980465889
+      },
+      {
+        "recovered_index": "1050",
+        "probability": 0.9427382946014404
+      },
+      {
+        "recovered_index": "1155",
+        "probability": 0.1373787671327591
+      },
+      {
+        "recovered_index": "1181",
+        "probability": 0.04955235868692398
+      },
+      {
+        "recovered_index": "1184",
+        "probability": 0.09867314994335175
+      },
+      {
+        "recovered_index": "1194",
+        "probability": 0.2429041862487793
+      },
+      {
+        "recovered_index": "1206",
+        "probability": 0.033905789256095886
+      },
+      {
+        "recovered_index": "1215",
+        "probability": 0.021188095211982727
+      },
+      {
+        "recovered_index": "1217",
+        "probability": 0.01677238568663597
+      },
+      {
+        "recovered_index": "1227",
+        "probability": 0.310122013092041
+      },
+      {
+        "recovered_index": "1230",
+        "probability": 0.5171675086021423
+      },
+      {
+        "recovered_index": "1231",
+        "probability": 0.6446196436882019
+      },
+      {
+        "recovered_index": "1324",
+        "probability": 0.09295989573001862
+      },
+      {
+        "recovered_index": "1326",
+        "probability": 0.09831727296113968
+      },
+      {
+        "recovered_index": "1340",
+        "probability": 0.12500348687171936
+      },
+      {
+        "recovered_index": "1344",
+        "probability": 0.2230900526046753
+      },
+      {
+        "recovered_index": "1353",
+        "probability": 0.09561287611722946
+      },
+      {
+        "recovered_index": "1354",
+        "probability": 0.09475354105234146
+      },
+      {
+        "recovered_index": "1355",
+        "probability": 0.09529370814561844
+      },
+      {
+        "recovered_index": "1356",
+        "probability": 0.09676218032836914
+      },
+      {
+        "recovered_index": "1362",
+        "probability": 0.09962952136993408
+      },
+      {
+        "recovered_index": "1386",
+        "probability": 0.9583004713058472
+      },
+      {
+        "recovered_index": "1394",
+        "probability": 0.43678781390190125
+      },
+      {
+        "recovered_index": "1409",
+        "probability": 0.5359821915626526
+      },
+      {
+        "recovered_index": "1418",
+        "probability": 0.819548487663269
+      },
+      {
+        "recovered_index": "1419",
+        "probability": 0.5375354886054993
+      },
+      {
+        "recovered_index": "1427",
+        "probability": 0.34308716654777527
+      },
+      {
+        "recovered_index": "1440",
+        "probability": 0.7228246331214905
+      },
+      {
+        "recovered_index": "1447",
+        "probability": 0.7351635098457336
+      },
+      {
+        "recovered_index": "1462",
+        "probability": 0.8796935081481934
+      },
+      {
+        "recovered_index": "1463",
+        "probability": 0.7223172783851624
+      },
+      {
+        "recovered_index": "1468",
+        "probability": 0.0004910459974780679
+      },
+      {
+        "recovered_index": "1469",
+        "probability": 0.004063074942678213
+      },
+      {
+        "recovered_index": "1481",
+        "probability": 0.03990606218576431
+      },
+      {
+        "recovered_index": "1487",
+        "probability": 0.02281990647315979
+      },
+      {
+        "recovered_index": "1500",
+        "probability": 0.1596963107585907
+      },
+      {
+        "recovered_index": "1501",
+        "probability": 0.15114957094192505
+      },
+      {
+        "recovered_index": "1505",
+        "probability": 0.5819699764251709
+      },
+      {
+        "recovered_index": "1514",
+        "probability": 0.3146044909954071
+      },
+      {
+        "recovered_index": "1518",
+        "probability": 0.630092203617096
+      },
+      {
+        "recovered_index": "1524",
+        "probability": 0.6534561514854431
+      },
+      {
+        "recovered_index": "1531",
+        "probability": 0.22884595394134521
+      },
+      {
+        "recovered_index": "1536",
+        "probability": 0.13862422108650208
+      },
+      {
+        "recovered_index": "1551",
+        "probability": 0.40497535467147827
+      },
+      {
+        "recovered_index": "1559",
+        "probability": 0.03764723241329193
+      },
+      {
+        "recovered_index": "1561",
+        "probability": 0.002347524743527174
+      },
+      {
+        "recovered_index": "1563",
+        "probability": 0.0070416792295873165
+      },
+      {
+        "recovered_index": "1601",
+        "probability": 0.4749148488044739
+      },
+      {
+        "recovered_index": "1603",
+        "probability": 0.4390682280063629
+      },
+      {
+        "recovered_index": "1608",
+        "probability": 0.16891981661319733
+      },
+      {
+        "recovered_index": "1617",
+        "probability": 0.7235205173492432
+      },
+      {
+        "recovered_index": "1618",
+        "probability": 0.14138589799404144
+      },
+      {
+        "recovered_index": "1619",
+        "probability": 0.10831388831138611
+      },
+      {
+        "recovered_index": "1625",
+        "probability": 0.024645207449793816
+      },
+      {
+        "recovered_index": "1628",
+        "probability": 0.679480791091919
+      },
+      {
+        "recovered_index": "1633",
+        "probability": 0.6814736723899841
+      },
+      {
+        "recovered_index": "1634",
+        "probability": 0.6813696622848511
+      },
+      {
+        "recovered_index": "1635",
+        "probability": 0.10048288106918335
+      },
+      {
+        "recovered_index": "1655",
+        "probability": 0.12730494141578674
+      },
+      {
+        "recovered_index": "1656",
+        "probability": 0.18708136677742004
+      },
+      {
+        "recovered_index": "1658",
+        "probability": 0.13575126230716705
+      },
+      {
+        "recovered_index": "1660",
+        "probability": 0.3186730444431305
+      },
+      {
+        "recovered_index": "1666",
+        "probability": 0.31878772377967834
+      },
+      {
+        "recovered_index": "1667",
+        "probability": 0.2841721773147583
+      },
+      {
+        "recovered_index": "1672",
+        "probability": 0.6807852983474731
+      },
+      {
+        "recovered_index": "1688",
+        "probability": 0.7620603442192078
+      },
+      {
+        "recovered_index": "1694",
+        "probability": 0.49155592918395996
+      },
+      {
+        "recovered_index": "1701",
+        "probability": 0.8809834122657776
+      },
+      {
+        "recovered_index": "1718",
+        "probability": 0.12011320888996124
+      },
+      {
+        "recovered_index": "1725",
+        "probability": 0.05582839250564575
+      },
+      {
+        "recovered_index": "1726",
+        "probability": 0.47822120785713196
+      },
+      {
+        "recovered_index": "1729",
+        "probability": 0.4569401443004608
+      },
+      {
+        "recovered_index": "1734",
+        "probability": 0.6462868452072144
+      },
+      {
+        "recovered_index": "1737",
+        "probability": 0.6595853567123413
+      },
+      {
+        "recovered_index": "1742",
+        "probability": 0.5890820622444153
+      },
+      {
+        "recovered_index": "1757",
+        "probability": 0.6494946479797363
+      },
+      {
+        "recovered_index": "1760",
+        "probability": 0.9871513843536377
+      },
+      {
+        "recovered_index": "1762",
+        "probability": 0.9871498346328735
+      },
+      {
+        "recovered_index": "1795",
+        "probability": 0.532819926738739
+      },
+      {
+        "recovered_index": "1796",
+        "probability": 0.6418343186378479
+      },
+      {
+        "recovered_index": "1800",
+        "probability": 0.8075947761535645
+      },
+      {
+        "recovered_index": "1805",
+        "probability": 0.9692867398262024
+      },
+      {
+        "recovered_index": "1808",
+        "probability": 0.9897781014442444
+      },
+      {
+        "recovered_index": "1810",
+        "probability": 0.9866675734519958
+      },
+      {
+        "recovered_index": "1811",
+        "probability": 0.9897847771644592
+      },
+      {
+        "recovered_index": "1814",
+        "probability": 0.9746363162994385
+      },
+      {
+        "recovered_index": "1815",
+        "probability": 0.9752706289291382
+      },
+      {
+        "recovered_index": "1816",
+        "probability": 0.9612746238708496
+      },
+      {
+        "recovered_index": "1826",
+        "probability": 0.0873953253030777
+      },
+      {
+        "recovered_index": "1830",
+        "probability": 0.09794967621564865
+      },
+      {
+        "recovered_index": "1864",
+        "probability": 0.21133756637573242
+      },
+      {
+        "recovered_index": "1865",
+        "probability": 0.5786079168319702
+      },
+      {
+        "recovered_index": "1870",
+        "probability": 0.6313637495040894
+      },
+      {
+        "recovered_index": "1872",
+        "probability": 0.5482695698738098
+      },
+      {
+        "recovered_index": "1874",
+        "probability": 0.5449148416519165
+      },
+      {
+        "recovered_index": "1875",
+        "probability": 0.4831046164035797
+      },
+      {
+        "recovered_index": "1879",
+        "probability": 0.5246663093566895
+      },
+      {
+        "recovered_index": "1881",
+        "probability": 0.5401514172554016
+      },
+      {
+        "recovered_index": "1882",
+        "probability": 0.5399113297462463
+      },
+      {
+        "recovered_index": "1888",
+        "probability": 0.5753651261329651
+      },
+      {
+        "recovered_index": "1892",
+        "probability": 0.309101402759552
+      },
+      {
+        "recovered_index": "1910",
+        "probability": 0.30875784158706665
+      },
+      {
+        "recovered_index": "1912",
+        "probability": 0.28666529059410095
+      },
+      {
+        "recovered_index": "1915",
+        "probability": 0.33464381098747253
+      },
+      {
+        "recovered_index": "1920",
+        "probability": 0.5404149889945984
+      },
+      {
+        "recovered_index": "1924",
+        "probability": 0.6289995312690735
+      },
+      {
+        "recovered_index": "1926",
+        "probability": 0.6977875232696533
+      },
+      {
+        "recovered_index": "1929",
+        "probability": 0.4242226481437683
+      },
+      {
+        "recovered_index": "1932",
+        "probability": 0.32541316747665405
+      },
+      {
+        "recovered_index": "1933",
+        "probability": 0.41968822479248047
+      },
+      {
+        "recovered_index": "1935",
+        "probability": 0.9880737662315369
+      },
+      {
+        "recovered_index": "1939",
+        "probability": 0.9563637375831604
+      },
+      {
+        "recovered_index": "1943",
+        "probability": 0.928234338760376
+      },
+      {
+        "recovered_index": "1946",
+        "probability": 0.9158951640129089
+      },
+      {
+        "recovered_index": "1947",
+        "probability": 0.8645927906036377
+      },
+      {
+        "recovered_index": "1953",
+        "probability": 0.6689053177833557
+      },
+      {
+        "recovered_index": "1957",
+        "probability": 0.012176942080259323
+      },
+      {
+        "recovered_index": "1958",
+        "probability": 0.010776380077004433
+      },
+      {
+        "recovered_index": "1964",
+        "probability": 0.21529792249202728
+      },
+      {
+        "recovered_index": "1970",
+        "probability": 0.049390759319067
+      },
+      {
+        "recovered_index": "1971",
+        "probability": 0.05219944193959236
+      },
+      {
+        "recovered_index": "1975",
+        "probability": 0.06884244084358215
+      },
+      {
+        "recovered_index": "1980",
+        "probability": 0.20974811911582947
+      },
+      {
+        "recovered_index": "1983",
+        "probability": 0.35160937905311584
+      },
+      {
+        "recovered_index": "1985",
+        "probability": 0.03012673370540142
+      },
+      {
+        "recovered_index": "1989",
+        "probability": 0.03507436811923981
+      },
+      {
+        "recovered_index": "1992",
+        "probability": 0.05757105350494385
+      },
+      {
+        "recovered_index": "2000",
+        "probability": 0.40907540917396545
+      },
+      {
+        "recovered_index": "2002",
+        "probability": 0.3761066794395447
+      },
+      {
+        "recovered_index": "2003",
+        "probability": 0.46625372767448425
+      },
+      {
+        "recovered_index": "2017",
+        "probability": 0.03295112028717995
+      },
+      {
+        "recovered_index": "2024",
+        "probability": 0.06095249578356743
+      },
+      {
+        "recovered_index": "2025",
+        "probability": 0.06031099706888199
+      },
+      {
+        "recovered_index": "2028",
+        "probability": 0.11525526642799377
+      },
+      {
+        "recovered_index": "2036",
+        "probability": 0.16247831284999847
+      },
+      {
+        "recovered_index": "2037",
+        "probability": 0.15975382924079895
+      },
+      {
+        "recovered_index": "2044",
+        "probability": 0.28263092041015625
+      },
+      {
+        "recovered_index": "2049",
+        "probability": 0.296871542930603
+      },
+      {
+        "recovered_index": "2052",
+        "probability": 0.0778188556432724
+      },
+      {
+        "recovered_index": "2062",
+        "probability": 0.10811534523963928
+      },
+      {
+        "recovered_index": "2065",
+        "probability": 0.09869074821472168
+      },
+      {
+        "recovered_index": "2069",
+        "probability": 0.0310986265540123
+      },
+      {
+        "recovered_index": "2070",
+        "probability": 0.024813732132315636
+      },
+      {
+        "recovered_index": "2074",
+        "probability": 0.29458072781562805
+      },
+      {
+        "recovered_index": "2076",
+        "probability": 0.29458075761795044
+      },
+      {
+        "recovered_index": "2081",
+        "probability": 0.35027015209198
+      },
+      {
+        "recovered_index": "2084",
+        "probability": 0.3269219994544983
+      },
+      {
+        "recovered_index": "2085",
+        "probability": 0.2636168301105499
+      },
+      {
+        "recovered_index": "2087",
+        "probability": 0.8518863320350647
+      },
+      {
+        "recovered_index": "2094",
+        "probability": 0.1908748894929886
+      },
+      {
+        "recovered_index": "2095",
+        "probability": 0.5209057331085205
+      },
+      {
+        "recovered_index": "2102",
+        "probability": 0.9943980574607849
+      },
+      {
+        "recovered_index": "2103",
+        "probability": 0.9965692758560181
+      },
+      {
+        "recovered_index": "2105",
+        "probability": 0.9965435862541199
+      },
+      {
+        "recovered_index": "2132",
+        "probability": 0.1237122192978859
+      },
+      {
+        "recovered_index": "2175",
+        "probability": 0.3969649374485016
+      },
+      {
+        "recovered_index": "2185",
+        "probability": 0.24067407846450806
+      },
+      {
+        "recovered_index": "2192",
+        "probability": 0.27967071533203125
+      },
+      {
+        "recovered_index": "2198",
+        "probability": 0.4455561637878418
+      },
+      {
+        "recovered_index": "2199",
+        "probability": 0.5928723812103271
+      },
+      {
+        "recovered_index": "2203",
+        "probability": 0.12654918432235718
+      },
+      {
+        "recovered_index": "2210",
+        "probability": 0.16428923606872559
+      },
+      {
+        "recovered_index": "2212",
+        "probability": 0.20438098907470703
+      },
+      {
+        "recovered_index": "2214",
+        "probability": 0.20094409584999084
+      },
+      {
+        "recovered_index": "2215",
+        "probability": 0.22393053770065308
+      },
+      {
+        "recovered_index": "2216",
+        "probability": 0.21197599172592163
+      },
+      {
+        "recovered_index": "2217",
+        "probability": 0.20154723525047302
+      },
+      {
+        "recovered_index": "2248",
+        "probability": 0.08428062498569489
+      },
+      {
+        "recovered_index": "2249",
+        "probability": 0.08301803469657898
+      },
+      {
+        "recovered_index": "2262",
+        "probability": 0.910313606262207
+      },
+      {
+        "recovered_index": "2264",
+        "probability": 0.8802139759063721
+      },
+      {
+        "recovered_index": "2266",
+        "probability": 0.8809683322906494
+      },
+      {
+        "recovered_index": "2270",
+        "probability": 0.9227299094200134
+      },
+      {
+        "recovered_index": "2273",
+        "probability": 0.7516394257545471
+      },
+      {
+        "recovered_index": "2275",
+        "probability": 0.7408806681632996
+      },
+      {
+        "recovered_index": "2281",
+        "probability": 0.9052577614784241
+      },
+      {
+        "recovered_index": "2288",
+        "probability": 0.7838231921195984
+      },
+      {
+        "recovered_index": "2293",
+        "probability": 0.4977153539657593
+      },
+      {
+        "recovered_index": "2326",
+        "probability": 0.7579324245452881
+      },
+      {
+        "recovered_index": "2349",
+        "probability": 0.6085706353187561
+      },
+      {
+        "recovered_index": "2350",
+        "probability": 0.6269920468330383
+      },
+      {
+        "recovered_index": "2353",
+        "probability": 0.5599645972251892
+      },
+      {
+        "recovered_index": "2358",
+        "probability": 0.32235240936279297
+      },
+      {
+        "recovered_index": "2364",
+        "probability": 0.26487138867378235
+      },
+      {
+        "recovered_index": "2365",
+        "probability": 0.2633603811264038
+      },
+      {
+        "recovered_index": "2370",
+        "probability": 0.9756193161010742
+      },
+      {
+        "recovered_index": "2390",
+        "probability": 0.9906201362609863
+      },
+      {
+        "recovered_index": "2391",
+        "probability": 0.9906409382820129
+      },
+      {
+        "recovered_index": "2393",
+        "probability": 0.9910616278648376
+      },
+      {
+        "recovered_index": "2411",
+        "probability": 0.2787390947341919
+      },
+      {
+        "recovered_index": "2422",
+        "probability": 0.3648427128791809
+      },
+      {
+        "recovered_index": "2439",
+        "probability": 0.7027653455734253
+      },
+      {
+        "recovered_index": "2441",
+        "probability": 0.5601076483726501
+      },
+      {
+        "recovered_index": "2443",
+        "probability": 0.5451099872589111
+      },
+      {
+        "recovered_index": "2445",
+        "probability": 0.6465104818344116
+      },
+      {
+        "recovered_index": "2456",
+        "probability": 0.2797529995441437
+      },
+      {
+        "recovered_index": "2457",
+        "probability": 0.2896650731563568
+      },
+      {
+        "recovered_index": "2473",
+        "probability": 0.21160711348056793
+      },
+      {
+        "recovered_index": "2477",
+        "probability": 0.027571432292461395
+      },
+      {
+        "recovered_index": "2480",
+        "probability": 0.028487786650657654
+      },
+      {
+        "recovered_index": "2568",
+        "probability": 0.9453683495521545
+      },
+      {
+        "recovered_index": "2569",
+        "probability": 0.9725466966629028
+      },
+      {
+        "recovered_index": "2632",
+        "probability": 0.5073530077934265
+      },
+      {
+        "recovered_index": "2695",
+        "probability": 0.679480791091919
+      },
+      {
+        "recovered_index": "2714",
+        "probability": 0.06126926466822624
+      },
+      {
+        "recovered_index": "2720",
+        "probability": 0.20250701904296875
+      },
+      {
+        "recovered_index": "2721",
+        "probability": 0.26640188694000244
+      },
+      {
+        "recovered_index": "2723",
+        "probability": 0.04800955951213837
+      },
+      {
+        "recovered_index": "2725",
+        "probability": 0.16626080870628357
+      },
+      {
+        "recovered_index": "2732",
+        "probability": 0.13445501029491425
+      },
+      {
+        "recovered_index": "2738",
+        "probability": 0.37188833951950073
+      },
+      {
+        "recovered_index": "2746",
+        "probability": 0.2570924758911133
+      },
+      {
+        "recovered_index": "2751",
+        "probability": 0.5182238221168518
+      },
+      {
+        "recovered_index": "2752",
+        "probability": 0.6292104125022888
+      },
+      {
+        "recovered_index": "2773",
+        "probability": 0.3041280508041382
+      },
+      {
+        "recovered_index": "2775",
+        "probability": 0.4393116533756256
+      },
+      {
+        "recovered_index": "2777",
+        "probability": 0.4709927439689636
+      },
+      {
+        "recovered_index": "2782",
+        "probability": 0.40972089767456055
+      },
+      {
+        "recovered_index": "2786",
+        "probability": 0.5724448561668396
+      },
+      {
+        "recovered_index": "2788",
+        "probability": 0.7907975316047668
+      },
+      {
+        "recovered_index": "2791",
+        "probability": 0.8502365350723267
+      },
+      {
+        "recovered_index": "2792",
+        "probability": 0.8502365350723267
+      },
+      {
+        "recovered_index": "2795",
+        "probability": 0.21091459691524506
+      },
+      {
+        "recovered_index": "2805",
+        "probability": 0.036642592400312424
+      },
+      {
+        "recovered_index": "2821",
+        "probability": 0.25043416023254395
+      },
+      {
+        "recovered_index": "2825",
+        "probability": 0.38686391711235046
+      }
+    ]
+  },
+  "seconds": 609.4240579605103
+}

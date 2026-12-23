@@ -1,0 +1,6 @@
+{
+  "best_epoch": 73,
+  "epochs": 88,
+  "validation_auc": 0.8883852206637017,
+  "test_auc": 0.8869863951164764
+}

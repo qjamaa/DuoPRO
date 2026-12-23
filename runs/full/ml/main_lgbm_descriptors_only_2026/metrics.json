@@ -1,0 +1,25 @@
+{
+  "run_name": "lgbm_descriptors_only_2026",
+  "algorithm": "lgbm",
+  "feature_set": "descriptors_only",
+  "seed": 2026,
+  "split": "paper",
+  "features": {
+    "tfidf": false,
+    "descriptors": true,
+    "categories": false,
+    "tfidf_vocabulary_size": 0
+  },
+  "test_metrics": {
+    "accuracy": 0.7971781305114638,
+    "log_loss": 0.48404357035948103,
+    "precision": 0.7371428571428571,
+    "recall": 0.6515151515151515,
+    "f1": 0.6916890080428955,
+    "auc": 0.8302263830719115
+  },
+  "artifacts": {
+    "model": "model.joblib",
+    "predictions": "test_predictions.csv"
+  }
+}

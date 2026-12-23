@@ -1,0 +1,67 @@
+{
+  "tasks": [
+    [
+      2025,
+      202612051,
+      "full"
+    ],
+    [
+      2025,
+      202612051,
+      "no_gate"
+    ],
+    [
+      2025,
+      202612052,
+      "full"
+    ],
+    [
+      2025,
+      202612052,
+      "no_gate"
+    ],
+    [
+      2026,
+      202612051,
+      "full"
+    ],
+    [
+      2026,
+      202612051,
+      "no_gate"
+    ],
+    [
+      2026,
+      202612052,
+      "full"
+    ],
+    [
+      2026,
+      202612052,
+      "no_gate"
+    ],
+    [
+      2027,
+      202612051,
+      "full"
+    ],
+    [
+      2027,
+      202612051,
+      "no_gate"
+    ],
+    [
+      2027,
+      202612052,
+      "full"
+    ],
+    [
+      2027,
+      202612052,
+      "no_gate"
+    ]
+  ],
+  "split_seed_role": "fixed partition and sampling",
+  "training_seed_role": "parameter initialization, dropout and shuffled data loading",
+  "checkpoint_rule": "maximum validation AUROC"
+}

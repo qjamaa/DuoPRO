@@ -1,0 +1,37 @@
+{
+  "Databank": {
+    "source": "https://bailab.siais.shanghaitech.edu.cn/service/PROTAC-DB/PROTAC_data.zip",
+    "archive_csv": "data/raw/databank/PROTAC-Databank.csv"
+  },
+  "EGFR": {
+    "doi": "10.1021/acs.jmedchem.2c00345",
+    "compounds": {
+      "VHL": "21-60",
+      "CRBN": "61-84"
+    },
+    "cell": "HCC-827",
+    "concentration_nM": 10,
+    "duration_h": 16
+  },
+  "PIKfyve": {
+    "doi": "10.1021/acs.jmedchem.3c00912",
+    "source_tables": [
+      1,
+      2
+    ],
+    "cell": "VCaP",
+    "duration_h": 24,
+    "concentrations_uM": [
+      0.1,
+      1
+    ]
+  },
+  "RP": {
+    "source": "https://github.com/GIST-CSBL/RP-PROTAC",
+    "initial_records": 1393,
+    "historical_exclusions": 10,
+    "training_publication_exclusions": 156,
+    "unresolved_source_exclusions": 2,
+    "analysis_records": 1225
+  }
+}

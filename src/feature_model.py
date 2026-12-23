@@ -1,36 +1,18 @@
 from __future__ import annotations
 
-
-import hashlib
-
 import importlib.metadata
-
 import json
-
-
-
-
 from pathlib import Path
-
 from typing import Any
 
-
 import numpy as np
-
 import pandas as pd
-
 from catboost import CatBoostClassifier
-
 from lightgbm import LGBMClassifier
-
 from rdkit import Chem
-
 from rdkit.Chem import Descriptors
-
 from scipy import sparse
-
 from sklearn.feature_extraction.text import TfidfVectorizer
-
 from sklearn.metrics import (
     accuracy_score,
     f1_score,
@@ -39,24 +21,18 @@ from sklearn.metrics import (
     recall_score,
     roc_auc_score,
 )
-
-
 from sklearn.preprocessing import OneHotEncoder
 
 ROOT = Path(__file__).resolve().parents[1]
 
 DATA_DIR = ROOT / "data"
 
-DATA_PATH = DATA_DIR / "ml_original_2832.json"
+DATA_PATH = DATA_DIR / "processed/ml_records.json"
 
 SPLIT_PATHS = {
-    "paper": DATA_DIR / "ml_record_splits.json",
-    "grouped_smiles": DATA_DIR / "ml_grouped_splits.json",
+    "paper": DATA_DIR / "splits/record.json",
+    "grouped_smiles": DATA_DIR / "splits/grouped.json",
 }
-
-DEFAULT_OUTPUT_DIR = ROOT / "models" / "ml"
-
-SEEDS = (2025, 2026, 2027)
 
 TFIDF_MAX_FEATURES = 2048
 
@@ -77,18 +53,13 @@ DESCRIPTOR_NAMES = (
     "formal_charge",
 )
 
-def file_sha256(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        for chunk in iter(lambda: handle.read(4 * 1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
 
 def package_version(name: str) -> str:
     try:
         return importlib.metadata.version(name)
     except importlib.metadata.PackageNotFoundError:
         return "unknown"
+
 
 def build_descriptors(rows: pd.DataFrame) -> np.ndarray:
     values: list[list[float]] = []
@@ -116,8 +87,10 @@ def build_descriptors(rows: pd.DataFrame) -> np.ndarray:
         raise ValueError(f"Invalid canonical SMILES at recovered indexes: {invalid[:20]}")
     return np.asarray(values, dtype=np.float32)
 
+
 def normalized_categories(rows: pd.DataFrame) -> pd.DataFrame:
     return rows.loc[:, CATEGORICAL_COLUMNS].fillna("Unknown").astype(str)
+
 
 def metric_values(labels: np.ndarray, probabilities: np.ndarray) -> dict[str, float]:
     predictions = (probabilities >= 0.5).astype(int)
@@ -130,6 +103,7 @@ def metric_values(labels: np.ndarray, probabilities: np.ndarray) -> dict[str, fl
         "auc": float(roc_auc_score(labels, probabilities)),
     }
 
+
 def split_positions(
     rows: pd.DataFrame,
     seed: int,
@@ -138,11 +112,14 @@ def split_positions(
 ) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
     splits = json.loads(Path(split_path).read_text(encoding="utf-8"))
     split = next(item for item in splits if item["seed"] == seed)
-    positions = tuple(np.asarray(split[name], dtype=int) for name in ("train", "validation", "test"))
+    positions = tuple(
+        np.asarray(split[name], dtype=int) for name in ("train", "validation", "test")
+    )
     combined = np.concatenate(positions)
     if len(combined) != len(rows) or len(np.unique(combined)) != len(rows):
         raise ValueError("Saved partition does not cover the input records exactly once")
     return positions
+
 
 def make_vectorizer() -> TfidfVectorizer:
     return TfidfVectorizer(
@@ -156,11 +133,13 @@ def make_vectorizer() -> TfidfVectorizer:
         dtype=np.float32,
     )
 
-def make_one_hot_encoder() -> OneHotEncoder:
+
+def one_hot_encoder() -> OneHotEncoder:
     try:
         return OneHotEncoder(handle_unknown="ignore", sparse_output=True, dtype=np.float32)
     except TypeError:
         return OneHotEncoder(handle_unknown="ignore", sparse=True, dtype=np.float32)
+
 
 def build_model(algorithm: str, seed: int):
     if algorithm == "lgbm":
@@ -198,7 +177,8 @@ def build_model(algorithm: str, seed: int):
         )
     raise ValueError(f"Unknown algorithm: {algorithm}")
 
-def prepare_lgbm_features(
+
+def lgbm_features(
     rows: pd.DataFrame,
     descriptors: np.ndarray,
     train_positions: np.ndarray,
@@ -206,7 +186,7 @@ def prepare_lgbm_features(
     test_positions: np.ndarray,
 ) -> tuple[dict[str, Any], sparse.csr_matrix, sparse.csr_matrix, sparse.csr_matrix]:
     vectorizer = make_vectorizer()
-    encoder = make_one_hot_encoder()
+    encoder = one_hot_encoder()
     smiles = rows["canonical_smiles"].astype(str)
     categories = normalized_categories(rows)
     text_train = vectorizer.fit_transform(smiles.iloc[train_positions])
@@ -230,7 +210,8 @@ def prepare_lgbm_features(
         combine(text_test, test_positions, cat_test),
     )
 
-def prepare_catboost_features(
+
+def catboost_features(
     rows: pd.DataFrame,
     descriptors: np.ndarray,
     train_positions: np.ndarray,
@@ -266,6 +247,7 @@ def prepare_catboost_features(
         cat_indices,
     )
 
+
 def write_predictions(
     path: Path,
     indexes: np.ndarray,
@@ -280,4 +262,3 @@ def write_predictions(
             "prediction": (probabilities >= 0.5).astype(int),
         }
     ).to_csv(path, index=False)
-

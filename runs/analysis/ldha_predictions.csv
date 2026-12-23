@@ -1,0 +1,20 @@
+sample_id,compound,saved_label,primary_target,primary_e3,primary_cell,saved_cell,time_hours,shared_screen_doses_uM,primary_panel,source_activity_description,saved_label_agrees_with_qualitative_description,saved_dc50,saved_dmax,primary_binary_threshold_certified,ml_mean,dl_mean
+rp_union_853,13,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,no obvious degradation,True,,,False,0.3398153610798659,0.2693567884465058
+rp_union_857,14,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,no obvious degradation,True,,,False,0.3472823792423821,0.2646618597209453
+rp_union_863,15,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,no obvious degradation,True,,,False,0.3590255366555655,0.3357387209932009
+rp_union_866,16,1,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,degradation described at10uM,True,,,False,0.3208186806932629,0.40135158598423
+rp_union_870,17,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,degradation described at10uM,False,,,False,0.2880493375380948,0.4439801474412282
+rp_union_873,18,1,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,degradation described at10uM,True,,,False,0.2653207410545843,0.473489503065745
+rp_union_880,19,1,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,degradation described at10uM,True,,,False,0.2626631048048958,0.4960387200117111
+rp_union_885,20,1,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,degradation described at10uM,True,,,False,0.2514010789231215,0.5160511285066605
+rp_union_888,21,1,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,degradation described at10uM,True,,,False,0.2479452776175741,0.5358505994081497
+rp_union_893,23,1,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,degradation described at10uM,True,,,False,0.2127536073116876,0.5747203007340431
+rp_union_967,25,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,not among the effective PEG compounds described,True,,,False,0.2989853605894365,0.377445397277673
+rp_union_973,27,1,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,not among the effective PEG compounds described,False,,,False,0.2387678027270829,0.4553893640695605
+rp_union_980,29,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,not among the effective PEG compounds described,True,,,False,0.2085490367327969,0.4215894375593052
+rp_union_989,30,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,not among the effective PEG compounds described,True,,,False,0.1893579741240204,0.3461886294486854
+rp_union_995,32,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,not among the effective PEG compounds described,True,,,False,0.1731882787017407,0.3265338679217772
+rp_union_1014,24,1,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,degradation described at10uM,True,,,False,0.3791404419411126,0.3679708127553263
+rp_union_1033,26,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,not among the effective PEG compounds described,True,,,False,0.2835272158822637,0.4541042761993594
+rp_union_1045,28,1,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,not among the effective PEG compounds described,False,,,False,0.2286796669577192,0.3903531368462912
+rp_union_1060,31,0,LDHA,VHL,PANC1,PANC-1,48,1;10,Figure4,not among the effective PEG compounds described,True,,,False,0.1922509821373414,0.3148491458778153

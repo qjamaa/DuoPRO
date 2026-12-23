@@ -1,0 +1,54 @@
+{
+  "run_name": "catboost_undersample_2027",
+  "module": "traditional_ml_class_balance",
+  "algorithm": "catboost",
+  "strategy": "undersample",
+  "seed": 2027,
+  "split": "paper",
+  "preprocessing_scope": "fit on the original seed-specific training subset before resampling",
+  "resampling_scope": "training rows only; validation and test rows unchanged",
+  "training_counts": {
+    "original": 2038,
+    "selected": 1416,
+    "positive": 708,
+    "negative": 708,
+    "positive_weight": 1.0
+  },
+  "validation_metrics": {
+    "accuracy": 0.8193832599118943,
+    "log_loss": 0.4641467463740335,
+    "precision": 0.6938775510204082,
+    "recall": 0.8607594936708861,
+    "f1": 0.768361581920904,
+    "auc": 0.876325692781389
+  },
+  "test_metrics": {
+    "accuracy": 0.8236331569664903,
+    "log_loss": 0.43575067487558083,
+    "precision": 0.7024793388429752,
+    "recall": 0.8585858585858586,
+    "f1": 0.7727272727272727,
+    "auc": 0.8873970052831841
+  },
+  "artifacts": {
+    "model": "model.joblib",
+    "predictions": "test_predictions.csv"
+  },
+  "verification": {
+    "model_reloaded": true,
+    "max_reloaded_prob_diff": 0.0
+  },
+  "runtime": {
+    "started_at": "2026-12-16T12:06:37.923611+00:00",
+    "finished_at": "2026-12-16T12:07:02.349351+00:00",
+    "elapsed_seconds": 24.42574,
+    "python": "3.12.14",
+    "python_executable": "python.exe",
+    "numpy": "1.26.4",
+    "pandas": "2.1.4",
+    "scikit_learn": "1.4.2",
+    "lightgbm": "4.5.0",
+    "catboost": "1.2.7",
+    "rdkit": "2024.03.6"
+  }
+}

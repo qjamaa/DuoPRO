@@ -1,0 +1,8 @@
+{
+  "cohort": "main",
+  "algorithm": "lgbm",
+  "seed": 2026,
+  "setting": "full",
+  "output": ".",
+  "data_dir": "runs/full/prepared"
+}

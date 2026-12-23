@@ -1,0 +1,25 @@
+{
+  "run_name": "catboost_tfidf_only_2025",
+  "algorithm": "catboost",
+  "feature_set": "tfidf_only",
+  "seed": 2025,
+  "split": "paper",
+  "features": {
+    "tfidf": true,
+    "descriptors": false,
+    "categories": false,
+    "tfidf_vocabulary_size": 1441
+  },
+  "test_metrics": {
+    "accuracy": 0.8430335097001763,
+    "log_loss": 0.3760670259885706,
+    "precision": 0.7978142076502732,
+    "recall": 0.7373737373737373,
+    "f1": 0.7664041994750657,
+    "auc": 0.90107716733733
+  },
+  "artifacts": {
+    "model": "model.joblib",
+    "predictions": "test_predictions.csv"
+  }
+}

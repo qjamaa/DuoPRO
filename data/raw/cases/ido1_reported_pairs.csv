@@ -1,0 +1,9 @@
+Compound with higher degradation,Compound with lower degradation,Rates (%),Branch matching experiment,Both match author structures
+NU223602,NU223858,77 / 9,ML,Yes
+NU223817,NU223802,90 / 0,Neither,Yes
+NU223817,NU223856,90 / 3,Not compared,No
+NU223817,NU223854,90 / 0,Not compared,No
+NU223852,NU226185,72 / 0,DL,Yes
+NU223852,NU226136,72 / 0,DL,Yes
+NU223852,NU226188,72 / 0,DL,Yes
+NU223801,NU223812,39 / 0,ML,Yes

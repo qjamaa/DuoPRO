@@ -1,6 +1,0 @@
-{
-  "experimental_encoder": "encode_recovered_esm2.py",
-  "core_functions_identical": true,
-  "model_sha256": "881c7176cf198ef8dec26a3c375d40eb58d0c33df95c22562ca6cc6d3f812c62",
-  "runtime_validation": "Original ESM weights no longer present at archived cache path; exact-function comparison and chunk/token test passed; existing embeddings preserved."
-}
