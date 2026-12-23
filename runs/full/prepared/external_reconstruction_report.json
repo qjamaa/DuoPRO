@@ -1,8 +1,0 @@
-{
-  "rp_rows": 1383,
-  "egfr_rows": 64,
-  "rp_sequences": 177,
-  "egfr_sequences": 3,
-  "reference_inputs_equal": true,
-  "source_scope": "See data/raw/egfr/component_assignments_provenance.json for archived-input provenance and upstream source gaps."
-}

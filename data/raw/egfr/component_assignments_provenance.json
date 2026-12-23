@@ -1,14 +1,6 @@
 {
-  "origin": "EGFR component assignments used for model scoring.",
-  "source_files": [
-    "analysis/rp_assay_audit/egfr_protacdb_numbering_audit.json",
-    "analysis/rp_assay_audit/egfr_missing_inputs.json",
-    "analysis/rp_assay_audit/egfr_crbn_scoring_inputs.json"
-  ],
   "full_structure_and_label_source": "author_structures_labels.csv",
-  "target_sequence": "P00533 deletion residues 746-750; complete sequence generated from archived UniProt reference",
-  "missing_original_fields": [
-    "Author full structures do not separately provide model warhead/linker/E3-ligand strings. Existing assignments are retained explicitly."
-  ],
-  "rp_origin": "The four author_repository/unseen_*.csv files are supplied. prepare_rp_union.py rebuilds rp1393.csv using the archived historical exclusion-structure pool, and records every retained source CSV row. Source components and sequences are retained; local target aliases and five DL SMILES input differences are explicit provenance files."
+  "target_sequence": "UniProt P00533 with residues 746-750 deleted (E746_A750del).",
+  "component_assignments": "component_assignments.json",
+  "component_source": "The author data provide full structures and activity labels. The component assignments used for scoring are recorded separately."
 }

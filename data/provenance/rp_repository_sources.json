@@ -21,7 +21,7 @@
       "source_data_row",
       "canonical_smiles"
     ],
-    "purpose": "Reconstruct the original RP union molecular-parent exclusion; contains no labels or training recipe and is not the current modeling cohort.",
+    "purpose": "Parent-structure exclusion when constructing the RP-PROTAC union.",
     "source_artifact": "all_rows.csv",
     "packaged_file": "data/provenance/rp_historical_exclusion_structures.csv"
   }
