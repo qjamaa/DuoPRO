@@ -160,8 +160,6 @@ def train_run(
         "strategy": strategy,
         "seed": seed,
         "split": split_name,
-        "preprocessing_scope": "fit on the original seed-specific training subset before resampling",
-        "resampling_scope": "training rows only; validation and test rows unchanged",
         "training_counts": {
             "original": int(len(train_pos)),
             "selected": int(len(selected)),

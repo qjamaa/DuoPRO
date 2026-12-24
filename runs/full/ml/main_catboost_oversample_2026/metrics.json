@@ -5,8 +5,6 @@
   "strategy": "oversample",
   "seed": 2026,
   "split": "paper",
-  "preprocessing_scope": "fit on the original seed-specific training subset before resampling",
-  "resampling_scope": "training rows only; validation and test rows unchanged",
   "training_counts": {
     "original": 2038,
     "selected": 2660,

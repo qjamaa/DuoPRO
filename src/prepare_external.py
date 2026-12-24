@@ -124,7 +124,6 @@ def build_external(out):
             "rp_sequences": len(catalog),
             "egfr_sequences": len(ec),
             "reference_inputs_equal": True,
-            "source_scope": "See data/raw/egfr/component_assignments_provenance.json for archived-input provenance and upstream source gaps.",
         },
     )
     return ec
