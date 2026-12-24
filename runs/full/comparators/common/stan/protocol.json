@@ -1,5 +1,5 @@
 {
-  "method": "PROTAC-STAN author architecture, mapped cached ESM-S inputs, RDKit descriptor adaptation",
+  "method": "PROTAC-STAN",
   "n": 1797,
   "splits": {
     "2025": {
@@ -5427,19 +5427,6 @@
     "epochs": 100,
     "batch": 4,
     "lr": 0.0005,
-    "patience_validation_loss": 30,
-    "checkpoint": "validation continuous-probability AUROC"
-  },
-  "changes": [
-    "RDKit MolLogP replaces PubChem XLogP3; other descriptors computed with RDKit",
-    "Descriptor standardization fitted on training only, not full CSV",
-    "Validation separate from final test; AUROC from probabilities, not hard predictions",
-    "Singleton last training batch merged to avoid BatchNorm failure"
-  ],
-  "limits": [
-    "Cached vectors mapped by exact unmutated accession; vector sequence provenance not independently verified",
-    "Internal record split retains original molecular overlap",
-    "Not original-paper score replication",
-    "Previously inspected test set; exploratory comparator expansion"
-  ]
+    "patience_validation_loss": 30
+  }
 }

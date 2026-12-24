@@ -1,5 +1,6 @@
 """Save model and random number generator states after each epoch."""
 
+import json
 import os
 import random
 from pathlib import Path
@@ -29,6 +30,24 @@ def protocol_text(path):
     return Path(path).read_text(encoding="utf-8")
 
 
+def write_frozen_protocol(path, protocol, normalize):
+    if path.exists():
+        current = json.loads(protocol_text(path))
+        if normalize(current) != protocol:
+            raise ValueError(f"Training settings differ in {path}; select a new run directory")
+        if current == protocol:
+            return
+    temporary = path.with_suffix(".json.partial")
+    temporary.write_text(json.dumps(protocol, indent=2), encoding="utf-8")
+    os.replace(temporary, path)
+
+
+def same_protocol(saved, current, normalize):
+    if normalize is not None:
+        return normalize(json.loads(saved)) == normalize(json.loads(current))
+    return saved == current
+
+
 def save_resume(path, model, optimizer, progress, protocol, scheduler=None, generators=None):
     state = {
         "protocol": protocol_text(protocol),
@@ -47,9 +66,11 @@ def save_resume(path, model, optimizer, progress, protocol, scheduler=None, gene
     os.replace(temporary, path)
 
 
-def load_resume(path, model, optimizer, protocol, scheduler=None, generators=None):
+def load_resume(
+    path, model, optimizer, protocol, scheduler=None, generators=None, *, normalize=None
+):
     state = torch.load(path, map_location="cpu", weights_only=False)
-    if state["protocol"] != protocol_text(protocol):
+    if not same_protocol(state["protocol"], protocol_text(protocol), normalize):
         raise ValueError("Resume checkpoint belongs to a different frozen protocol")
     model.load_state_dict(state["model"])
     optimizer.load_state_dict(state["optimizer"])

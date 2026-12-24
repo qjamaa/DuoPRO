@@ -1,5 +1,5 @@
 {
-  "method": "DeepPROTACs public architecture with PROTAC-8K mapped pockets/ligands",
+  "method": "DeepPROTACs",
   "seed": 2027,
   "best_epoch": 30,
   "best_validation_auc": 0.7708695652173914,

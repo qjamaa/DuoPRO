@@ -1,11 +1,11 @@
-Compound A (original number),Compound B (original number),Branch matching experiment,Experimental activity contrast
-20,13,DL,Compound 20 causes degradation; compound 13 shows no clear degradation.
-20,15,DL,Compound 20 causes degradation; compound 15 shows no clear degradation.
-21,13,DL,Compound 21 causes degradation; compound 13 shows no clear degradation.
-21,15,DL,Compound 21 causes degradation; compound 15 shows no clear degradation.
-23,13,DL,Compound 23 causes degradation; compound 13 shows no clear degradation.
-23,14,DL,Compound 23 causes degradation; compound 14 shows no clear degradation.
-23,15,DL,Compound 23 causes degradation; compound 15 shows no clear degradation.
-24,13,ML,Compound 24 causes degradation; compound 13 shows no clear degradation.
-24,17,Not compared,Compounds 24 and 17 both cause degradation; the original study does not establish which is more active.
-24,25,ML and DL,Compound 24 causes degradation; compound 25 shows no clear degradation.
+Compound A (original number),Compound B (original number),Branch matching experiment
+20,13,DL
+20,15,DL
+21,13,DL
+21,15,DL
+23,13,DL
+23,14,DL
+23,15,DL
+24,13,ML
+24,17,Not compared
+24,25,ML and DL

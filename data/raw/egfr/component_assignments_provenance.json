@@ -1,5 +1,0 @@
-{
-  "full_structure_and_label_source": "author_structures_labels.csv",
-  "target_sequence": "UniProt P00533 with residues 746-750 deleted (E746_A750del).",
-  "component_assignments": "component_assignments.json"
-}

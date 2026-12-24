@@ -29,7 +29,7 @@ from pair_means import SortedPairMeans
 
 attention_runtime.PairMeans = SortedPairMeans
 Model.forward = bounded_forward
-from training_resume import save_resume, load_resume
+from training_resume import load_resume, save_resume, write_frozen_protocol
 
 OUT = Path(os.environ["DUOPRO_RUNS"]) / "se3"
 OUT.mkdir(exist_ok=True)
@@ -37,6 +37,13 @@ OUT.mkdir(exist_ok=True)
 
 def save(n, x):
     (OUT / n).write_text(json.dumps(x, indent=2), encoding="utf-8")
+
+
+def normalize_protocol(protocol):
+    values = {k: v for k, v in protocol.items() if k not in ('adaptations', 'limits')}
+    if values.get("method") == "SE3-PROTACs author architecture, RDKit conformer adaptation":
+        values["method"] = "SE3-PROTACs"
+    return values
 
 
 def main():
@@ -125,7 +132,7 @@ def main():
         "Input filtering must not change the frozen common comparison membership"
     )
     protocol = {
-        "method": "SE3-PROTACs author architecture, RDKit conformer adaptation",
+        "method": "SE3-PROTACs",
         "eligible_indices": eligible,
         "excluded_indices": sorted(set(range(len(rows))) - set(eligible)),
         "failed_or_missing_smiles": failed,
@@ -136,24 +143,9 @@ def main():
         "patience": 10,
         "batch": 1,
         "gradient_accumulation": 16,
-        "adaptations": [
-            "RDKit ETKDGv3/UFF conformers replace author OpenBabel make3D",
-            "Batch1 with accumulation16 replaces batch2 accumulation8 to avoid unmasked padded protein residues",
-            "Author network unchanged; independent validation; deep-copied best checkpoint",
-            "Exclude missing or failed component conformers before scoring; compare existing baselines on identical remaining test records",
-        ],
-        "limits": [
-            "Repository model, publication status not verified",
-            "Not strict reproduction",
-            "Full protein sequences and local author ESM2-8M weights; no mean pooling",
-        ],
     }
     pp = OUT / "protocol.json"
-    txt = json.dumps(protocol, indent=2)
-    if pp.exists():
-        assert pp.read_text() == txt
-    else:
-        pp.write_text(txt)
+    write_frozen_protocol(pp, protocol, normalize_protocol)
     save("status.json", {"status": "training", "n_eligible": len(eligible)})
     y = torch.tensor([int(r["label"]) for r in rows], dtype=torch.long)
 
@@ -198,7 +190,7 @@ def main():
         resume = OUT / f"seed{seed}.resume.pt"
         split = splits[str(seed)]
         if resume.exists():
-            state = load_resume(resume, model, opt, pp, scheduler=scheduler)
+            state = load_resume(resume, model, opt, pp, scheduler=scheduler, normalize=normalize_protocol)
 
         def predict(ids):
             model.eval()

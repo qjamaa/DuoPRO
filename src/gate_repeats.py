@@ -121,15 +121,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     if not a.summarize_only:
         (out / "design.json").write_text(
-            json.dumps(
-                {
-                    "tasks": TASKS,
-                    "split_seed_role": "fixed partition and sampling",
-                    "training_seed_role": "parameter initialization, dropout and shuffled data loading",
-                    "checkpoint_rule": "maximum validation AUROC",
-                },
-                indent=2,
-            ),
+            json.dumps({"tasks": TASKS}, indent=2),
             encoding="utf8",
         )
         for split, seed, mode in TASKS:

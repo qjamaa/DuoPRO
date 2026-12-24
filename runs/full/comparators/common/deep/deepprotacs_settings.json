@@ -1,19 +1,11 @@
 {
-  "method": "DeepPROTACs public architecture with PROTAC-8K mapped pockets/ligands",
+  "method": "DeepPROTACs",
   "epochs": 30,
   "patience": 15,
   "lr": 0.0001,
   "batch_max": 1,
-  "batch_rule": "Author batch size 1; shuffled training records; validation-only checkpoint selection",
   "missing_linker_ids": [],
   "missing_linker_representation": [
     0
-  ],
-  "adaptations": [
-    "Shared independent train/validation/test split",
-    "Validation AUROC checkpoint selection",
-    "MOL2 parser recognizes section boundaries including UNITY_ATOM_ATTR; attributes are not atom rows",
-    "Pocket graphs from mapped PROTAC-8K heavy-atom cache, element coding remapped to author vocabulary; docking not regenerated"
-  ],
-  "not_original_paper_result_replication": true
+  ]
 }

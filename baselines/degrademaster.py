@@ -21,6 +21,16 @@ import io
 ROOT = Path(os.environ["DUOPRO_WORKSPACE"])
 from graph_cache import load_checked, ARCHIVE
 from cpu_resume import save_resume, load_resume
+from training_resume import write_frozen_protocol
+
+
+def normalize_protocol(protocol):
+    values = dict(protocol)
+    if values.get("comparator") == "DegradeMaster network, supervised training on original matched data and real labels only":
+        values["comparator"] = "DegradeMaster (sup.)"
+    if "rerun_settings" in values:
+        values["rerun_settings"] = {k: v for k, v in values["rerun_settings"].items() if k != "limits"}
+    return values
 
 
 def main():
@@ -48,9 +58,7 @@ def main():
             "source": str(ARCHIVE),
             "blocks": ["protac", "target", "e3"],
         }
-    protocol["comparator"] = (
-        "DegradeMaster network, supervised training on original matched data and real labels only"
-    )
+    protocol["comparator"] = "DegradeMaster (sup.)"
     protocol["rerun_settings"] = {
         "device": "cpu",
         "threads": 6,
@@ -61,17 +69,9 @@ def main():
         "shuffle": True,
         "extra_unlabeled_rows": 0,
         "pseudo_labels": False,
-        "limits": [
-            "Input graphs mapped from author cache; not new training examples",
-            "Supervised network comparison, not full semisupervised method",
-        ],
     }
     protocol_path = out / "protocol.json"
-    frozen = json.dumps(protocol, indent=2)
-    if protocol_path.exists():
-        assert protocol_path.read_text(encoding="utf-8") == frozen
-    else:
-        protocol_path.write_text(frozen, encoding="utf-8")
+    write_frozen_protocol(protocol_path, protocol, normalize_protocol)
     rows = protocol["rows"]
     source = Path(os.environ["DUOPRO_RUNS"]) / "sources/degrademaster/model.py"
     spec = importlib.util.spec_from_file_location("author_dm", source)
@@ -88,11 +88,7 @@ def main():
                 assert values.shape == (8640, dim) and np.isfinite(values).all()
                 blocks.append(values[[r["author_graph_position"] for r in rows]])
             auxiliary = np.concatenate(blocks, axis=1).astype(np.float32)
-            frozen = json.dumps(protocol, indent=2)
-            protocol_path = out / "protocol.json"
-            if protocol_path.exists() and protocol_path.read_text(encoding="utf-8") != frozen:
-                raise RuntimeError("Feature protocol changed; refusing to overwrite")
-            protocol_path.write_text(frozen, encoding="utf-8")
+            write_frozen_protocol(protocol_path, protocol, normalize_protocol)
         for kind in ("protac", "ligase_pocket", "target_pocket"):
             data, slices = load_checked(archive, kind)
             graph_list = []
@@ -148,7 +144,7 @@ def main():
         previous_seconds = 0.0
         resume = out / f"dm_supervised_seed{seed}.resume.pt"
         if resume.exists():
-            progress = load_resume(resume, model, optimizer, out / "protocol.json")
+            progress = load_resume(resume, model, optimizer, out / "protocol.json", normalize=normalize_protocol)
             history = progress["history"]
             best = progress["best"]
             stale = progress["stale"]

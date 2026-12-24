@@ -107,12 +107,7 @@ def build_external(out):
         d["target_recovered"] = aliases.get(d["target_recovered"], d["target_recovered"])
         eg.append(d)
         for role, s in [("target", target), ("e3", e3)]:
-            ec[d[role + "_sequence_key"]] = {
-                "sequence": s,
-                "source": "P00533 del746-750"
-                if role == "target"
-                else a["e3_ligase"] + " archived UniProt reference",
-            }
+            ec[d[role + "_sequence_key"]] = {"sequence": s}
     assert eg == read(ROOT / "data/processed/egfr.json"), "EGFR reconstruction mismatch"
     dump(out / "egfr.json", eg)
     dump(out / "egfr_sequences.json", ec)

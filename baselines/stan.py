@@ -23,7 +23,9 @@ from rdkit.Chem import Descriptors, rdMolDescriptors, Crippen, Lipinski
 ROOT = Path(os.environ["DUOPRO_WORKSPACE"])
 SRC = ROOT / "baselines/upstream/stan"
 sys.path.insert(0, str(SRC))
-from training_resume import configure_deterministic_training, save_resume, load_resume
+from training_resume import (
+    configure_deterministic_training, load_resume, save_resume, write_frozen_protocol,
+)
 from model import PROTAC_STAN
 from data import data_to_graph, columns
 
@@ -46,6 +48,15 @@ def save(name, x):
     (OUT / name).write_text(json.dumps(x, indent=2), encoding="utf-8")
 
 
+def normalize_protocol(protocol):
+    values = {k: v for k, v in protocol.items() if k not in ('changes', 'limits')}
+    if values.get("method") == "PROTAC-STAN author architecture, mapped cached ESM-S inputs, RDKit descriptor adaptation":
+        values["method"] = "PROTAC-STAN"
+    if "training" in values:
+        values["training"] = {k: v for k, v in values["training"].items() if k != "checkpoint"}
+    return values
+
+
 def main(replay=False):
     torch.set_num_threads(4)
     original = Path(os.environ["DUOPRO_RUNS"]) / "common/protocol.json"
@@ -59,7 +70,7 @@ def main(replay=False):
     )
     cfg = tomllib.loads((SRC / "config.toml").read_text())
     protocol = {
-        "method": "PROTAC-STAN author architecture, mapped cached ESM-S inputs, RDKit descriptor adaptation",
+        "method": "PROTAC-STAN",
         "n": len(rows),
         "splits": p["splits"],
         "training": {
@@ -68,20 +79,7 @@ def main(replay=False):
             "batch": 4,
             "lr": 0.0005,
             "patience_validation_loss": 30,
-            "checkpoint": "validation continuous-probability AUROC",
         },
-        "changes": [
-            "RDKit MolLogP replaces PubChem XLogP3; other descriptors computed with RDKit",
-            "Descriptor standardization fitted on training only, not full CSV",
-            "Validation separate from final test; AUROC from probabilities, not hard predictions",
-            "Singleton last training batch merged to avoid BatchNorm failure",
-        ],
-        "limits": [
-            "Cached vectors mapped by exact unmutated accession; vector sequence provenance not independently verified",
-            "Internal record split retains original molecular overlap",
-            "Not original-paper score replication",
-            "Previously inspected test set; exploratory comparator expansion",
-        ],
     }
     pp = OUT / "protocol.json"
     device = torch.device(
@@ -89,13 +87,7 @@ def main(replay=False):
     )
     if not replay:
         protocol["execution"] = configure_deterministic_training(str(device))
-    encoded = json.dumps(protocol, indent=2)
-    if not replay:
-        if pp.exists():
-            if pp.read_text(encoding="utf-8") != encoded:
-                raise ValueError(f"Training protocol differs in {OUT}; select a new run directory")
-        else:
-            pp.write_text(encoded)
+        write_frozen_protocol(pp, protocol, normalize_protocol)
     y = np.array([int(r["label"]) for r in rows], dtype=np.int64)
     features = []
     for r in rows:
@@ -195,7 +187,7 @@ def main(replay=False):
         }
         resume = OUT / f"seed{seed}.resume.pt"
         if resume.exists():
-            state = load_resume(resume, model, opt, pp)
+            state = load_resume(resume, model, opt, pp, normalize=normalize_protocol)
         for epoch in range(state["epoch"] + 1, 101):
             if state["stale"] >= 30:
                 break

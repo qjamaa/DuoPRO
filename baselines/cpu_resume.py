@@ -2,6 +2,7 @@ from pathlib import Path
 import random
 import numpy as np
 import torch
+from training_resume import same_protocol
 
 
 def save_resume(path, model, opt, progress, protocol):
@@ -20,9 +21,10 @@ def save_resume(path, model, opt, progress, protocol):
     tmp.replace(path)
 
 
-def load_resume(path, model, opt, protocol):
+def load_resume(path, model, opt, protocol, *, normalize=None):
     state = torch.load(path, map_location="cpu", weights_only=False)
-    assert state["protocol"] == protocol.read_text(encoding="utf-8")
+    if not same_protocol(state["protocol"], protocol.read_text(encoding="utf-8"), normalize):
+        raise ValueError("Resume checkpoint belongs to a different frozen protocol")
     model.load_state_dict(state["model"])
     opt.load_state_dict(state["optimizer"])
     torch.set_rng_state(state["torch_rng"])

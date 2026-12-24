@@ -143,7 +143,7 @@ python src/analyze.py egfr
 
 The AUROC for each series is saved in `runs/analysis/egfr/egfr_series_metrics.csv`.
 
-### Complementarity between CatBoost and the graph neural network (Sections 3.7 and 4.8, Figure 10 and Supplementary Table S5)
+### Complementarity between CatBoost and the graph neural network (Sections 3.7 and 4.8, Figure 10 and Supplementary Table S5b)
 
 The following command summarizes CatBoost and graph neural network compound rankings in the RP-PROTAC paired data.
 
@@ -154,7 +154,7 @@ python src/analyze.py complementarity
 Results are saved in `runs/analysis/complementarity/`.
 
 - In `pairs.csv`, `ml_only` marks pairs ranked correctly by CatBoost alone and `dl_only` marks pairs ranked correctly by the graph neural network alone.
-- `sources.csv` lists, for each publication, the number of pairs ranked correctly by CatBoost alone and by the graph neural network alone. `complementarity.json` gives the totals for Figure 10 and Supplementary Table S5.
+- `sources.csv` lists, for each publication, the number of pairs ranked correctly by CatBoost alone and by the graph neural network alone. `complementarity.json` gives the totals for Figure 10 and Supplementary Table S5b.
 - `ldha_pair_comparison.csv` and `ido1_pair_comparison.csv` compare predicted rankings with measured activity for Supplementary Tables S6a and S6b.
 
 ### Performance before and after fusion (Sections 3.7 and 4.8, Supplementary Tables S7a to S7c)
@@ -256,7 +256,7 @@ Results are saved in `runs/coverage/`:
 - `similarity_per_record.csv` lists molecular similarity for each record.
 - `exact_molecule_counts.csv` lists exact matches to training molecules by dataset and seed.
 - `protein_coverage.csv` lists target, E3 and target-E3 coverage in the test and RP-PROTAC data.
-- `linker_classes.csv` lists linker classes for RP-PROTAC records used in Supplementary Table S5.
+- `linker_classes.csv` lists linker classes for RP-PROTAC records used in Supplementary Table S5a.
 
 ### Gating experiment summary (Sections 3.3 and 4.2, Supplementary Table S3c)
 

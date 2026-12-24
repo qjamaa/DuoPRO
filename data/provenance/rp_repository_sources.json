@@ -21,7 +21,6 @@
       "source_data_row",
       "canonical_smiles"
     ],
-    "purpose": "Parent-structure exclusion when constructing the RP-PROTAC union.",
     "source_artifact": "all_rows.csv",
     "packaged_file": "data/provenance/rp_historical_exclusion_structures.csv"
   }

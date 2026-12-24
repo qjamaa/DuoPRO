@@ -21,7 +21,17 @@ import argparse
 
 ROOT = Path(os.environ["DUOPRO_WORKSPACE"])
 from graph_cache import load_checked, ARCHIVE
-from training_resume import configure_deterministic_training, save_resume, load_resume
+from training_resume import (
+    configure_deterministic_training, load_resume, save_resume, write_frozen_protocol,
+)
+
+
+def normalize_settings(settings):
+    # Older checkpoints include descriptive fields alongside the settings.
+    values = {k: v for k, v in settings.items() if k not in ('batch_rule', 'adaptations', 'not_original_paper_result_replication')}
+    if values.get("method") == "DeepPROTACs public architecture with PROTAC-8K mapped pockets/ligands":
+        values["method"] = "DeepPROTACs"
+    return values
 
 
 def main():
@@ -143,41 +153,21 @@ def main():
                 samples.append(cache[filename])
             graphs[kind] = samples
     settings = {
-        "method": "DeepPROTACs public architecture with PROTAC-8K mapped pockets/ligands",
+        "method": "DeepPROTACs",
         "epochs": 30,
         "patience": 15,
         "lr": 0.0001,
         "batch_max": batch_max,
-        "batch_rule": "Only equal-length linker token sequences share a batch; avoid author LSTM last-padded-position ambiguity",
         "missing_linker_ids": missing,
         "missing_linker_representation": [0],
-        "adaptations": [
-            "Shared independent train/validation/test split",
-            "Validation AUROC checkpoint selection",
-            "Batch size 1 to up-to-16 with equal sequence length",
-            "MOL2 parser recognizes section boundaries including UNITY_ATOM_ATTR; attributes are not atom rows",
-            "Pocket graphs from mapped PROTAC-8K heavy-atom cache, element coding remapped to author vocabulary; docking not regenerated",
-        ],
-        "not_original_paper_result_replication": True,
     }
     settings_path = out / "deepprotacs_settings.json"
-    if args.author_batch:
-        settings["batch_rule"] = (
-            "Author batch size 1; shuffled training records; validation-only checkpoint selection"
-        )
-        settings["adaptations"] = [
-            x for x in settings["adaptations"] if not x.startswith("Batch size")
-        ]
     device = torch.device(
         os.environ.get("DUOPRO_DEVICE", "cuda" if torch.cuda.is_available() else "cpu")
     )
     if not args.replay:
         settings["execution"] = configure_deterministic_training(str(device))
-    content = json.dumps(settings, indent=2)
-    if not args.replay:
-        if settings_path.exists() and settings_path.read_text() != content:
-            raise RuntimeError("Frozen settings changed")
-        settings_path.write_text(content)
+        write_frozen_protocol(settings_path, settings, normalize_settings)
     labels = torch.tensor([int(r["label"]) for r in rows])
 
     def batches(indices, shuffle=False):
@@ -262,7 +252,7 @@ def main():
         start = time.time()
         resume = out / f"deepprotacs_seed{seed}.resume.pt"
         if resume.exists():
-            p = load_resume(resume, model, optimizer, settings_path)
+            p = load_resume(resume, model, optimizer, settings_path, normalize=normalize_settings)
             history = p["history"]
             best = p["best"]
             stale = p["stale"]

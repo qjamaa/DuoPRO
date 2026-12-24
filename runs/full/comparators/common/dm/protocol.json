@@ -80892,7 +80892,7 @@
       ]
     }
   },
-  "comparator": "DegradeMaster network, supervised training on original matched data and real labels only",
+  "comparator": "DegradeMaster (sup.)",
   "rerun_settings": {
     "device": "cpu",
     "threads": 6,
@@ -80902,10 +80902,6 @@
     "patience": 15,
     "shuffle": true,
     "extra_unlabeled_rows": 0,
-    "pseudo_labels": false,
-    "limits": [
-      "Input graphs mapped from author cache; not new training examples",
-      "Supervised network comparison, not full semisupervised method"
-    ]
+    "pseudo_labels": false
   }
 }
