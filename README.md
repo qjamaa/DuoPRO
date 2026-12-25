@@ -2,8 +2,6 @@
 
 DuoPRO predicts PROTAC-induced protein degradation.
 
-[Download the complete DuoPRO reproducibility package](https://github.com/qjamaa/DuoPRO/releases/download/v1.0.2/DuoPRO.zip).
-
 Python 3.12 is required. Install Python and make the `python` command available in your terminal. On Windows, enable the option to add Python to PATH during installation, then open a new PowerShell window and run `python --version` to confirm it reports version 3.12. Run all commands from the `DuoPRO` project root.
 
 ## Reproduce the analyses from saved predictions
