@@ -90,13 +90,27 @@ def prepare(runs):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("action", choices=["prepare", "train", "readout", "collect", "replay"])
+    ap.add_argument("action", choices=["prepare", "train", "readout", "collect", "replay", "predict"])
     ap.add_argument("--method", choices=METHODS)
     ap.add_argument("--runs", type=Path, required=True)
     ap.add_argument("--device", choices=["cpu", "cuda"], default="cuda")
     ap.add_argument("--rp-compounds", type=Path, help="Use regenerated LEMON features")
     ap.add_argument("--rp-proteins", type=Path, help="Use regenerated ESM2-650M features")
+    ap.add_argument("--output", type=Path, help="Prediction CSV (for predict)")
     args = ap.parse_args()
+    if args.action == "predict":
+        if args.method not in ("degrademaster", "se3", "rp") or not args.output:
+            ap.error("predict requires --method degrademaster, se3 or rp and --output")
+        output = args.output.resolve()
+        output.parent.mkdir(parents=True, exist_ok=True)
+        script = "rp_readout" if args.method == "rp" else args.method
+        env = configure(args.runs, args.device, args.rp_compounds, args.rp_proteins)
+        subprocess.run(
+            [sys.executable, "-B", str(HERE / (script + ".py")), "--predictions", str(output)],
+            env=env,
+            check=True,
+        )
+        return
     if args.action == "replay":
         if args.method not in ("deep", "stan"):
             ap.error("replay requires --method deep or --method stan")

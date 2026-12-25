@@ -1,6 +1,7 @@
 """Reported RP readout: four heads, corrected inputs, MC30, seed 42."""
 
-import csv, json
+import argparse, csv, json
+from pathlib import Path
 import numpy as np
 import torch
 import rp
@@ -8,10 +9,13 @@ import rp
 
 @torch.no_grad()
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--predictions", type=Path)
+    args = parser.parse_args()
     author, utils, compounds, proteins, device = rp.setup()
     p = rp.read(rp.INPUT)
     rows = p["rows"]
-    output = rp.OUT / "test_mc30_predictions.csv"
+    output = args.predictions or rp.OUT / "test_mc30_predictions.csv"
     if output.exists():
         raise FileExistsError(output)
     records = []

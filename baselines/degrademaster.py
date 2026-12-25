@@ -16,6 +16,7 @@ from pathlib import Path
 import time
 import zipfile
 import argparse
+import csv
 import io
 
 ROOT = Path(os.environ["DUOPRO_WORKSPACE"])
@@ -43,8 +44,11 @@ def main():
     torch.set_num_interop_threads(1)
     parser = argparse.ArgumentParser()
     parser.add_argument("--author-features", action="store_true")
-    parser.add_argument("--seed", type=int, required=True, choices=[2025, 2026, 2027])
+    parser.add_argument("--seed", type=int, choices=[2025, 2026, 2027])
+    parser.add_argument("--predictions", type=Path)
     args = parser.parse_args()
+    if args.seed is None and args.predictions is None:
+        parser.error("training requires --seed")
     original = Path(os.environ["DUOPRO_RUNS"]) / "common"
     out = Path(os.environ["DUOPRO_RUNS"]) / "common/dm"
     assert not args.author_features, "This run uses the default author feature=False setting"
@@ -71,9 +75,14 @@ def main():
         "pseudo_labels": False,
     }
     protocol_path = out / "protocol.json"
-    write_frozen_protocol(protocol_path, protocol, normalize_protocol)
+    if args.predictions is None:
+        write_frozen_protocol(protocol_path, protocol, normalize_protocol)
     rows = protocol["rows"]
-    source = Path(os.environ["DUOPRO_RUNS"]) / "sources/degrademaster/model.py"
+    source = (
+        ROOT / "baselines/upstream/degrademaster/model.py"
+        if args.predictions
+        else Path(os.environ["DUOPRO_RUNS"]) / "sources/degrademaster/model.py"
+    )
     spec = importlib.util.spec_from_file_location("author_dm", source)
     author = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(author)
@@ -120,9 +129,11 @@ def main():
                 labels[ix].to(device),
             )
 
-    for seed in [args.seed]:
+    records = []
+    selected_seeds = [args.seed] if args.seed else [2025, 2026, 2027]
+    for seed in selected_seeds:
         report_path = out / f"dm_supervised_seed{seed}.json"
-        if report_path.exists():
+        if args.predictions is None and report_path.exists():
             print("Completed seed exists, skip", seed, flush=True)
             continue
         torch.random.default_generator.manual_seed(seed)
@@ -132,8 +143,31 @@ def main():
             return author.EGNNConv(118, 1, 1, dim, 100, n_layers=1, attention=False, node_attr=0)
 
         model = author.ProtacModel(enc(167), enc(30), enc(30), 100).to(device)
-        optimizer = torch.optim.Adam(model.parameters(), lr=0.0001)
         split = protocol["splits"][str(seed)]
+
+        def predict(indices):
+            model.eval()
+            probabilities = []
+            with torch.no_grad():
+                for ix, g, y in batches(indices):
+                    logits, _ = model(*g, auxiliary[ix])
+                    probabilities.extend(logits.softmax(1)[:, 1].cpu().tolist())
+            return probabilities
+
+        if args.predictions:
+            model_file = out / f"dm_supervised_seed{seed}.pt"
+            checkpoint = torch.load(model_file, map_location=device, weights_only=True)
+            if checkpoint["seed"] != seed:
+                raise ValueError(f"Wrong seed in {model_file}")
+            model.load_state_dict(checkpoint["model_state_dict"], strict=True)
+            test = split["test"]
+            records.extend(
+                (seed, rows[i]["recovered_index"], int(labels[i]), probability)
+                for i, probability in zip(test, predict(test), strict=True)
+            )
+            continue
+
+        optimizer = torch.optim.Adam(model.parameters(), lr=0.0001)
         history = []
         best = -1.0
         stale = 0
@@ -153,15 +187,6 @@ def main():
             first_epoch = progress["epoch"] + 1
             previous_seconds = progress["seconds"]
             print(f"Resuming DM seed={seed} at epoch={first_epoch}", flush=True)
-
-        def predict(indices):
-            model.eval()
-            probabilities = []
-            with torch.no_grad():
-                for ix, g, y in batches(indices):
-                    logits, _ = model(*g, auxiliary[ix])
-                    probabilities.extend(logits.softmax(1)[:, 1].cpu().tolist())
-            return probabilities
 
         for epoch in range(first_epoch, 101):
             if stale >= 15:
@@ -241,6 +266,12 @@ def main():
             encoding="utf-8",
         )
         print("Finished DM supervised", seed, flush=True)
+
+    if args.predictions:
+        with args.predictions.open("w", encoding="utf-8", newline="") as stream:
+            writer = csv.writer(stream)
+            writer.writerow(["seed", "recovered_index", "label", "probability"])
+            writer.writerows(records)
 
 
 if __name__ == "__main__":

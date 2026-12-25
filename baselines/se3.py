@@ -10,12 +10,16 @@ def _offline(*args, **kwargs):
 
 socket.socket.connect = _offline
 
-import sys, json, random
+import argparse, csv, sys, json, random
 from pathlib import Path
 
 ROOT = Path(os.environ["DUOPRO_WORKSPACE"])
-SRC = Path(os.environ["DUOPRO_RUNS"]) / "sources/se3"
-sys.path.insert(0, str(SRC))
+SOURCE = (
+    ROOT / "baselines/upstream/se3"
+    if "--predictions" in sys.argv
+    else Path(os.environ["DUOPRO_RUNS"]) / "sources/se3"
+)
+sys.path.insert(0, str(SOURCE))
 import numpy as np
 import torch, esm
 from torch_geometric.data import Data, Batch
@@ -47,6 +51,10 @@ def normalize_protocol(protocol):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--seed", type=int, choices=[2025, 2026, 2027])
+    parser.add_argument("--predictions", type=Path)
+    args = parser.parse_args()
     torch.set_num_threads(2)
     p = json.loads(
         (Path(os.environ["DUOPRO_RUNS"]) / "se3/input_protocol.json").read_text(encoding="utf-8")
@@ -59,7 +67,7 @@ def main():
         torch.cuda.set_per_process_memory_fraction(0.65)
     # Cache exact sequences; mean-pooled DuoPRO vectors are not interchangeable with residue embeddings.
     embpath = OUT / "residue_embeddings.pt"
-    if embpath.exists():
+    if args.predictions or embpath.exists():
         emb = torch.load(embpath, map_location="cpu", weights_only=True)
     else:
         ckpt = ROOT / "baselines/assets/esm2_t6_8M_UR50D.pt"
@@ -84,7 +92,7 @@ def main():
         del encoder
         torch.cuda.empty_cache()
     graphpath = OUT / "component_graphs.pt"
-    if graphpath.exists():
+    if args.predictions or graphpath.exists():
         cache = torch.load(graphpath, map_location="cpu", weights_only=True)
     else:
         cache = {}
@@ -93,6 +101,8 @@ def main():
     for smi in sorted({r[k] for r in rows for k in ["warhead", "e3_ligand", "linker"]}):
         if smi in cache:
             continue
+        if args.predictions:
+            raise ValueError(f"Missing component graph: {smi}")
         m = Chem.MolFromSmiles(smi) if smi else None
         if m is None or m.GetNumAtoms() == 0:
             failed.append(smi)
@@ -118,7 +128,8 @@ def main():
         if len(cache) % 100 == 0:
             torch.save(cache, graphpath)
             print("SE3 conformers", len(cache), flush=True)
-    torch.save(cache, graphpath)
+    if args.predictions is None:
+        torch.save(cache, graphpath)
     eligible = [
         i
         for i, r in enumerate(rows)
@@ -145,8 +156,9 @@ def main():
         "gradient_accumulation": 16,
     }
     pp = OUT / "protocol.json"
-    write_frozen_protocol(pp, protocol, normalize_protocol)
-    save("status.json", {"status": "training", "n_eligible": len(eligible)})
+    if args.predictions is None:
+        write_frozen_protocol(pp, protocol, normalize_protocol)
+        save("status.json", {"status": "training", "n_eligible": len(eligible)})
     y = torch.tensor([int(r["label"]) for r in rows], dtype=torch.long)
 
     def inputs(i):
@@ -163,14 +175,10 @@ def main():
             gs[2],
         )
 
-    selected_seeds = (
-        [int(sys.argv[sys.argv.index("--seed") + 1])]
-        if "--seed" in sys.argv
-        else [2025, 2026, 2027]
-    )
-    assert set(selected_seeds) <= set([2025, 2026, 2027])
+    records = []
+    selected_seeds = [args.seed] if args.seed else [2025, 2026, 2027]
     for seed in selected_seeds:
-        if (OUT / f"seed{seed}.json").exists():
+        if args.predictions is None and (OUT / f"seed{seed}.json").exists():
             continue
         random.seed(seed)
         np.random.seed(seed)
@@ -182,15 +190,7 @@ def main():
             ESMWrapper(),
             GraphTransformer(10),
         ).to(device)
-        opt = torch.optim.Adam(model.parameters(), lr=0.0001)
-        scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(
-            opt, mode="max", factor=0.5, patience=5, min_lr=1e-5
-        )
-        state = {"epoch": 0, "best": -1.0, "stale": 0, "history": [], "best_state": None}
-        resume = OUT / f"seed{seed}.resume.pt"
         split = splits[str(seed)]
-        if resume.exists():
-            state = load_resume(resume, model, opt, pp, scheduler=scheduler, normalize=normalize_protocol)
 
         def predict(ids):
             model.eval()
@@ -199,6 +199,26 @@ def main():
                 for i in ids:
                     prob.append(float(model(*inputs(i))[0].softmax(1)[0, 1]))
             return prob
+
+        if args.predictions:
+            state = torch.load(OUT / f"seed{seed}.pt", map_location="cpu", weights_only=True)
+            model.load_state_dict(state, strict=True)
+            test = split["test"]
+            records.extend(
+                (seed, rows[i]["recovered_index"], int(y[i]), probability)
+                for i, probability in zip(test, predict(test), strict=True)
+            )
+            del model
+            continue
+
+        opt = torch.optim.Adam(model.parameters(), lr=0.0001)
+        scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(
+            opt, mode="max", factor=0.5, patience=5, min_lr=1e-5
+        )
+        state = {"epoch": 0, "best": -1.0, "stale": 0, "history": [], "best_state": None}
+        resume = OUT / f"seed{seed}.resume.pt"
+        if resume.exists():
+            state = load_resume(resume, model, opt, pp, scheduler=scheduler, normalize=normalize_protocol)
 
         for epoch in range(state["epoch"] + 1, 101):
             if state["stale"] >= 10:
@@ -269,6 +289,13 @@ def main():
             },
         )
         torch.save(state["best_state"], OUT / f"seed{seed}.pt")
+    if args.predictions:
+        with args.predictions.open("w", encoding="utf-8", newline="") as stream:
+            writer = csv.writer(stream)
+            writer.writerow(["seed", "recovered_index", "label", "probability"])
+            writer.writerows(records)
+        return
+
     completed = [s for s in [2025, 2026, 2027] if (OUT / f"seed{s}.json").exists()]
     save(
         "status.json",
