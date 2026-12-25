@@ -2,6 +2,8 @@
 
 DuoPRO predicts PROTAC-induced protein degradation.
 
+[Download the complete DuoPRO reproducibility package](https://github.com/qjamaa/DuoPRO/releases/download/v1.0.2/DuoPRO.zip).
+
 Python 3.12 is required. Install Python and make the `python` command available in your terminal. On Windows, enable the option to add Python to PATH during installation, then open a new PowerShell window and run `python --version` to confirm it reports version 3.12. Run all commands from the `DuoPRO` project root.
 
 ## Reproduce the analyses from saved predictions
@@ -58,6 +60,19 @@ python src/analyze.py comparison
 ```
 
 Results are saved in `runs/analysis/comparison/`. `common_mean_sd.csv` contains the means and standard deviations of AUROC, accuracy, precision, recall and F1. `common_per_seed.csv` contains the results by seed. `common_predictions.csv` contains the predicted probabilities.
+
+The common-test model checkpoints for all five comparison methods are in `runs/full/comparators/`.
+
+To generate test probabilities from the fitted RP-PROTAC, SE3-PROTACs and supervised DegradeMaster models, use the DL environment below and run:
+
+```powershell
+$dlPython = (Resolve-Path .\.venv-dl\Scripts\python.exe).Path
+& $dlPython baselines/run.py predict --method rp --runs runs/full/comparators --device cuda --output runs/predictions/rp.csv
+& $dlPython baselines/run.py predict --method se3 --runs runs/full/comparators --device cuda --output runs/predictions/se3.csv
+& $dlPython baselines/run.py predict --method degrademaster --runs runs/full/comparators --device cpu --output runs/predictions/degrademaster.csv
+```
+
+For DeepPROTACs and PROTAC-STAN, run `baselines/run.py replay` with `--method deep` or `--method stan`, `--runs runs/full/comparators` and `--device cuda`.
 
 ### Ablation experiments (Sections 3.3, 3.4, 4.2 and 4.3, Figures 6 and 7)
 
